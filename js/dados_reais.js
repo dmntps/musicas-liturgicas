@@ -1,156 +1,11 @@
 // =========================================================================
 // REPERTÓRIOS REAIS HOMOLOGADOS — PARÓQUIA NOSSA SENHORA DA PIEDADE
-// Boletim Oficial: Igreja em Oração — Novembro e Dezembro de 2026
-// Período Ativo: 1º Domingo do Advento (29/11) até o 4º Domingo do Advento (20/12)
+// Boletim Oficial: Igreja em Oração — Dezembro de 2026
+// Período Ativo: 2º Domingo do Advento (06/12) até o 4º Domingo do Advento (20/12)
 // Sincronizado diretamente dos documentos HTML revisados (Padrão 2026.3)
 // =========================================================================
 
 const missasReais = {
-  "2026-11-29": {
-    "dateKey": "2026-11-29",
-    "dateFormatted": "Domingo, 29 de Novembro de 2026",
-    "shortDate": "29/11",
-    "title": "1º Domingo do Advento — Ano B",
-    "ano": "Ano B",
-    "cor": "Roxo Litúrgico (Advento)",
-    "corBadgeClass": "purple-dot",
-    "bannerTheme": "purple",
-    "folhetoNome": "Igreja em Oração",
-    "salmo": "Sl 79(80) — Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos!",
-    "status": "Ativa",
-    "songs": [
-      {
-        "id": "nov-advento1-step1",
-        "step": 1,
-        "moment": "Refrão Orante Inicial",
-        "title": "Por ele esperem!",
-        "author": "Taizé",
-        "rhythm": "Tranquilo, suave (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-por-ele-esperem-taize.mp3",
-        "cifra": "[Intro]\nEm  C  Am  B7  Em  D7  G  Am  B7  Em\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!"
-      },
-      {
-        "id": "nov-advento1-step2",
-        "step": 2,
-        "moment": "Canto de Abertura",
-        "title": "Eis que de longe vem o Senhor",
-        "author": "Versão e Música: Reginaldo Veloso (Is 30, 27-29 / Salmo 80)",
-        "rhythm": "Balada, tranquilo (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Gm",
-        "duration": 180,
-        "audioFile": "audios/lit-eis-que-de-longe-vem-o-senhor-versao-e-mus.mp3",
-        "cifra": "[Intro]\nAm7(b5)  D7  Gm  Cm  Gm  Bb  Eb  F7  Bb  Cm  Gm  D7/F#  Gm  A  A7/C#  Dsus4  D\n\n[Refrão]\nAm7(b5) (D7)  Gm     Cm         Gm\nR. Eis que de longe vem o Senhor,\n   Bb           Eb    F7        Bb\n   para as nações do mundo julgar,\n   Cm        Gm     D7/F#         Gm\n   e os corações alegres estarão,\n                 A       A7/C#     Dsus4  D\n   como numa noite em festa a cantar.\n\n[Estrofe 1]\n        Gm    F     Gm\n1. Do Egito uma vinha\n         Cm      Dm  Gm\n   arrancaste com amor;\n           Eb          D7   Gm\n   com cuidado a replantaste,\n   Edim      D/F#      Gm\n   fundas raízes lançou\n         Eb         D7    Gm\n   e por sobre a terra toda\n       Dm             Gm\n   sua sombra se espalhou.\n\n[Refrão]\nAm7(b5) (D7)  Gm     Cm         Gm\nR. Eis que de longe vem o Senhor,\n   Bb           Eb    F7        Bb\n   para as nações do mundo julgar,\n   Cm        Gm     D7/F#         Gm\n   e os corações alegres estarão,\n                 A       A7/C#     Dsus4  D\n   como numa noite em festa a cantar.\n\n[Estrofe 2]\n        Gm       F       Gm\n2. Mas, Senhor, o que fizeste?\n           Cm    Dm       Gm\n   Por que teu amor se agasta?\n         Eb       D7       Gm\n   Derrubaste as suas cercas,\n   Edim       D/F#      Gm\n   todo mundo agora passa,\n        Eb      D7      Gm\n   cada um invade e rouba,\n          Dm             Gm\n   quebra os ramos e devasta.\n\n[Refrão]\nAm7(b5) (D7)  Gm     Cm         Gm\nR. Eis que de longe vem o Senhor,\n   Bb           Eb    F7        Bb\n   para as nações do mundo julgar,\n   Cm        Gm     D7/F#         Gm\n   e os corações alegres estarão,\n                 A       A7/C#     Dsus4  D\n   como numa noite em festa a cantar.\n\n[Estrofe 3]\n          Gm    F        Gm\n3. Senhor Deus, ouve, escuta:\n          Cm     Dm       Gm\n   do teu povo és o Pastor,\n          Eb        D7    Gm\n   do teu trono de bondade\n   Edim       D/F#       Gm\n   faze-nos ver o esplendor.\n       Eb        D7       Gm\n   Teu poder desperta e vem,\n       Dm              Gm\n   vem salvar-nos, ó Senhor!\n\n[Refrão Final]\nAm7(b5) (D7)  Gm     Cm         Gm\nR. Eis que de longe vem o Senhor,\n   Bb           Eb    F7        Bb\n   para as nações do mundo julgar,\n   Cm        Gm     D7/F#         Gm\n   e os corações alegres estarão,\n                 A       A7/C#     Dsus4  D\n   como numa noite em festa a cantar."
-      },
-      {
-        "id": "nov-advento1-step3",
-        "step": 3,
-        "moment": "Acendimento da 1ª Vela do Advento (Antes do Ato Penitencial)",
-        "title": "Uma vela se acende (1º Domingo)",
-        "author": "Pe. Sérgio Jeremias de Souza",
-        "rhythm": "Balada / Canção (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-uma-vela-se-acende-1-domingo-pe-sergio-jer.mp3",
-        "cifra": "[Intro]\nG  Am  D  D7  G\n\n[Estrofe — 1ª Vela]\nG\nUma vela se acende\n                   Am\nNo caminho a iluminar\n                  D\nPreparemos nossa casa\nD7                 G\nÉ Jesus quem vai chegar\n\n[Refrão]\n      C\nNo Advento a tua vinda\n                   G\nNós queremos preparar\n                          D\nVem, Senhor, que é teu Natal\n        D7           G\nVem nascer em nosso lar"
-      },
-      {
-        "id": "nov-advento1-step4",
-        "step": 4,
-        "moment": "Salmo Responsorial (Sl 79[80])",
-        "title": "Iluminai a vossa face sobre nós",
-        "author": "Letra: Lecionário Dominical | Melodia: Ir. Míria T. Kolling",
-        "rhythm": "Salmodia / Solene",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-iluminai-a-vossa-face-sobre-nos-letra-leci.mp3",
-        "cifra": "[Intro]\nEm  C  Am  B  B7  Em\n\n[Refrão]\n   Em               C          Am\nR. Iluminai a vossa face sobre nós,\n          B            B7         Em\n   convertei-nos para que sejamos salvos!\n\n[Estrofe 1]\n   Em\n1. Pastor de Israel, prestai ouvidos.  +\n                                      Bm\n   Vós que sobre os querubins vos assentais,\n    C                              G\n   Aparecei cheio de glória e esplendor!\n   B7                              Em\n   Despertai vosso poder, ó nosso Deus\n   D7                            G\n   E vinde logo nos trazer a salvação.\n\n[Refrão]\n   Em               C          Am\nR. Iluminai a vossa face sobre nós,\n          B            B7         Em\n   convertei-nos para que sejamos salvos!\n\n[Estrofe 2]\n   Em\n2. Voltai-vos para nós, Deus do universo!   +\n                               Bm\n   Olhai dos altos céus e observai.\n   C                             G\n   Visitai a vossa vinha e protegei-a!\n   B7                               Em\n   Foi a vossa mão direita que a plantou;\n   D7                               G\n   Protegei-a, e ao rebento que firmastes!\n\n[Refrão]\n   Em               C          Am\nR. Iluminai a vossa face sobre nós,\n          B            B7         Em\n   convertei-nos para que sejamos salvos!\n\n[Estrofe 3]\n   Em                                   Bm\n3. Pousai a mão por sobre o vosso protegido,\n   C                                      G\n   O filho do homem que escolhestes para vós!\n   B7                                  Em\n   E nunca mais vos deixaremos, Senhor Deus!\n   D7                                G\n   Dai-nos vida, e louvaremos vosso nome!\n\n[Refrão Final]\n   Em               C          Am\nR. Iluminai a vossa face sobre nós,\n          B            B7         Em\n   convertei-nos para que sejamos salvos!"
-      },
-      {
-        "id": "nov-advento1-step5",
-        "step": 5,
-        "moment": "Aclamação ao Evangelho",
-        "title": "Aleluia, aleluia! Vem mostrar-nos, ó Senhor!",
-        "author": "Letra e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Gm",
-        "duration": 180,
-        "audioFile": "audios/lit-aleluia-aleluia-vem-mostrar-nos-o-senhor-l.mp3",
-        "cifra": "[Intro]\nGm  Dm  Gm  F  Gm  Cm  Bb  Cm  Gm\n\n[Refrão]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!\n\n[Versículos]\nCm                Bb   Cm\nS: Vem mostrar-nos, ó Senhor!\nCm                Bb   Cm\nT: Vem mostrar-nos, ó Senhor!\nCm      Gm      Dm    Gm\nS: Tua grande compaixão!\nCm      Gm      Dm    Gm\nT: Tua grande compaixão!\nCm        Gm     Dm   Gm\nS: Dá-nos tua salvação!\nCm        Gm     Dm   Gm\nT: Dá-nos tua salvação!\n\n[Refrão Final]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!"
-      },
-      {
-        "id": "nov-advento1-step6",
-        "step": 6,
-        "moment": "Apresentação das Oferendas",
-        "title": "Maranatá! Vinde, Senhor Jesus!",
-        "author": "Letra: Frei Telles Ramon, O. de M. | Música: Frei Wanderson Freitas, O.Carm",
-        "rhythm": "Solene (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Am",
-        "duration": 180,
-        "audioFile": "audios/lit-maranata-vinde-senhor-jesus-letra-frei-tel.mp3",
-        "cifra": "[Intro]\nAm  Dm  G7  C  Am7  Dm  Esus4  E  Am\n\n[Refrão]\n   Am      Dm  G7      C  Am7\nR. Maranata,   Maranata,\n   Dm         Esus4  E  Am\n   Vinde, Senhor    Jesus! (bis)\n\n[Estrofe 1]\n     Dm                 G7          C  Am\n1. O mundo espera a luz do vosso rosto,\n      Dm/F           G7         C    E/G#\n   em seu caminho há muita escuridão.\n         E7           Am\n   Vinde iluminar as nossas trevas,\n                Dm7           E7   Am\n   mostrai-nos sempre o vosso clarão!\n\n[Refrão]\n   Am      Dm  G7      C  Am7\nR. Maranata,   Maranata,\n   Dm         Esus4  E  Am\n   Vinde, Senhor    Jesus! (bis)\n\n[Estrofe 2]\n      Dm                 G7          C  Am\n2. Ó vinde abrir as portas da alegria\n     Dm/F             G7            C   E/G#\n   e em vossa estrada iremos vos seguir.\n          E7             Am\n   Sois a esperança dos que sofrem;\n                 Dm7             E7  Am\n   O vosso Reino entre nós vai florir.\n\n[Refrão Final]\n   Am      Dm  G7      C  Am7\nR. Maranata,   Maranata,\n   Dm         Esus4  E  Am\n   Vinde, Senhor    Jesus! (bis)"
-      },
-      {
-        "id": "nov-advento1-step7",
-        "step": 7,
-        "moment": "Aclamação Eucarística",
-        "title": "Santo (Senhor Deus do Universo)",
-        "author": "Música: Frei Adolfo Temme",
-        "rhythm": "Solene / Litúrgico (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Bm",
-        "duration": 180,
-        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
-        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
-      },
-      {
-        "id": "nov-advento1-step8",
-        "step": 8,
-        "moment": "Canto de Comunhão",
-        "title": "Eis que vos digo: Ficai atentos e vigiai",
-        "author": "Versão e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Cm",
-        "duration": 180,
-        "audioFile": "audios/lit-eis-que-vos-digo-ficai-atentos-e-vigiai-ba.mp3",
-        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”\n\n[Estrofe 1]\n   Cm        Gm     Cm\n1. Louva, Jerusalém,\n   Cm         Gm         Cm\n   LOUVA O SENHOR TEU DEUS:\n                   Gm   Cm\n   Tuas portas reforçou,\n   Eb        F          Gm\n   E OS TEUS ABENÇOOU,\n   Cm        F      Cm\n   Te cumulou de paz\n   Fm           Gm      Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”\n\n[Estrofe 2]\n   Cm           Gm    Cm\n2. Sua Palavra, envia,\n   Cm          Gm       Cm\n   CORRE VELOZ SUA VOZ.\n                  Gm   Cm\n   Da névoa desce o véu,\n   Eb         F        Gm\n   UNINDO A TERRA E O CÉU;\n   Cm            F       Cm\n   As nuvens se desmancham,\n   Fm             Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”\n\n[Estrofe 3]\n   Cm        Gm   Cm\n3. Ao Povo revelou\n   Cm        Gm    Cm\n   PALAVRAS DE AMOR.\n                Gm  Cm\n   A sua Lei nos deu\n   Eb          F         Gm\n   E O MANDAMENTO SEU;\n   Cm             F     Cm\n   Com ninguém fez assim,\n   Fm          Gm   Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”\n\n[Estrofe 4]\n   Cm            Gm  Cm\n4. A Virgem, mãe será,\n   Cm          Gm     Cm\n   UM FILHO À LUZ DARÁ,\n               Gm    Cm\n   Seu nome, Emanuel;\n   Eb            F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm           F     Cm\n   O mal desprezará,\n   Fm          Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”\n\n[Estrofe 5]\n   Cm           Gm     Cm\n5. Ao Pai do céu louvemos\n   Cm         Gm         Cm\n   E AO QUE VEM, CANTEMOS;\n                Gm    Cm\n   E ao Divino, então,\n   Eb       F          Gm\n   A NOSSA LOUVAÇÃO!\n   Cm               F       Cm\n   Os Três, que são um Deus,\n   Fm            Gm     Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n             Cm    Fm        Cm      Fm    Cm\nR. Eis que vos digo: “Ficai atentos e vigiai,\n            Fm      Cm        Ab  G          Cm\n   pois não sabeis quando o Senhor irá chegar!”\n                     Fm        Cm      Fm    Cm\n   Eis que vos digo: “Ficai atentos e vigiai,\n            Cm       Bb        Eb      Gm     Cm\n   pois o Senhor, Filho do Homem, irá chegar!”"
-      },
-      {
-        "id": "nov-advento1-step9",
-        "step": 9,
-        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
-        "title": "Vem, Espírito Santo, vem!",
-        "author": "Refrão Orante - D.R.",
-        "rhythm": "Calmo, orante (3/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "E",
-        "duration": 180,
-        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
-        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
-      },
-      {
-        "id": "nov-advento1-step10",
-        "step": 10,
-        "moment": "Saudação à Virgem Maria (Canto Final)",
-        "title": "Maria do sonho de Deus",
-        "author": "Letra e Música: Maria do Carmo S. Ramos",
-        "rhythm": "Toada (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-maria-do-sonho-de-deus-letra-e-musica-mari.mp3",
-        "cifra": "[Intro]\nG  Em7  Am7  D  G  D7\n\n[Estrofe 1]\n     G      Em7      Am7\n1. Maria do sonho de Deus,\n      D                      G   D7\n   do sonho mais lindo que é seu.\n      G        Em7        Am7\n   Do sonho do povo em clamor:\n        D       D7       G\n   “Que venha Jesus Salvador!”\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 2]\n        G         Em7      Am7\n2. A graça do Pai em Maria,\n         D                 G  D7\n   um anjo de Deus anuncia.\n       G          Em7    Am7\n   Ao mundo revela Jesus,\n       D         D7         G\n   o Espírito Santo a conduz.\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 3]\n       G         Em7       Am7\n3. A terra que Deus preparou\n        D                   G   D7\n   acolhe este amor que chegou.\n     G           Em7        Am7\n   Sinal que nos vem indicar\n      D          D7          G\n   a casa onde Deus quer morar.\n\n[Refrão Final]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!"
-      }
-    ]
-  },
   "2026-12-06": {
     "dateKey": "2026-12-06",
     "dateFormatted": "Domingo, 06 de Dezembro de 2026",
@@ -162,7 +17,7 @@ const missasReais = {
     "bannerTheme": "purple",
     "folhetoNome": "Igreja em Oração",
     "salmo": "Sl 84(85) — Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
-    "status": "Planejada",
+    "status": "Ativa",
     "songs": [
       {
         "id": "dez-advento2-step1",
