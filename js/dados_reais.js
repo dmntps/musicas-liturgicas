@@ -372,7 +372,7 @@ const missasReais = {
         "tone": "Gm",
         "duration": 180,
         "audioFile": "audios/lit-aleluia-o-espirito-do-senhor-consagrou-me-.mp3",
-        "cifra": "[Intro]\nGm  Dm  Gm  F  Gm  Cm  Bb  Cm  Gm\n\n[Refrão]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!\n\n[Versículos]\n   Cm             Bb     Cm\nS: O Espírito consagrou-me!\n   Cm             Bb     Cm\nT: O Espírito consagrou-me!\n   Cm      Gm      Dm  Gm\nS: E mandou-me anunciar!\n   Cm      Gm      Dm  Gm\nT: E mandou-me anunciar!\n   Cm     Gm       Dm    Gm\nS: Boa Nova para os pobres!\n   Cm     Gm       Dm    Gm\nT: Boa Nova para os pobres!\n\n[Refrão Final]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!"
+        "cifra": "[Intro]\nGm  Dm  Gm  F  Gm  Cm  Bb  Cm  Gm\n\n[Refrão]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!\n\n[Versículos]\n       Cm     Bb    Cm\nS: O Espírito consagrou-me!\n       Cm     Bb    Cm\nT: O Espírito consagrou-me!\nCm      Gm     Dm   Gm\nS: E mandou-me anunciar!\nCm      Gm     Dm   Gm\nT: E mandou-me anunciar!\n   Cm  Gm   Dm     Gm\nS: Boa Nova para os pobres!\n   Cm  Gm   Dm     Gm\nT: Boa Nova para os pobres!\n\n[Refrão Final]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!"
       },
       {
         "id": "dez-advento3-step6",
@@ -385,12 +385,12 @@ const missasReais = {
         "tone": "Em",
         "duration": 180,
         "audioFile": "audios/lit-muito-suspira-por-ti-letra-e-musica-pe-ger.mp3",
-        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em       Bm       Em      Bm     Em  Bm      Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7      Bm       C       D      C   Bm      Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm         Em     Bm        Em  Bm         Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm         C      D         C   Bm         Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm         Em      Bm           Em  Bm        Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm         C       D            C   Bm        Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em         B/D#      Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
+        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em      Bm       Em      Bm     Em   Bm    Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7     Bm        C       D     C    Bm     Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm        Em      Bm        Em   Bm      Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm        C       D         C    Bm       Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm        Em       Bm           Em   Bm      Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm        C        D            C    Bm       Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em      B/D#            Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
       },
       {
         "id": "dez-advento3-step7",
         "step": 7,
-        "moment": "Aclamação Eucarística",
+        "moment": "Santo",
         "title": "Santo (Senhor Deus do Universo)",
         "author": "Música: Frei Adolfo Temme",
         "rhythm": "Solene / Litúrgico (2/4)",
@@ -411,7 +411,7 @@ const missasReais = {
         "tone": "Cm",
         "duration": 180,
         "audioFile": "audios/lit-dizei-gritai-aos-coracoes-desanimados-vers.mp3",
-        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 1]\n   Cm        Gm     Cm\n1. Louva, Jerusalém,\n   Cm         Gm         Cm\n   LOUVA O SENHOR TEU DEUS:\n                   Gm   Cm\n   Tuas portas reforçou,\n   Eb        F          Gm\n   E OS TEUS ABENÇOOU,\n   Cm        F      Cm\n   Te cumulou de paz\n   Fm           Gm      Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 2]\n   Cm           Gm    Cm\n2. Sua Palavra, envia,\n   Cm          Gm       Cm\n   CORRE VELOZ SUA VOZ.\n                  Gm   Cm\n   Da névoa desce o véu,\n   Eb         F        Gm\n   UNINDO A TERRA E O CÉU;\n   Cm            F       Cm\n   As nuvens se desmancham,\n   Fm             Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 3]\n   Cm        Gm   Cm\n3. Ao Povo revelou\n   Cm        Gm    Cm\n   PALAVRAS DE AMOR.\n                Gm  Cm\n   A sua Lei nos deu\n   Eb          F         Gm\n   E O MANDAMENTO SEU;\n   Cm             F     Cm\n   Com ninguém fez assim,\n   Fm          Gm   Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 4]\n   Cm            Gm  Cm\n4. A Virgem, mãe será,\n   Cm          Gm     Cm\n   UM FILHO À LUZ DARÁ,\n               Gm    Cm\n   Seu nome, Emanuel;\n   Eb            F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm           F     Cm\n   O mal desprezará,\n   Fm          Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 5]\n   Cm           Gm     Cm\n5. Ao Pai do céu louvemos\n   Cm         Gm         Cm\n   E AO QUE VEM, CANTEMOS;\n                Gm    Cm\n   E ao Divino, então,\n   Eb       F          Gm\n   A NOSSA LOUVAÇÃO!\n   Cm               F       Cm\n   Os Três, que são um Deus,\n   Fm            Gm     Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n             Cm     Fm        Cm      Fm      Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm     Cm       Ab  G            Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                      Fm      Cm        Fm   Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm      Bb        Eb     Gm     Cm\n   Divino prêmio, consigo traz, vem libertar!”"
+        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 1]\n   Cm       Gm   Cm\n1. Louva, Jerusalém,\n   Cm        Gm       Cm\n   LOUVA O SENHOR TEU DEUS:\n                Gm   Cm\n   Tuas portas reforçou,\n   Eb        F   Gm\n   E OS TEUS ABENÇOOU,\n   Cm     F      Cm\n   Te cumulou de paz\n   Fm          Gm    Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 2]\n   Cm     Gm      Cm\n2. Sua Palavra, envia,\n   Cm      Gm      Cm\n   CORRE VELOZ SUA VOZ.\n            Gm      Cm\n   Da névoa desce o véu,\n   Eb       F         Gm\n   UNINDO A TERRA E O CÉU;\n   Cm        F      Cm\n   As nuvens se desmancham,\n   Fm      Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 3]\n   Cm      Gm  Cm\n3. Ao Povo revelou\n   Cm      Gm   Cm\n   PALAVRAS DE AMOR.\n          Gm      Cm\n   A sua Lei nos deu\n   Eb       F     Gm\n   E O MANDAMENTO SEU;\n   Cm           F   Cm\n   Com ninguém fez assim,\n   Fm   Gm    Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 4]\n   Cm        Gm   Cm\n4. A Virgem, mãe será,\n   Cm      Gm    Cm\n   UM FILHO À LUZ DARÁ,\n           Gm   Cm\n   Seu nome, Emanuel;\n   Eb         F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm       F     Cm\n   O mal desprezará,\n   Fm      Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 5]\n   Cm         Gm   Cm\n5. Ao Pai do céu louvemos\n   Cm       Gm       Cm\n   E AO QUE VEM, CANTEMOS;\n         Gm     Cm\n   E ao Divino, então,\n   Eb       F       Gm\n   A NOSSA LOUVAÇÃO!\n   Cm            F     Cm\n   Os Três, que são um Deus,\n   Fm         Gm    Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm\n   Divino prêmio, consigo traz, vem libertar!”"
       },
       {
         "id": "dez-advento3-step9",
@@ -478,7 +478,7 @@ const missasReais = {
         "tone": "Am",
         "duration": 180,
         "audioFile": "audios/lit-vem-a-nos-o-senhor-letra-cf-missal-romano-.mp3",
-        "cifra": "[Intro]\nAm  Em  Am  F  E  D#dim  E/B  E  Am\n\n[Refrão]\n   Am         Em     Am\nR. Vem a nós, ó Senhor,\n   F        E           D#dim E/B E  Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 1]\n   Am                           G\n1. Os céus proclamam a glória do Senhor,\n   F                             E\n   e o firmamento a obra de suas mãos;\n   Am                             G\n   dia ao dia transmite esta mensagem,\n   F                           E\n   a noite à noite publica esta notícia.\n\n[Refrão]\n   Am         Em     Am\nR. Vem a nós, ó Senhor,\n   F        E           D#dim E/B E  Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 2]\n   Am                             G\n2. Não são discursos nem frases ou palavras,\n   F                               E\n   nem são vozes que possam ser ouvidas;\n   Am                                  G\n   seu som ressoa e se espalha em toda a terra,\n   F                                  E\n   chega aos confins do universo a sua voz.\n\n[Refrão Final]\n   Am         Em     Am\nR. Vem a nós, ó Senhor,\n   F        E           D#dim E/B E  Am\n   como o orvalho dos al------tos    céus! (bis)"
+        "cifra": "[Intro]\nAm  Em  Am  F  E  D#dim  E/B  E  Am\n\n[Refrão]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 1]\n   Am                           G\n1. Os céus proclamam a glória do Senhor,\n   F                             E\n   e o firmamento a obra de suas mãos;\n   Am                             G\n   dia ao dia transmite esta mensagem,\n   F                           E\n   a noite à noite publica esta notícia.\n\n[Refrão]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 2]\n   Am                             G\n2. Não são discursos nem frases ou palavras,\n   F                               E\n   nem são vozes que possam ser ouvidas;\n   Am                                  G\n   seu som ressoa e se espalha em toda a terra,\n   F                                  E\n   chega aos confins do universo a sua voz.\n\n[Refrão Final]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)"
       },
       {
         "id": "dez-advento4-step3",
@@ -530,12 +530,12 @@ const missasReais = {
         "tone": "Em",
         "duration": 180,
         "audioFile": "audios/lit-muito-suspira-por-ti-letra-e-musica-pe-ger.mp3",
-        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em       Bm       Em      Bm     Em  Bm      Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7      Bm       C       D      C   Bm      Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm         Em     Bm        Em  Bm         Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm         C      D         C   Bm         Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm         Em      Bm           Em  Bm        Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm         C       D            C   Bm        Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n     F#m7(b5) B7   C    G/B\nR. Ó San-----to Messias!\n     Am     B7    Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em         B/D#      Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
+        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em      Bm       Em      Bm     Em   Bm    Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7     Bm        C       D     C    Bm     Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm        Em      Bm        Em   Bm      Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm        C       D         C    Bm       Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm        Em       Bm           Em   Bm      Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm        C        D            C    Bm       Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em      B/D#            Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
       },
       {
         "id": "dez-advento4-step7",
         "step": 7,
-        "moment": "Aclamação Eucarística",
+        "moment": "Santo",
         "title": "Santo (Senhor Deus do Universo)",
         "author": "Música: Frei Adolfo Temme",
         "rhythm": "Solene / Litúrgico (2/4)",
@@ -556,7 +556,7 @@ const missasReais = {
         "tone": "Cm",
         "duration": 180,
         "audioFile": "audios/lit-ave-maria-cheia-de-graca-diz-gabriel-letra.mp3",
-        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 1]\n   Cm        Gm     Cm\n1. Louva, Jerusalém,\n   Cm         Gm         Cm\n   LOUVA O SENHOR TEU DEUS:\n                   Gm   Cm\n   Tuas portas reforçou,\n   Eb        F          Gm\n   E OS TEUS ABENÇOOU,\n   Cm        F      Cm\n   Te cumulou de paz\n   Fm           Gm      Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 2]\n   Cm           Gm    Cm\n2. Sua Palavra, envia,\n   Cm          Gm       Cm\n   CORRE VELOZ SUA VOZ.\n                  Gm   Cm\n   Da névoa desce o véu,\n   Eb         F        Gm\n   UNINDO A TERRA E O CÉU;\n   Cm            F       Cm\n   As nuvens se desmancham,\n   Fm             Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 3]\n   Cm        Gm   Cm\n3. Ao Povo revelou\n   Cm        Gm    Cm\n   PALAVRAS DE AMOR.\n                Gm  Cm\n   A sua Lei nos deu\n   Eb          F         Gm\n   E O MANDAMENTO SEU;\n   Cm             F     Cm\n   Com ninguém fez assim,\n   Fm          Gm   Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 4]\n   Cm            Gm  Cm\n4. A Virgem, mãe será,\n   Cm          Gm     Cm\n   UM FILHO À LUZ DARÁ,\n               Gm    Cm\n   Seu nome, Emanuel;\n   Eb            F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm           F     Cm\n   O mal desprezará,\n   Fm          Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 5]\n   Cm           Gm     Cm\n5. Ao Pai do céu louvemos\n   Cm         Gm         Cm\n   E AO QUE VEM, CANTEMOS;\n                Gm    Cm\n   E ao Divino, então,\n   Eb       F          Gm\n   A NOSSA LOUVAÇÃO!\n   Cm               F       Cm\n   Os Três, que são um Deus,\n   Fm            Gm     Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n           Cm      Fm        Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                 Fm     Cm        Ab  G          Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                    Fm       Cm       Fm   Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm      Bb        Eb      Gm    Cm\n   “O Deus que salva” será seu nome: Emanuel."
+        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm    Ab  Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 1]\n   Cm       Gm   Cm\n1. Louva, Jerusalém,\n   Cm        Gm       Cm\n   LOUVA O SENHOR TEU DEUS:\n                Gm   Cm\n   Tuas portas reforçou,\n   Eb        F   Gm\n   E OS TEUS ABENÇOOU,\n   Cm     F      Cm\n   Te cumulou de paz\n   Fm          Gm    Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm    Ab  Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 2]\n   Cm     Gm      Cm\n2. Sua Palavra, envia,\n   Cm      Gm      Cm\n   CORRE VELOZ SUA VOZ.\n            Gm      Cm\n   Da névoa desce o véu,\n   Eb       F         Gm\n   UNINDO A TERRA E O CÉU;\n   Cm        F      Cm\n   As nuvens se desmancham,\n   Fm      Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm    Ab  Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 3]\n   Cm      Gm  Cm\n3. Ao Povo revelou\n   Cm      Gm   Cm\n   PALAVRAS DE AMOR.\n          Gm      Cm\n   A sua Lei nos deu\n   Eb       F     Gm\n   E O MANDAMENTO SEU;\n   Cm           F   Cm\n   Com ninguém fez assim,\n   Fm   Gm    Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm    Ab  Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 4]\n   Cm        Gm   Cm\n4. A Virgem, mãe será,\n   Cm      Gm    Cm\n   UM FILHO À LUZ DARÁ,\n           Gm   Cm\n   Seu nome, Emanuel;\n   Eb         F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm       F     Cm\n   O mal desprezará,\n   Fm      Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm    Ab  Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 5]\n   Cm         Gm   Cm\n5. Ao Pai do céu louvemos\n   Cm       Gm       Cm\n   E AO QUE VEM, CANTEMOS;\n         Gm     Cm\n   E ao Divino, então,\n   Eb       F       Gm\n   A NOSSA LOUVAÇÃO!\n   Cm            F     Cm\n   Os Três, que são um Deus,\n   Fm         Gm    Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n             Cm    Bb      Eb    Gm   Cm\n   “O Deus que salva” será seu nome: Emanuel."
       },
       {
         "id": "dez-advento4-step9",
@@ -583,6 +583,305 @@ const missasReais = {
         "duration": 180,
         "audioFile": "audios/lit-maria-do-sonho-de-deus-letra-e-musica-mari.mp3",
         "cifra": "[Intro]\nG  Em7  Am7  D  G  D7\n\n[Estrofe 1]\n     G      Em7      Am7\n1. Maria do sonho de Deus,\n      D                      G   D7\n   do sonho mais lindo que é seu.\n      G        Em7        Am7\n   Do sonho do povo em clamor:\n        D       D7       G\n   “Que venha Jesus Salvador!”\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 2]\n        G         Em7      Am7\n2. A graça do Pai em Maria,\n         D                 G  D7\n   um anjo de Deus anuncia.\n       G          Em7    Am7\n   Ao mundo revela Jesus,\n       D         D7         G\n   o Espírito Santo a conduz.\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 3]\n       G         Em7       Am7\n3. A terra que Deus preparou\n        D                   G   D7\n   acolhe este amor que chegou.\n     G           Em7        Am7\n   Sinal que nos vem indicar\n      D          D7          G\n   a casa onde Deus quer morar.\n\n[Refrão Final]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!"
+      }
+    ]
+  },
+  "2026-12-24": {
+    "dateKey": "2026-12-24",
+    "dateFormatted": "Quinta-feira, 24 de Dezembro de 2026",
+    "shortDate": "24/12",
+    "title": "Solenidade do Natal do Senhor — Missa da Noite",
+    "ano": "Ano B • Solenidade",
+    "cor": "Branco & Ouro (Natal)",
+    "bannerTheme": "gold",
+    "salmo": "Hoje nasceu para nós um Salvador, que é Cristo, o Senhor! (Sl 95[96])",
+    "status": "Ativa",
+    "songs": [
+      {
+        "id": "dez-natalnoite-step1",
+        "step": 1,
+        "moment": "Refrão Orante Inicial",
+        "title": "Jesus, de todos Salvador",
+        "author": "Letra e Música: Taizé",
+        "rhythm": "Calmo, orante (3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-jesus-de-todos-salvador-taize.mp3",
+        "cifra": "[Intro]\nC  Dm  G  C  Dm  G\n\n[Refrão Orante]\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G\nnós te cantamos bendizendo o teu amor!\n\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G  (C)\nnós te cantamos bendizendo o teu amor!"
+      },
+      {
+        "id": "dez-natalnoite-kalenda",
+        "step": 2,
+        "moment": "Anúncio do Natal (Kalenda)",
+        "title": "Anúncio do Natal do Senhor (Kalenda 2026)",
+        "author": "Missal Romano (3ª Ed.) | Harm.: Delphim Rezende Porto",
+        "rhythm": "Recitativo / Canto Gregoriano Livre",
+        "folhetoLabel": "Missal Romano • 3ª Edição",
+        "tone": "C",
+        "duration": 221,
+        "audioFile": "audios/lit-anuncio-do-natal-kalendas-2026.m4a",
+        "cifra": "[Intro]\nC  F/C  C  G/B  C\n\n[Abertura — Martirológio Romano 2026]\nC                                F/C  C   G/B               C\nOitavo dia antes das Calendas de janeiro. Lua décima sexta.\n\n[Proclamação da História da Salvação]\n                                 F/C   C    G/B          C/E\nTranscorridos muitos séculos desde a criação do mundo, quando no princípio\n                    F    C/E  G/B                     G    C\nDeus criou o céu e a terra e formou o homem à sua imagem;\n\n          F/C    C             G/B   C/E                                  F  C/E\ndepois de muitos séculos desde que, após o dilúvio, o Altíssimo pusera entre as nuvens o arco,\nG/B                 C                                             Am\nsinal de aliança e de paz; vinte e um séculos depois que Abraão, nosso pai na fé,\nC/E                 G      C                               F/C  C\nmigrou da terra de Ur dos Caldeus; treze séculos depois da saída\nC/E                 F/C C/E    G7               C\ndo povo de Israel do Egito, conduzido por Moisés;\n\n                  G/B                    C\ncerca de mil anos depois da unção real de Davi;\n                     F/C   C   G                  C\nna sexagésima quinta semana segundo a profecia de Daniel;\n\n          F/C   C    F   C/E               G7\ndurante a Olimpíada centésima nonagésima quarta;\nC                   F/C       C       G7             C\nno ano setecentos e cinquenta e dois da fundação de Roma;\n\n             G/B         C                            F/C   C\nno quadragésimo segundo ano do império de César Otaviano Augusto,\nE/C                   G/B      C\nquando a paz reinava em toda a terra,\n\n[Anúncio do Nascimento — Solene]\n      Em             F  C                    F   C\nJesus Cristo, Deus eterno e Filho do eterno Pai,\nG/B                                      G7    C\nquerendo santificar o mundo com o seu piíssimo advento,\n                      Dm   C/E                                  F   G\nconcebido pelo Espírito Santo, decorridos nove meses após a sua concepção,\n\nC/E             F       Gm         F/A      Bb    Dm\nnasceu em Belém de Judá, da Virgem Maria, feito homem:\n\n[Conclusão]\nAm                G          C/E      F    C/E            Am\nNatividade de Nosso Senhor Jesus Cristo segundo a carne."
+      },
+      {
+        "id": "dez-natalnoite-step2",
+        "step": 3,
+        "moment": "Canto de Abertura",
+        "title": "Eis que a noite clareou!",
+        "author": "Letra: Frei Telles Ramon, O. de M. | Música: D.R. - Tradicional",
+        "rhythm": "Solene (3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-eis-que-a-noite-clareou-natal-noite.mp3",
+        "cifra": "[Intro]\nAm  F  C  G7  C  G7  C\n\n[Estrofe 1]\n          C             Em7       F         C/E\n1. Eis que a noite clareou, nova luz se acendeu!\n          F       G/F       F   G   C    G7\n   Céus e terra entoam: o Messias nasceu!\n     C             Em7        Am        Em7\n   E o povo que andava pela escuridão,\n          F/A        C/G     G/B C  G    C\n   contemplou o luzeiro: o Divi--no clarão.\n\n[Refrão]\n      G7   C    Em  C   F    C  G\nR. Natal, Natal, Natal, Natal!\n   Am      Dm   C   G7  C  G7  C\n   Nasce pra todos o Rei divinal! (bis)\n\n[Estrofe 2]\n          C           Em7       F        C/E\n2. Eis que o Sol nos visitou, a alegria cresceu,\n            F       G/F      F   G  C    G7\n   pois nasceu-nos um filho, o Filho de Deus!\n        C            Em7     Am       Em7\n   É o príncipe da paz que nos vem de Belém.\n        F/A          C/G      G/B C   G    C\n   É o Cristo-Senhor, Salvador,   Su--mo Bem.\n\n[Refrão]\n      G7   C    Em  C   F    C  G\nR. Natal, Natal, Natal, Natal!\n   Am      Dm   C   G7  C  G7  C\n   Nasce pra todos o Rei divinal! (bis)\n\n[Estrofe 3]\n          C            Em7       F            C/E\n3. Eis que o Verbo se encarnou e entre nós vem morar.\n          F       G/F    F   G  C  G7\n   Com José e Maria vamos adorar\n        C          Em7     Am       Em7\n   o Mistério revelado que o mundo recria.\n       F/A       C/G      G/B C    G  C\n   É a Boa Notícia, é a gran--de alegria!\n\n[Refrão]\n      G7   C    Em  C   F    C  G\nR. Natal, Natal, Natal, Natal!\n   Am      Dm   C   G7  C  G7  C\n   Nasce pra todos o Rei divinal! (bis)\n\n[Estrofe 4]\n         C            Em7       F          C/E\n4. Eis na simples manjedoura um sinal nos é dado:\n         F         G/F     F   G  C  G7\n   enrolado em faixas, nas palhas deitado.\n        C           Em7        Am       Em7\n   Um menino – uma criança – vem cumprir a Escritura\n           F/A        C/G     G/B C  G      C\n   e com os anjos cantamos: “Gló--ria a Deus nas alturas!”\n\n[Refrão Final]\n      G7   C    Em  C   F    C  G\nR. Natal, Natal, Natal, Natal!\n   Am      Dm   C   G7  C  G7  C\n   Nasce pra todos o Rei divinal! (bis)"
+      },
+      {
+        "id": "dez-natalnoite-step3",
+        "step": 4,
+        "moment": "Hino de Louvor",
+        "title": "Glória a Deus nas Alturas",
+        "author": "Grupo Palestrina de Curitiba (Comp.: Casimiro Vidal Nogueira)",
+        "rhythm": "Solene / Litúrgico (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-gloria-a-deus-nas-alturas-grupo-palestrina.mp3",
+        "cifra": "[Intro]\nE  B7  F#m  E  E7  A  E  B7  E\n\nE                  B7\nGlória a Deus nas alturas\n F#m               E\nGlória a Deus nas alturas\n E7                  A\nGlória a Deus nas alturas\n                    E         B7    E\nE paz na terra aos homens por Ele amados\n\n                      B7\nSenhor Deus, Rei dos céus\n                 F#m\nDeus Pai todo poderoso\n B7         E\nNós vos louvamos\nNós vos bendizemos\nNós vos adoramos\n    E7         A\nNós vos glorificamos\n               E\nNós vos damos graças\n   B7            E\nPor vossa imensa glória\n\n                              B7\nSenhor Jesus Cristo, Filho Unigênito, Senhor Deus\n  F#m        B7                 E\nCordeiro de Deus, Filho de Deus Pai\n                    B7       E\nVós que tirais o pecado do mundo\n         F#      B7\nTende piedade de nós\n E                  B7     E\nVós que tirais o pecado do mundo\n           B7       E\nAcolhei a nossa súplica\n           A      E         B7\nVós que estais à direita do Pai\n          E\nTende piedade de nós\n\n               B7                 E\nSó vós sois o Santo, só vós o Senhor\n          B7              E\nSó vós o Altíssimo, Jesus Cristo\n     B7         E\nCom o Espírito Santo\n        A          B7        E\nNa glória de Deus Pai. A---mém!"
+      },
+      {
+        "id": "dez-natalnoite-step4",
+        "step": 5,
+        "moment": "Salmo Responsorial (Sl 95[96])",
+        "title": "Hoje nasceu para nós um Salvador",
+        "author": "Letra: Lecionário Dominical | Música: Giuseppe Liberto",
+        "rhythm": "Tranquilo, suave, singelo (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-hoje-nasceu-para-nos-um-salvador-sl95.mp3",
+        "cifra": "[Intro]\nC  F6  C  Dm7  C/E  F  G  D7  G\n\n[Refrão]\n   C         F6     C    Dm7     C/E     F      G  D7  G\nR. Hoje nasceu para nós um Salvador, que é Cristo, o Senhor!\n\n[Estrofe 1]\n   C                    Dm/F     C\n1. Cantai ao Senhor Deus um canto novo.\n   F/D                  Dm/G     C\n   Cantai ao Senhor Deus, ó terra inteira!\n   F                  F#°        C\n   Cantai e bendizei seu santo nome!\n   D7                          G\n   Cantai e bendizei seu santo nome!\n\n[Refrão]\n   C         F6     C    Dm7     C/E     F      G  D7  G\nR. Hoje nasceu para nós um Salvador, que é Cristo, o Senhor!\n\n[Estrofe 2]\n   C                   Dm/F      C\n2. Dia após dia anunciai sua salvação,\n   F/D                   Dm/G      C\n   manifestai a sua glória entre as nações,\n   F                      F#°         C\n   e entre os povos do universo seus prodígios!\n   D7                                  G\n   E entre os povos do universo seus prodígios!\n\n[Refrão]\n   C         F6     C    Dm7     C/E     F      G  D7  G\nR. Hoje nasceu para nós um Salvador, que é Cristo, o Senhor!\n\n[Estrofe 3]\n     C                  Dm/F     C\n3. O céu se rejubile e exulte a terra,\n   F/D                        Dm/G         C\n   aplauda o mar com o que vive em suas águas,\n      F                  F#°      C\n   os campos com seus frutos rejubilem\n     D7                          G\n   e exultem as florestas e as matas.\n\n[Refrão]\n   C         F6     C    Dm7     C/E     F      G  D7  G\nR. Hoje nasceu para nós um Salvador, que é Cristo, o Senhor!\n\n[Estrofe 4]\n      C                   Dm/F     C\n4. Na presença do Senhor, pois ele vem,\n   F/D                       Dm/G      C\n   porque vem para julgar a terra inteira.\n   F                      F#°     C\n   Governará o mundo com justiça,\n     D7                      G\n   e os povos julgará com lealdade.\n\n[Refrão Final]\n   C         F6     C    Dm7     C/E     F      G  D7  G\nR. Hoje nasceu para nós um Salvador, que é Cristo, o Senhor!"
+      },
+      {
+        "id": "dez-natalnoite-step5",
+        "step": 6,
+        "moment": "Aclamação ao Evangelho",
+        "title": "Aleluia, aleluia! Eu vos trago a Boa Nova!",
+        "author": "Música: D.R. | Anotação e versículo: Frei Telles Ramon, O. de M.",
+        "rhythm": "Solene (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-aleluia-eu-vos-trago-a-boa-nova-natal-noite.mp3",
+        "cifra": "[Intro]\nA  D  E/B  A  D  E/B  A  F#m  Bm  A\n\n[Refrão]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)\n\n[Versículo]\n   A                      F#m          Bm\nV. Eu vos trago a Boa Nova de uma grande alegria:\n   Bm                    D/A                E/G#\n   é que hoje vos nasceu o Salvador, Cristo, o Senhor!\n\n[Refrão Final]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)"
+      },
+      {
+        "id": "dez-natalnoite-step6",
+        "step": 7,
+        "moment": "Apresentação das Oferendas",
+        "title": "À noite, enquanto a cidade sonhava",
+        "author": "Letra e Música: José Acácio Santana",
+        "rhythm": "Balada / Moderado (6/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-a-noite-enquanto-a-cidade-sonhava-oferendas.mp3",
+        "cifra": "[Intro]\nA  E  A  F#m7  D  Bm  E  E7  A\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 1]\n      A             Bm    Bm/A\n1. A noite ficou tão clara,\n        E/G#   E         A\n   tão clara como de dia.\n      A       A7      D\n   Na gruta Jesus menino,\n      E       E7        A\n   humilde e pobre nascia.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 2]\n      A                 Bm   Bm/A\n2. No campo, junto aos rebanhos,\n      E/G#     E           A\n   alguns pastores dormiam,\n           A     A7       D\n   mas acordaram com os anjos,\n       E          E7      A\n   que glória a Deus repetiam.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 3]\n     A               Bm  Bm/A\n3. E foi assim que nasceu\n     E/G#   E         A\n   o Rei de toda a esperança\n          A     A7     D\n   nos braços da mãe Maria,\n      E       E7       A\n   em forma de uma criança.\n\n[Refrão Final]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!"
+      },
+      {
+        "id": "dez-natalnoite-step7",
+        "step": 8,
+        "moment": "Santo",
+        "title": "Santo (Senhor Deus do Universo)",
+        "author": "Música: Frei Adolfo Temme",
+        "rhythm": "Solene / Litúrgico (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
+        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
+      },
+      {
+        "id": "dez-natalnoite-step8",
+        "step": 9,
+        "moment": "Canto de Comunhão (Is 11)",
+        "title": "Da Cepa Brotou a Rama",
+        "author": "Letra e Música: Reginaldo Veloso",
+        "rhythm": "Balada e Canção (6/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Em",
+        "duration": 180,
+        "audioFile": "audios/lit-da-cepa-brotou-a-rama-comunhao-natal.mp3",
+        "cifra": "[Intro]\nEm  B7  Em  E  Am  Em  B7  Em\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 1]\n        Am           D7      G          C\n1. O Espírito de Deus sobre Ele pousará,\n         F#°               B7             Em\n   De saber, de entendimento este Espírito será.\n          Am           D7        G           C\n   De conselho e fortaleza, de ciência e de temor,\n        F#°            B7                Em\n   Achará sua alegria no temor do seu Senhor.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 2]\n         Am          D7        G          C\n2. Não será pela ilusão do olhar, do ouvir falar,\n          F#°            B7                       Em\n   Que Ele irá julgar os homens, como é praxe acontecer...\n           Am          D7          G         C\n   Mas os pobres desta terra com justiça julgará\n         F#°          B7                   Em\n   E dos fracos o direito ele é quem defenderá.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 3]\n        Am          D7       G          C\n3. A palavra de sua boca ferirá o violento\n          F#°             B7            Em\n   E o sopro de seus lábios matará o avarento...\n          Am         D7           G           C\n   A justiça é o cinto que circunda a sua cintura\n         F#°         B7              Em\n   E o manto da lealdade é a sua vestidura.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 4]\n          Am           D7       G           C\n4. Neste dia, neste dia o incrível, verdadeiro,\n          F#°              B7                Em\n   Coisa que nunca se viu, morar lobo com cordeiro...\n          Am           D7           G              C\n   A comer do mesmo pasto tigre, boi, burro e leão,\n           F#°        B7               Em\n   Por um menino guiados se confraternizarão.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 5]\n         Am         D7        G            C\n5. Um menino, uma criança com as feras a brincar\n          F#°               B7                Em\n   E nenhum mal, nenhum dano mais na terra se fará...\n         Am           D7           G          C\n   Da ciência do Senhor cheio o mundo estará,\n           F#°         B7                        Em\n   Como o sol inunda a terra e as águas enchem o mar.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 6]\n          Am           D7         G         C\n6. Neste dia, neste dia, o Senhor estenderá\n         F#°              B7            Em\n   Sua mão libertadora, pra seu Povo resgatar...\n         Am          D7          G          C\n   Estandarte para os povos o Senhor levantará,\n          F#°         B7                     Em\n   A seu povo, a sua Igreja toda a terra acorrerá.\n\n[Refrão]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)\n\n[Estrofe 7]\n        Am          D7         G            C\n7. A inveja, a opressão entre irmãos se acabará\n         F#°           B7             Em\n   E a comunhão de todos o inimigo vencerá...\n         Am           D7         G            C\n   Poderosa mão de Deus fez no Egito o mar secar;\n          F#°           B7              Em\n   Para o resto do seu povo um caminho abrirá.\n\n[Refrão Final]\n      Em               B7\nR. Da cepa brotou a rama,\n                  Em\n   da rama brotou a flor,\n      E             Am\n   da flor nasceu Maria,\n         Em       B7   Em\n   de Maria, o Salvador. (bis)"
+      },
+      {
+        "id": "dez-natalnoite-step9",
+        "step": 10,
+        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
+        "title": "Vem, Espírito Santo, vem!",
+        "author": "Refrão Orante - D.R.",
+        "rhythm": "Calmo, orante (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
+        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
+      },
+      {
+        "id": "dez-natalnoite-step10",
+        "step": 11,
+        "moment": "Saudação à Mãe do Senhor (Canto Final)",
+        "title": "Ó Mãe do Redentor!",
+        "author": "Letra: Liturgia das Horas | Música: Pe. José Weber",
+        "rhythm": "Solene (4/4 e 3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-o-mae-do-redentor-pe-jose-weber.mp3",
+        "cifra": "[Intro]\nC  F  C  Am  Dm  Am  G  C\n\n[Canto Mariano]\n   C           F           C   Am\nÓ Mãe do Redentor, do céu, ó porta,\n    Dm            Am            G\nao povo que caiu, socorre e exorta,\n           F                   C\npois busca levantar-se, Virgem pura,\n   Dm                       G\nnascendo o Criador da criatura:\n      F  G     Am            Dm\ntem piedade de nós e ouve, suave,\n   F        Dm              C\no anjo te saudando com seu Ave!"
+      }
+    ]
+  },
+  "2026-12-25": {
+    "dateKey": "2026-12-25",
+    "dateFormatted": "Sexta-feira, 25 de Dezembro de 2026",
+    "shortDate": "25/12",
+    "title": "Solenidade do Natal do Senhor — Missa do Dia",
+    "ano": "Ano B • Solenidade",
+    "cor": "Branco & Ouro (Natal)",
+    "bannerTheme": "gold",
+    "salmo": "Os confins do universo contemplaram a salvação do nosso Deus! (Sl 97[98])",
+    "status": "Ativa",
+    "songs": [
+      {
+        "id": "dez-nataldia-step1",
+        "step": 1,
+        "moment": "Refrão Orante Inicial",
+        "title": "Jesus, de todos Salvador",
+        "author": "Letra e Música: Taizé",
+        "rhythm": "Calmo, orante (3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-jesus-de-todos-salvador-taize.mp3",
+        "cifra": "[Intro]\nC  Dm  G  C  Dm  G\n\n[Refrão Orante]\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G\nnós te cantamos bendizendo o teu amor!\n\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G  (C)\nnós te cantamos bendizendo o teu amor!"
+      },
+      {
+        "id": "dez-nataldia-step2",
+        "step": 2,
+        "moment": "Canto de Abertura",
+        "title": "Nasceu-nos hoje um Menino!",
+        "author": "Letra e Música: Reginaldo Veloso",
+        "rhythm": "Marcha-rancho (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-nasceu-nos-hoje-um-menino-natal-dia.mp3",
+        "cifra": "[Intro]\nBm  Em  F#  Bm\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   Aleluia, Aleluia,\n         F#       Bm\n   Aleluia, Aleluia! (bis)\n\n[Estrofe 1]\n   Bm             F#    Bm\n1. Cantai, cantai ao Senhor,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#    Bm\n   Por maravilha tão grande,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   Por tal vitória e poder,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Por um amor tão fiel,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   Aleluia, Aleluia,\n         F#       Bm\n   Aleluia, Aleluia! (bis)\n\n[Estrofe 2]\n   Bm           F#    Bm\n2. A salvação resplendeu,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n            F#    Bm\n   Justiça, apareceu,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Toda a terra contemplou,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em             Bm\n   Com alegria aplaudi,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   Aleluia, Aleluia,\n         F#       Bm\n   Aleluia, Aleluia! (bis)\n\n[Estrofe 3]\n   Bm          F#   Bm\n3. Clarins, violões tocai,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#    Bm\n   Ao Rei Senhor aclamai,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Cante o mar, o universo,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em              Bm\n   Na presença do Senhor,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   Aleluia, Aleluia,\n         F#       Bm\n   Aleluia, Aleluia! (bis)\n\n[Estrofe 4]\n   Bm         F#    Bm\n4. Ao justo juiz que vem,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#  Bm\n   Por todo sempre amém,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   Glória ao Pai por seu Filho,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   A quem no Espírito vem,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão Final]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   Aleluia, Aleluia,\n         F#       Bm\n   Aleluia, Aleluia! (bis)"
+      },
+      {
+        "id": "dez-nataldia-step3",
+        "step": 3,
+        "moment": "Hino de Louvor",
+        "title": "Glória a Deus nas Alturas",
+        "author": "Grupo Palestrina de Curitiba (Comp.: Casimiro Vidal Nogueira)",
+        "rhythm": "Solene / Litúrgico (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-gloria-a-deus-nas-alturas-grupo-palestrina.mp3",
+        "cifra": "[Intro]\nE  B7  F#m  E  E7  A  E  B7  E\n\nE                  B7\nGlória a Deus nas alturas\n F#m               E\nGlória a Deus nas alturas\n E7                  A\nGlória a Deus nas alturas\n                    E         B7    E\nE paz na terra aos homens por Ele amados\n\n                      B7\nSenhor Deus, Rei dos céus\n                 F#m\nDeus Pai todo poderoso\n B7         E\nNós vos louvamos\nNós vos bendizemos\nNós vos adoramos\n    E7         A\nNós vos glorificamos\n               E\nNós vos damos graças\n   B7            E\nPor vossa imensa glória\n\n                              B7\nSenhor Jesus Cristo, Filho Unigênito, Senhor Deus\n  F#m        B7                 E\nCordeiro de Deus, Filho de Deus Pai\n                    B7       E\nVós que tirais o pecado do mundo\n         F#      B7\nTende piedade de nós\n E                  B7     E\nVós que tirais o pecado do mundo\n           B7       E\nAcolhei a nossa súplica\n           A      E         B7\nVós que estais à direita do Pai\n          E\nTende piedade de nós\n\n               B7                 E\nSó vós sois o Santo, só vós o Senhor\n          B7              E\nSó vós o Altíssimo, Jesus Cristo\n     B7         E\nCom o Espírito Santo\n        A          B7        E\nNa glória de Deus Pai. A---mém!"
+      },
+      {
+        "id": "dez-nataldia-step4",
+        "step": 4,
+        "moment": "Salmo Responsorial (Sl 97[98])",
+        "title": "Os confins do universo contemplaram!",
+        "author": "Letra: Lecionário Dominical | Música: Ir. Míria T. Kolling",
+        "rhythm": "Festivo (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Em",
+        "duration": 180,
+        "audioFile": "audios/lit-os-confins-do-universo-contemplaram-sl97.mp3",
+        "cifra": "[Intro]\nEm  Am  B7  Em\n\n[Refrão]\n      Em                    Am             B7           Em\nR. Os confins do universo contemplaram / a salvação do nosso Deus!\n\n[Estrofe 1]\n   Em                         Bm      Am              Em\n1. Cantai ao Senhor Deus um canto novo, / porque ele fez prodígios!\n   Em                        Am       Am              B7\n   Sua mão e o seu braço forte e santo / alcançaram-lhe a vitória.\n\n[Refrão]\n      Em                    Am             B7           Em\nR. Os confins do universo contemplaram / a salvação do nosso Deus!\n\n[Estrofe 2]\n     Em                    Bm     Am             Em\n2. O Senhor fez conhecer a salvação, / e às nações, sua justiça;\n     Em                      Am    Am              B7\n   Recordou o seu amor sempre fiel / pela casa de Israel.\n\n[Refrão]\n      Em                    Am             B7           Em\nR. Os confins do universo contemplaram / a salvação do nosso Deus!\n\n[Estrofe 3]\n      Em                    Bm       Am              Em\n3. Os confins do universo contemplaram / a salvação do nosso Deus.\n     Em                      Am       Am          B7\n   Aclamai o Senhor Deus, ó terra inteira, / alegrai-vos e exultai!\n\n[Refrão]\n      Em                    Am             B7           Em\nR. Os confins do universo contemplaram / a salvação do nosso Deus!\n\n[Estrofe 4]\n      Em                    Bm       Am           Em\n4. Cantai salmos ao Senhor ao som da arpa / e da cítara suave!\n     Em                        Am       Am              B7\n   Aclamai, com os clarins e as trombetas, / ao Senhor, o nosso Rei!\n\n[Refrão Final]\n      Em                    Am             B7           Em\nR. Os confins do universo contemplaram / a salvação do nosso Deus!"
+      },
+      {
+        "id": "dez-nataldia-step5",
+        "step": 5,
+        "moment": "Aclamação ao Evangelho",
+        "title": "Aleluia, aleluia! Despontou o santo dia!",
+        "author": "Música: D.R. | Anotação e versículo: Frei Telles Ramon, O. de M.",
+        "rhythm": "Solene (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-aleluia-despontou-o-santo-dia-natal-dia.mp3",
+        "cifra": "[Intro]\nA  D  E/B  A  D  E/B  A  F#m  Bm  A\n\n[Refrão]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)\n\n[Versículo]\n   A                      F#m\nV. Despontou o santo dia para nós:\n   Bm                  D/A\n   Ó nações, vinde adorar o Senhor Deus\n                            E/G#\n   porque hoje grande luz brilhou na terra.\n\n[Refrão Final]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)"
+      },
+      {
+        "id": "dez-nataldia-step6",
+        "step": 6,
+        "moment": "Apresentação das Oferendas",
+        "title": "À noite, enquanto a cidade sonhava",
+        "author": "Letra e Música: José Acácio Santana",
+        "rhythm": "Balada / Moderado (6/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-a-noite-enquanto-a-cidade-sonhava-oferendas.mp3",
+        "cifra": "[Intro]\nA  E  A  F#m7  D  Bm  E  E7  A\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 1]\n      A             Bm    Bm/A\n1. A noite ficou tão clara,\n        E/G#   E         A\n   tão clara como de dia.\n      A       A7      D\n   Na gruta Jesus menino,\n      E       E7        A\n   humilde e pobre nascia.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 2]\n      A                 Bm   Bm/A\n2. No campo, junto aos rebanhos,\n      E/G#     E           A\n   alguns pastores dormiam,\n           A     A7       D\n   mas acordaram com os anjos,\n       E          E7      A\n   que glória a Deus repetiam.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 3]\n     A               Bm  Bm/A\n3. E foi assim que nasceu\n     E/G#   E         A\n   o Rei de toda a esperança\n          A     A7     D\n   nos braços da mãe Maria,\n      E       E7       A\n   em forma de uma criança.\n\n[Refrão Final]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm       E     A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!"
+      },
+      {
+        "id": "dez-nataldia-step7",
+        "step": 7,
+        "moment": "Santo",
+        "title": "Santo (Senhor Deus do Universo)",
+        "author": "Música: Frei Adolfo Temme",
+        "rhythm": "Solene / Litúrgico (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
+        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
+      },
+      {
+        "id": "dez-nataldia-step8",
+        "step": 8,
+        "moment": "Canto de Comunhão (Jo 1)",
+        "title": "A luz resplandeceu em plena escuridão",
+        "author": "Letra e Música: Reginaldo Veloso",
+        "rhythm": "Refrão: 6/8 | Estrofes: 2/4",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Em",
+        "duration": 180,
+        "audioFile": "audios/lit-a-luz-resplandeceu-em-plena-escuridao-natal-dia.mp3",
+        "cifra": "[Intro]\nEm  B7  Em  E7  Am  Em  B7  Em\n\n[Refrão]\n     Em              B7               Em\nR. A luz resplandeceu em plena escuridão,\n       E7             Am        Em    B7    Em\n   jamais irão as trevas vencer o seu clarão! (bis)\n\n[Estrofe 1]\n      Em\n1. De tudo existe um começo\n   E             Am\n   e no começo de tudo.\n          B7         Em\n   Era o Verbo, sim, o Verbo,\n          F#7        B7\n   pelo qual existe tudo!\n\n   Em\n   Voltado pra Deus estava\n     E             Am\n   o Verbo que era Deus,\n     B7             Em\n   e nada de quanto existe\n       F#7        B7\n   sem Ele apareceu!\n\n   Em\n   É n’Ele que estava a vida,\n     E                 Am\n   a vida que é luz dos homens,\n     B7             Em\n   a luz nas trevas resplende,\n        F#7           B7\n   e as trevas não compreendem.\n[Refrão]\n     Em              B7               Em\nR. A luz resplandeceu em plena escuridão,\n       E7             Am        Em    B7    Em\n   jamais irão as trevas vencer o seu clarão! (bis)\n\n[Estrofe 2]\n      Em\n2. Um homem por Deus mandado,\n   E            Am\n   seu nome era João,\n          B7        Em\n   veio a luz testemunhar\n          F#7        B7\n   para o mundo acreditar...\n\n    Em\n   João, ele não era a luz,\n     E             Am\n   veio a luz testemunhar;\n       B7            Em\n   luz verdadeira era o Verbo,\n       F#7           B7\n   que veio ao mundo brilhar.\n\n     Em\n   A iluminar todo homem\n     E              Am\n   o Verbo estava no mundo,\n       B7             Em\n   por quem o mundo existia,\n       F#7         B7\n   mas não o reconhecia.\n[Refrão]\n     Em              B7               Em\nR. A luz resplandeceu em plena escuridão,\n       E7             Am        Em    B7    Em\n   jamais irão as trevas vencer o seu clarão! (bis)\n\n[Estrofe 3]\n      Em\n3. Veio ao que lhe pertencia,\n       E              Am\n   mas os seus não o acolheram\n     B7               Em\n   porém, quem o recebia,\n      F#7               B7\n   os que no seu nome creram.\n\n      Em\n   Filhos de Deus se tornaram,\n     E              Am\n   o Verbo deu tal poder,\n     B7               Em\n   e assim nasceram de Deus\n     F#7              B7\n   e não de humano querer!\n\n     Em\n   O Verbo, então, fez-se carne,\n     E              Am\n   veio entre nós acampar\n     B7              Em\n   e sua glória nós vimos,\n       F#7             B7\n   glória que seu Pai lhe dá.\n[Refrão]\n     Em              B7               Em\nR. A luz resplandeceu em plena escuridão,\n       E7             Am        Em    B7    Em\n   jamais irão as trevas vencer o seu clarão! (bis)\n\n[Estrofe 4]\n     Em\n4. Único Filho do Pai,\n      E                Am\n   de graça e verdade pleno,\n      B7             Em\n   de sua imensa riqueza\n     F#7              B7\n   graças, sem fim, recebemos.\n\n        Em\n   Quem deu a lei foi Moisés,\n     E                  Am\n   porém, a graça e a verdade,\n     B7               Em\n   somente, por Jesus Cristo\n      F#7            B7\n   chegam à realidade!\n\n      Em\n   Ninguém jamais viu a Deus;\n     E             Am\n   o Filho Único, então,\n       B7              Em\n   que está no seio do Pai,\n       F#7         B7\n   nos fez a revelação.\n[Refrão Final]\n     Em              B7               Em\nR. A luz resplandeceu em plena escuridão,\n       E7             Am        Em    B7    Em\n   jamais irão as trevas vencer o seu clarão! (bis)"
+      },
+      {
+        "id": "dez-nataldia-step9",
+        "step": 9,
+        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
+        "title": "Vem, Espírito Santo, vem!",
+        "author": "Refrão Orante - D.R.",
+        "rhythm": "Calmo, orante (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
+        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
+      },
+      {
+        "id": "dez-nataldia-step10",
+        "step": 10,
+        "moment": "Saudação à Mãe do Senhor (Canto Final)",
+        "title": "Ó Mãe do Redentor!",
+        "author": "Letra: Liturgia das Horas | Música: Pe. José Weber",
+        "rhythm": "Solene (4/4 e 3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-o-mae-do-redentor-pe-jose-weber.mp3",
+        "cifra": "[Intro]\nC  F  C  Am  Dm  Am  G  C\n\n[Canto Mariano]\n   C           F           C   Am\nÓ Mãe do Redentor, do céu, ó porta,\n    Dm            Am            G\nao povo que caiu, socorre e exorta,\n           F                   C\npois busca levantar-se, Virgem pura,\n   Dm                       G\nnascendo o Criador da criatura:\n      F  G     Am            Dm\ntem piedade de nós e ouve, suave,\n   F        Dm              C\no anjo te saudando com seu Ave!"
       }
     ]
   }

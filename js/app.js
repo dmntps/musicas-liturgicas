@@ -811,21 +811,75 @@ function getNextUpcomingMassKey(catalog = getActiveCatalog()) {
   return keys.find(k => k >= todayKey) || keys[keys.length - 1];
 }
 
-function getHomologatedAlternativesForSong(song) {
-  if (!song || typeof cantosAlternativosHomologados === "undefined" || !cantosAlternativosHomologados) {
-    return [];
+function getSwappedSongsMap(dateKey = appState.activeDateKey) {
+  if (!dateKey) return {};
+  try {
+    const raw = localStorage.getItem(`liturgia_swapped_songs_${dateKey}`);
+    return raw ? JSON.parse(raw) : {};
+  } catch (e) {
+    return {};
   }
+}
+
+function saveSwappedSongsMap(map, dateKey = appState.activeDateKey) {
+  if (!dateKey) return;
+  try {
+    if (!map || Object.keys(map).length === 0) {
+      localStorage.removeItem(`liturgia_swapped_songs_${dateKey}`);
+    } else {
+      localStorage.setItem(`liturgia_swapped_songs_${dateKey}`, JSON.stringify(map));
+    }
+  } catch (e) {
+    console.warn("Não foi possível salvar a troca de música:", e);
+  }
+}
+
+function getFixedPartCategoryForSong(song) {
+  if (!song) return null;
   const momentLower = String(song.moment || "").toLowerCase();
-  if (cantosAlternativosHomologados[song.moment]) {
-    return cantosAlternativosHomologados[song.moment];
+  const titleLower = String(song.title || "").toLowerCase();
+  if (momentLower.includes("acendimento") || momentLower.includes("vela")) return null;
+  if (momentLower.includes("aspers")) return "Aspersão";
+  if (momentLower.includes("penitenci") || momentLower.includes("kyrie")) return "Ato Penitencial";
+  if (momentLower.includes("louvor") || momentLower.includes("glória") || momentLower.includes("gloria")) return "Hino de Louvor";
+  if ((momentLower.startsWith("santo") || momentLower.includes("eucarística")) && !momentLower.includes("espírito")) return "Santo / Aclamação Eucarística";
+  if (momentLower.includes("cordeiro") || momentLower.includes("fração")) return "Cordeiro de Deus";
+  if (momentLower.includes("amém") || momentLower.includes("amem") || momentLower.includes("doxologia")) return "Doxologia / Amém";
+  if (titleLower.startsWith("santo")) return "Santo / Aclamação Eucarística";
+  return null;
+}
+
+function getHomologatedAlternativesForSong(song) {
+  if (!song) return [];
+  const category = getFixedPartCategoryForSong(song);
+  const merged = [];
+  const seenTitles = new Set();
+
+  const normKey = (item) => String(item.title || "").split("—")[0].replace(/\s+/g, " ").trim().toLowerCase();
+
+  const pushUnique = (list) => {
+    if (!Array.isArray(list)) return;
+    list.forEach(item => {
+      const key = normKey(item);
+      if (key && !seenTitles.has(key)) {
+        seenTitles.add(key);
+        merged.push(item);
+      }
+    });
+  };
+
+  if (typeof partesFixasCatalogo !== "undefined" && partesFixasCatalogo && category) {
+    pushUnique(partesFixasCatalogo[category]);
   }
-  if (momentLower.includes("louvor")) {
-    return cantosAlternativosHomologados["Hino de Louvor"] || [];
+  if (typeof cantosAlternativosHomologados !== "undefined" && cantosAlternativosHomologados) {
+    if (cantosAlternativosHomologados[song.moment]) {
+      pushUnique(cantosAlternativosHomologados[song.moment]);
+    }
+    if (category && cantosAlternativosHomologados[category]) {
+      pushUnique(cantosAlternativosHomologados[category]);
+    }
   }
-  if (momentLower.startsWith("santo") || momentLower.includes("eucarística")) {
-    return cantosAlternativosHomologados["Santo / Aclamação Eucarística"] || [];
-  }
-  return [];
+  return merged;
 }
 
 function switchActiveFolheto(folhetoId) {
@@ -955,6 +1009,31 @@ const LITURGICAL_THEMES = {
 };
 
 const THEME_CYCLE_KEYS = ["Verde", "Roxo", "Branco", "Vermelho"];
+
+const GLOBAL_THEME_META_COLORS = {
+  green: "#1f6f43",
+  purple: "#6b21a8",
+  rose: "#be185d",
+  mariano: "#1d4ed8",
+  gold: "#b45309",
+  white: "#b45309",
+  red: "#b91c1c"
+};
+
+function applyGlobalLiturgicalTheme(bannerTheme) {
+  const themeKey = (bannerTheme && GLOBAL_THEME_META_COLORS[bannerTheme]) ? bannerTheme : "green";
+  if (document.documentElement) {
+    if (themeKey === "green") {
+      document.documentElement.removeAttribute("data-liturgical-theme");
+    } else {
+      document.documentElement.setAttribute("data-liturgical-theme", themeKey);
+    }
+  }
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) {
+    metaTheme.setAttribute("content", GLOBAL_THEME_META_COLORS[themeKey]);
+  }
+}
 
 function applyLiturgicalTheme(themeKey) {
   const theme = LITURGICAL_THEMES[themeKey] || LITURGICAL_THEMES["Verde"];
@@ -1422,7 +1501,13 @@ function renderMassesHub(monthFilter = "todos", searchQuery = "") {
       pillBadgeHtml = titleLower.includes("imaculada")
         ? '<span class="mariano-pill">👑 Imaculada</span>'
         : '<span class="mariano-pill">👑 Solenidade Mariana</span>';
-    } else if (isGold) pillBadgeHtml = '<span class="gold-pill">👑 Cristo Rei</span>';
+    } else if (isGold) {
+      pillBadgeHtml = titleLower.includes("natal")
+        ? '<span class="gold-pill">⭐ Natal</span>'
+        : (titleLower.includes("cristo rei")
+          ? '<span class="gold-pill">👑 Cristo Rei</span>'
+          : '<span class="gold-pill">✨ Solenidade</span>');
+    }
     else if (isRose) pillBadgeHtml = '<span class="rose-pill">🌸 Gaudete</span>';
     else if (isPurple) pillBadgeHtml = '<span class="purple-pill">🕯️ Advento</span>';
 
@@ -1909,6 +1994,46 @@ function loginSuccess(user) {
 
   openMassesScreen();
   showToast(`✝ Bem-vindo, ${shortDisplayName}! Escolha a missa.`);
+  showOneTimeNatalNoticeIfNeeded();
+}
+
+const NATAL_NOTICE_STORAGE_KEY = "liturgia_aviso_natal_2026_visto";
+function showOneTimeNatalNoticeIfNeeded() {
+  try {
+    if (localStorage.getItem(NATAL_NOTICE_STORAGE_KEY) === "1") return;
+  } catch (e) {
+    return;
+  }
+  const modal = document.getElementById("natalNoticeModal");
+  if (!modal) return;
+
+  const markSeenAndClose = () => {
+    try { localStorage.setItem(NATAL_NOTICE_STORAGE_KEY, "1"); } catch (e) {}
+    modal.classList.add("hidden");
+  };
+
+  if (modal.dataset.bound !== "1") {
+    modal.dataset.bound = "1";
+    const btnClose = document.getElementById("btnCloseNatalNotice");
+    const btnDismiss = document.getElementById("btnDismissNatalNotice");
+    const btnView = document.getElementById("btnViewNatalMass");
+    if (btnClose) btnClose.addEventListener("click", markSeenAndClose);
+    if (btnDismiss) btnDismiss.addEventListener("click", markSeenAndClose);
+    if (btnView) {
+      btnView.addEventListener("click", () => {
+        markSeenAndClose();
+        selectMassDate("2026-12-24");
+        openHomeScreenForMass("2026-12-24");
+      });
+    }
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) markSeenAndClose();
+    });
+  }
+
+  setTimeout(() => {
+    modal.classList.remove("hidden");
+  }, 350);
 }
 
 function logoutUser(reasonMessage = "") {
@@ -2089,9 +2214,32 @@ function selectMassDate(dateKey) {
   localStorage.setItem("liturgia_selected_mass_date", dateKey);
   appState.activeMissa = JSON.parse(JSON.stringify(selectedMass.songs));
 
-  // Preservar cifra original de fábrica, hidratar ajustes, tons e capotraste salvos pelo músico
+  // Preservar canto original de fábrica, hidratar trocas pontuais, cifras editadas, tons e capotraste salvos
+  const swappedMap = getSwappedSongsMap(dateKey);
   const customCifras = getCustomCifrasMap(dateKey);
   appState.activeMissa.forEach(s => {
+    s.factoryDefault = {
+      title: s.title,
+      author: s.author,
+      rhythm: s.rhythm || "",
+      tone: s.tone,
+      audioFile: s.audioFile || "",
+      folhetoLabel: s.folhetoLabel || "",
+      cifra: s.cifra
+    };
+    if (swappedMap[s.id]) {
+      const sw = swappedMap[s.id];
+      s.title = sw.title;
+      s.author = sw.author;
+      s.rhythm = sw.rhythm !== undefined ? sw.rhythm : (s.rhythm || "");
+      s.tone = sw.tone;
+      s.audioFile = sw.audioFile !== undefined ? sw.audioFile : "";
+      s.folhetoLabel = sw.folhetoLabel || `${s.folhetoLabel} (Personalizado)`;
+      s.cifra = sw.cifra;
+      s.isSwapped = true;
+    } else {
+      s.isSwapped = false;
+    }
     s.factoryCifra = s.cifra;
     if (customCifras[s.id]) {
       s.cifra = customCifras[s.id];
@@ -2115,7 +2263,10 @@ function selectMassDate(dateKey) {
     dom.audioHeaderSubtitle.innerText = `${selectedMass.shortDate}/2026 • ${shortTitle}`;
   }
 
-  // 2. Atualizar Banner da Home e Tematização Litúrgica (Verde, Ouro, Roxo, Rosa, Mariano)
+  // 2. Atualizar Tema Litúrgico Global (Roteiro, Ouvir Músicas, Modo Palco, Mini-Player e Barra do Navegador)
+  applyGlobalLiturgicalTheme(selectedMass.bannerTheme || "green");
+
+  // Atualizar Banner da Home e Tematização Litúrgica (Verde, Ouro, Roxo, Rosa, Mariano)
   if (dom.bannerTitle) dom.bannerTitle.innerText = selectedMass.title;
   if (dom.bannerDate) dom.bannerDate.innerText = `${selectedMass.dateFormatted} • ${selectedMass.ano}`;
   if (dom.bannerSalmo) dom.bannerSalmo.innerText = `Salmo: ${selectedMass.salmo}`;
@@ -2575,6 +2726,19 @@ function saveCurrentStageTone() {
 
   localStorage.setItem(getToneStorageKey(song.id), transposition);
   localStorage.setItem(getCapoStorageKey(song.id), capo);
+  if (song.isSwapped) {
+    const swappedMap = getSwappedSongsMap(appState.activeDateKey);
+    swappedMap[song.id] = {
+      title: song.title,
+      author: song.author,
+      rhythm: song.rhythm || "",
+      tone: song.tone,
+      audioFile: song.audioFile || "",
+      folhetoLabel: song.folhetoLabel || "",
+      cifra: song.factoryCifra || song.cifra
+    };
+    saveSwappedSongsMap(swappedMap, appState.activeDateKey);
+  }
   renderHomeSongs();
 
   const currentTone = transposeChord(song.tone, transposition);
@@ -3187,9 +3351,12 @@ function startRehearsalAudio(options = {}) {
   // Se a música possuir arquivo MP3 real mapeado
   if (song && song.audioFile && dom.realAudioElement) {
     appState.isSwitchingTrack = true;
+    const currentSrcDecoded = (() => {
+      try { return decodeURIComponent(dom.realAudioElement.src || ""); } catch (e) { return dom.realAudioElement.src || ""; }
+    })();
     const needsNewSrc = options.forceReloadSrc
       || !dom.realAudioElement.src
-      || !dom.realAudioElement.src.includes(song.audioFile);
+      || !currentSrcDecoded.includes(song.audioFile);
 
     if (needsNewSrc) {
       dom.realAudioElement.src = song.audioFile;
@@ -3198,7 +3365,9 @@ function startRehearsalAudio(options = {}) {
     if (options.resetTime) {
       dom.realAudioElement.currentTime = 0;
       appState.audioCurrentTime = 0;
-    } else if (appState.audioCurrentTime > 0 && !isNaN(dom.realAudioElement.duration)) {
+    } else if (needsNewSrc && appState.audioCurrentTime > 0 && !isNaN(dom.realAudioElement.duration)) {
+      dom.realAudioElement.currentTime = appState.audioCurrentTime;
+    } else if (!needsNewSrc && appState.audioCurrentTime > 0 && !isNaN(dom.realAudioElement.duration) && Math.abs((dom.realAudioElement.currentTime || 0) - appState.audioCurrentTime) > 1.5) {
       dom.realAudioElement.currentTime = appState.audioCurrentTime;
     }
 
@@ -3238,7 +3407,12 @@ function startRehearsalAudio(options = {}) {
 function stopRehearsalAudio() {
   appState.isSwitchingTrack = false;
   if (dom.realAudioElement) {
-    try { dom.realAudioElement.pause(); } catch(e){}
+    try {
+      if (!isNaN(dom.realAudioElement.currentTime) && dom.realAudioElement.currentTime > 0) {
+        appState.audioCurrentTime = dom.realAudioElement.currentTime;
+      }
+      dom.realAudioElement.pause();
+    } catch(e){}
   }
   if (appState.audioInterval) {
     clearInterval(appState.audioInterval);
@@ -3360,10 +3534,76 @@ function playHarmonicArpeggio() {
 // ========================================================
 // MODAL DE TROCA PONTUAL DE MÚSICA [⇄ Trocar]
 // ========================================================
+function applySongSwapAndRefresh(updatedSong, toastMessage, persistSwapData = null) {
+  stopRehearsalAudio();
+  if (typeof closeStageSongEditor === "function" && stageEditorState && stageEditorState.active) {
+    closeStageSongEditor();
+  }
+
+  // Limpar sessão/cache do elemento <audio> para garantir que a guia "Ouvir Músicas" carregue o novo MP3
+  appState.hasActiveAudioSession = false;
+  appState.audioPlayingDateKey = null;
+  appState.audioCurrentTime = 0;
+  appState.audioDuration = 0;
+  if (dom.realAudioElement) {
+    try {
+      dom.realAudioElement.pause();
+      if (updatedSong.audioFile) {
+        dom.realAudioElement.src = updatedSong.audioFile;
+      } else {
+        dom.realAudioElement.removeAttribute("src");
+      }
+      dom.realAudioElement.load();
+    } catch (e) {}
+  }
+
+  appState.activeMissa[appState.currentStageIndex] = updatedSong;
+
+  // Persistir ou remover troca no localStorage para esta missa
+  const swappedMap = getSwappedSongsMap(appState.activeDateKey);
+  if (persistSwapData) {
+    swappedMap[updatedSong.id] = persistSwapData;
+  } else {
+    delete swappedMap[updatedSong.id];
+  }
+  saveSwappedSongsMap(swappedMap, appState.activeDateKey);
+
+  // Resetar transposição e capo da música substituída e remover ajuste personalizado anterior desse slot
+  appState.stageTranspositions[updatedSong.id] = 0;
+  appState.stageCapos[updatedSong.id] = 0;
+  localStorage.removeItem(`tom_missa_${appState.activeDateKey}_${updatedSong.id}`);
+  localStorage.removeItem(`capo_missa_${appState.activeDateKey}_${updatedSong.id}`);
+  const customMap = getCustomCifrasMap(appState.activeDateKey);
+  if (customMap[updatedSong.id]) {
+    delete customMap[updatedSong.id];
+    saveCustomCifrasMap(customMap, appState.activeDateKey);
+  }
+
+  dom.swapModal.classList.add("hidden");
+  renderMomentsStepper();
+  renderCurrentStageSong();
+  renderHomeSongs();
+  renderAudioTracksList();
+
+  // Sincronizar o deck da Tela 3 (Ouvir Músicas) caso esteja apontando para esta mesma faixa
+  if (appState.currentAudioTrackIndex === appState.currentStageIndex) {
+    if (dom.deckMomentBadge) dom.deckMomentBadge.innerText = `${updatedSong.step || (appState.currentStageIndex + 1)}. ${updatedSong.moment}`;
+    if (dom.deckSongTitle) dom.deckSongTitle.innerText = updatedSong.title;
+    const rhythmPart = updatedSong.rhythm ? ` • Ritmo: ${updatedSong.rhythm}` : "";
+    if (dom.deckSongMeta) dom.deckSongMeta.innerText = `${updatedSong.author} • Tom Original: ${updatedSong.tone}${rhythmPart}`;
+    if (dom.deckLyricsText) dom.deckLyricsText.innerText = extractCleanLyrics(updatedSong.cifra);
+    if (dom.deckStatusBadge) dom.deckStatusBadge.innerText = updatedSong.audioFile ? "🔊 Pronto para Ouvir" : "🎹 Sintetizador de Apoio";
+  }
+
+  updateAudioDisplay();
+  updateGlobalMiniPlayer();
+  showToast(toastMessage);
+}
+
 function openSwapModal() {
   const currentSong = appState.activeMissa[appState.currentStageIndex];
   const alternatives = getHomologatedAlternativesForSong(currentSong);
-  if (!alternatives || alternatives.length < 2) {
+  if (!alternatives || (alternatives.length < 2 && !currentSong.isSwapped)) {
     showToast("Este momento possui apenas o canto oficial homologado.");
     return;
   }
@@ -3371,52 +3611,67 @@ function openSwapModal() {
   dom.swapModalTitle.innerText = `Trocar: ${currentSong.moment}`;
   dom.swapOptionsContainer.innerHTML = "";
 
+  // Se o canto foi trocado, oferecer botão de restauração do padrão da missa
+  if (currentSong.isSwapped && currentSong.factoryDefault) {
+    const restoreCard = document.createElement("div");
+    restoreCard.className = "swap-item-card";
+    restoreCard.style.borderColor = "var(--accent, #2e7d32)";
+    restoreCard.innerHTML = `
+      <div class="swap-item-info">
+        <h4>↩️ Restaurar padrão da missa: ${currentSong.factoryDefault.title}</h4>
+        <p>${currentSong.factoryDefault.author} • Tom: ${currentSong.factoryDefault.tone}</p>
+      </div>
+      <button class="btn-select-swap">Restaurar</button>
+    `;
+    restoreCard.addEventListener("click", () => {
+      const def = currentSong.factoryDefault;
+      const restoredSong = {
+        ...currentSong,
+        title: def.title,
+        author: def.author,
+        rhythm: def.rhythm,
+        tone: def.tone,
+        audioFile: def.audioFile,
+        folhetoLabel: def.folhetoLabel,
+        cifra: def.cifra,
+        factoryCifra: def.cifra,
+        isSwapped: false
+      };
+      applySongSwapAndRefresh(restoredSong, `↩️ "${def.title}" restaurado para ${currentSong.moment}!`, null);
+    });
+    dom.swapOptionsContainer.appendChild(restoreCard);
+  }
+
   alternatives.forEach(alt => {
+    const isCurrent = String(alt.title || "").trim().toLowerCase() === String(currentSong.title || "").trim().toLowerCase();
     const card = document.createElement("div");
     card.className = "swap-item-card";
-    const audioBadge = alt.audioFile ? " • 🎧 Áudio MP3" : "";
+    const audioBadge = alt.audioFile ? " • 🎧 Áudio" : " • 🎹 Sem MP3";
     card.innerHTML = `
       <div class="swap-item-info">
-        <h4>${alt.title}</h4>
+        <h4>${alt.title}${isCurrent ? " ✅" : ""}</h4>
         <p>${alt.author} • Tom: ${alt.tone} • ${alt.folhetoLabel}${audioBadge}</p>
       </div>
-      <button class="btn-select-swap">Escolher</button>
+      <button class="btn-select-swap">${isCurrent ? "Em uso" : "Escolher"}</button>
     `;
 
     card.addEventListener("click", () => {
-      stopRehearsalAudio();
-      if (typeof closeStageSongEditor === "function" && stageEditorState && stageEditorState.active) {
-        closeStageSongEditor();
-      }
-      // Substituir a música pontualmente mantendo as demais da missa (preservando áudio e ritmo)
-      appState.activeMissa[appState.currentStageIndex] = {
-        ...currentSong,
+      const swapData = {
         title: alt.title,
         author: alt.author,
         rhythm: alt.rhythm || currentSong.rhythm || "",
         tone: alt.tone,
         audioFile: alt.audioFile !== undefined ? alt.audioFile : "",
         folhetoLabel: `${alt.folhetoLabel} (Personalizado)`,
-        cifra: alt.cifra,
-        factoryCifra: alt.cifra
+        cifra: alt.cifra
       };
-
-      // Resetar transposição e capo da música substituída e remover ajuste personalizado anterior desse slot
-      appState.stageTranspositions[currentSong.id] = 0;
-      appState.stageCapos[currentSong.id] = 0;
-      const customMap = getCustomCifrasMap(appState.activeDateKey);
-      if (customMap[currentSong.id]) {
-        delete customMap[currentSong.id];
-        saveCustomCifrasMap(customMap, appState.activeDateKey);
-      }
-
-      dom.swapModal.classList.add("hidden");
-      renderMomentsStepper();
-      renderCurrentStageSong();
-      renderHomeSongs();
-      renderAudioTracksList();
-
-      showToast(`✅ "${alt.title}" definido para ${currentSong.moment}!`);
+      const updatedSong = {
+        ...currentSong,
+        ...swapData,
+        factoryCifra: alt.cifra,
+        isSwapped: true
+      };
+      applySongSwapAndRefresh(updatedSong, `✅ "${alt.title}" definido para ${currentSong.moment}!`, swapData);
     });
 
     dom.swapOptionsContainer.appendChild(card);
@@ -3716,6 +3971,11 @@ function toggleStageSongEditor() {
 }
 
 function closeStageSongEditor() {
+  try {
+    if (typeof stageEditorState === "undefined" || !stageEditorState) return;
+  } catch (e) {
+    return;
+  }
   const wasActive = stageEditorState && stageEditorState.active;
   stageEditorState.active = false;
   stageEditorState.songId = null;

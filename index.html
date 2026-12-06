@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261204e">
   <!-- Google Fonts: Inter para interface moderna e JetBrains Mono para cifras alinhadas -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -776,6 +776,24 @@
       </div>
     </div>
 
+    <!-- MODAL DE AVISO ÚNICO — NOVIDADE MISSAS DE NATAL 2026 -->
+    <div class="modal-overlay hidden" id="natalNoticeModal">
+      <div class="modal-card modal-install-guide" style="border: 2px solid var(--color-gold, #c69214);">
+        <button class="btn-close-modal" id="btnCloseNatalNotice">✕</button>
+        <div class="modal-header">
+          <div style="font-size: 2.2rem; margin-bottom: 6px;">⭐</div>
+          <h3>Missas de Natal já disponíveis!</h3>
+          <p>Já liberamos o repertório completo da <strong>Solenidade do Natal do Senhor</strong> para ensaio:</p>
+        </div>
+        <div style="text-align: left; font-size: 0.9rem; line-height: 1.5; margin: 12px 0 18px; padding: 12px 14px; border-radius: 12px; background: #fef8e7; color: #5c3a00; border: 1px solid #f5d680;">
+          <div>📅 <strong>24/12 — Missa da Noite</strong> (incluindo <em>Anúncio do Natal / Kalenda 2026</em> com áudio)</div>
+          <div style="margin-top: 6px;">📅 <strong>25/12 — Missa do Dia</strong> (cifras revisadas e áudios completos)</div>
+        </div>
+        <button type="button" class="btn-primary-block" id="btnViewNatalMass">⭐ Conferir Missa de 24/12</button>
+        <button type="button" class="btn-text-secondary" id="btnDismissNatalNotice" style="margin-top: 8px; width: 100%;">Entendi, fechar aviso</button>
+      </div>
+    </div>
+
     <!-- MINI-PLAYER PERSISTENTE ENTRE TELAS -->
     <div id="globalMiniPlayer" class="global-mini-player hidden">
       <button type="button" class="mini-player-info" id="miniPlayerOpenAudio" title="Abrir console de áudio">
@@ -800,9 +818,10 @@
   </div>
 
   <!-- Dados homologados reais das celebrações -->
-  <script src="js/dados_reais.js"></script>
-  <script src="js/dados_o_domingo.js"></script>
+  <script src="js/dados_reais.js?v=20261206h"></script>
+  <script src="js/dados_o_domingo.js?v=20261204d"></script>
+  <script src="js/partes_fixas.js?v=20261204d"></script>
   <!-- Lógica da Aplicação -->
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=20261206i"></script>
 </body>
 </html>
