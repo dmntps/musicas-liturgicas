@@ -1338,6 +1338,9 @@ function setupAuthEvents() {
 // GERENCIADOR CENTRAL DE TELAS (Garante 100% Tela Cheia no Celular)
 // ========================================================
 function hideAllScreens() {
+  if (typeof setStageFocusMode === "function" && appState.stageFocusMode) {
+    setStageFocusMode(false);
+  }
   if (dom.authScreen) dom.authScreen.classList.add("hidden");
   if (dom.massesScreen) dom.massesScreen.classList.add("hidden");
   if (dom.homeScreen) dom.homeScreen.classList.add("hidden");
@@ -2535,6 +2538,7 @@ function setupStageEvents() {
   dom.btnStageFontUp.addEventListener("click", () => {
     if (appState.stageFontSize < 26) {
       appState.stageFontSize += 2;
+      appState.stageManualFontOverride = true;
       try { localStorage.setItem("liturgia_stage_font_size", appState.stageFontSize); } catch (e) {}
       dom.stageCifraPre.style.fontSize = `${appState.stageFontSize}px`;
       const visualWrap = document.getElementById("stageVisualWrap");
@@ -2547,6 +2551,7 @@ function setupStageEvents() {
   dom.btnStageFontDown.addEventListener("click", () => {
     if (appState.stageFontSize > 10) {
       appState.stageFontSize -= 2;
+      appState.stageManualFontOverride = true;
       try { localStorage.setItem("liturgia_stage_font_size", appState.stageFontSize); } catch (e) {}
       dom.stageCifraPre.style.fontSize = `${appState.stageFontSize}px`;
       const visualWrap = document.getElementById("stageVisualWrap");
@@ -2769,9 +2774,93 @@ function changeStageCapo(delta) {
   }
 }
 
+// ========================================================
+// 🎯 STAGE UX V2 (Padrão Global: Auto-Fit sem quebra, Paisagem Compacto & Modo Foco)
+// ========================================================
+function isStageUxV2Mass() {
+  return true;
+}
+
+function setStageFocusMode(enabled) {
+  const isV2 = isStageUxV2Mass();
+  const active = Boolean(enabled && isV2);
+  appState.stageFocusMode = active;
+  if (dom.stageScreen) {
+    dom.stageScreen.classList.toggle("stage-focus-mode", active);
+  }
+  const exitBtn = document.getElementById("btnExitFocusFloating");
+  if (exitBtn) {
+    exitBtn.classList.toggle("hidden", !active);
+  }
+  const song = appState.activeMissa && appState.activeMissa[appState.currentStageIndex];
+  if (isV2 && song && !appState.stageManualFontOverride) {
+    requestAnimationFrame(() => applyStageAutoFitFont(song));
+  }
+}
+
+function applyStageAutoFitFont(song) {
+  if (!isStageUxV2Mass() || !song || !dom.stageCifraPre) return;
+  const cifraBox = dom.stageCifraPre.closest(".stage-cifra-box");
+  if (!cifraBox) return;
+  const boxWidth = cifraBox.clientWidth - 26;
+  if (!boxWidth || boxWidth <= 100) return;
+
+  const lines = String(song.cifra || "").split(/\r?\n/);
+  let maxChars = 0;
+  lines.forEach(l => {
+    const len = l.replace(/\s+$/, "").length;
+    if (len > maxChars) maxChars = len;
+  });
+  if (maxChars < 20) maxChars = 20;
+
+  // JetBrains Mono char width ~ 0.615 * fontSize
+  const idealPx = boxWidth / (maxChars * 0.615);
+  const clampedPx = Math.max(10.5, Math.min(appState.stageFontSize || 14, Math.floor(idealPx * 10) / 10));
+  dom.stageCifraPre.style.fontSize = `${clampedPx}px`;
+}
+
+function setupStageUxV2Events() {
+  const btnFocus = document.getElementById("btnStageFocusMode");
+  const btnExitFocus = document.getElementById("btnExitFocusFloating");
+  if (btnFocus && btnFocus.dataset.bound !== "1") {
+    btnFocus.dataset.bound = "1";
+    btnFocus.addEventListener("click", () => setStageFocusMode(!appState.stageFocusMode));
+  }
+  if (btnExitFocus && btnExitFocus.dataset.bound !== "1") {
+    btnExitFocus.dataset.bound = "1";
+    btnExitFocus.addEventListener("click", () => setStageFocusMode(false));
+  }
+  if (!window._stageUxV2ResizeBound) {
+    window._stageUxV2ResizeBound = true;
+    const onResize = () => {
+      if (appState.currentScreen === "stage" && isStageUxV2Mass() && !appState.stageManualFontOverride) {
+        const song = appState.activeMissa && appState.activeMissa[appState.currentStageIndex];
+        if (song) applyStageAutoFitFont(song);
+      }
+    };
+    window.addEventListener("resize", onResize);
+    window.addEventListener("orientationchange", () => setTimeout(onResize, 120));
+  }
+}
+
 // Renderizar a música ativa no Modo Palco
 function renderCurrentStageSong() {
   const song = appState.activeMissa[appState.currentStageIndex];
+
+  // Ativar UX V2 globalmente no Modo Palco
+  const isV2 = isStageUxV2Mass();
+  if (dom.stageScreen) {
+    dom.stageScreen.classList.toggle("stage-ux-v2", isV2);
+  }
+  const btnFocus = document.getElementById("btnStageFocusMode");
+  if (btnFocus) {
+    btnFocus.classList.toggle("hidden", !isV2);
+  }
+  if (!isV2 && appState.stageFocusMode) {
+    setStageFocusMode(false);
+  }
+  setupStageUxV2Events();
+  appState.stageManualFontOverride = false;
 
   // Recupera tom e capo salvos previamente para esta música nesta celebração
   if (appState.stageTranspositions[song.id] === undefined) {
@@ -2837,6 +2926,9 @@ function renderCurrentStageSong() {
     // Renderizar a Cifra com os acordes dedilhados (com ou sem capo) e escala enarmônica exata
     dom.stageCifraPre.innerHTML = formatCifraDisplay(song.cifra, fingeringTransposition, fingeringTone);
     dom.stageCifraPre.style.fontSize = `${appState.stageFontSize}px`;
+    if (isV2 && !appState.stageManualFontOverride) {
+      requestAnimationFrame(() => applyStageAutoFitFont(song));
+    }
   }
 
   // Tratamento Híbrido de Mídia:

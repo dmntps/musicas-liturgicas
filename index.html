@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261204e">
+  <link rel="stylesheet" href="css/styles.css?v=20261206l">
   <!-- Google Fonts: Inter para interface moderna e JetBrains Mono para cifras alinhadas -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -597,6 +597,9 @@
             <button type="button" class="btn-tool-pdf" id="btnExportPdfStage" title="Exportar repertório completo em PDF">
               <span>📄 PDF</span>
             </button>
+            <button type="button" class="btn-tool-focus hidden" id="btnStageFocusMode" title="Modo Foco (Tela Cheia só com a cifra)">
+              <span>⛶ Foco</span>
+            </button>
             <button type="button" class="btn-tool-night" id="btnStageNightMode" title="Alternar modo noturno para o altar">
               <span id="stageNightIcon">🌙</span>
             </button>
@@ -625,6 +628,11 @@
           <button type="button" class="autoscroll-speed-btn" id="btnScrollSpeedUp" title="Aumentar velocidade">+</button>
         </div>
       </div>
+
+      <!-- Botão flutuante para sair do Modo Foco (Tela Cheia) -->
+      <button type="button" class="btn-exit-focus-floating hidden" id="btnExitFocusFloating" title="Sair do Modo Foco">
+        ✕ Sair do Foco
+      </button>
 
       <!-- FOOTER FLUTUANTE DE NAVEGAÇÃO DA MISSA -->
       <footer class="stage-footer">
@@ -818,10 +826,10 @@
   </div>
 
   <!-- Dados homologados reais das celebrações -->
-  <script src="js/dados_reais.js?v=20261206h"></script>
+  <script src="js/dados_reais.js?v=20261206l"></script>
   <script src="js/dados_o_domingo.js?v=20261204d"></script>
   <script src="js/partes_fixas.js?v=20261204d"></script>
   <!-- Lógica da Aplicação -->
-  <script src="js/app.js?v=20261206i"></script>
+  <script src="js/app.js?v=20261206l"></script>
 </body>
 </html>

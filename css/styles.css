@@ -4406,3 +4406,171 @@ body {
 
 
 
+
+
+/* ========================================================
+   🎯 STAGE UX V2 — PADRÃO GLOBAL (SEM SOBREPOSIÇÃO, PAISAGEM COMPACTO & MODO FOCO)
+   ======================================================== */
+#stageScreen.stage-ux-v2 .stage-cifra-box {
+  padding: 14px 12px 44px 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#stageScreen.stage-ux-v2 #stageCifraPre {
+  white-space: pre;
+  word-break: normal;
+  overflow-x: auto;
+  line-height: 1.75;
+}
+
+#stageScreen.stage-ux-v2 .cifra-chord {
+  padding: 0 1px;
+  border-radius: 3px;
+}
+
+.btn-tool-focus {
+  background: var(--color-liturgical-green-light);
+  color: var(--color-liturgical-green-dark);
+  border: 1px solid rgba(var(--liturgical-rgb), 0.35);
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: var(--transition-fast);
+}
+
+.btn-tool-focus:hover {
+  background: var(--color-liturgical-green);
+  color: #ffffff;
+}
+
+.btn-exit-focus-floating {
+  position: fixed;
+  top: 10px;
+  right: 12px;
+  z-index: 120;
+  background: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  border: 1.5px solid var(--color-gold);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+/* MODO FOCO / TELA CHEIA (quase 100% da tela livre só para cifra + auto-scroll) */
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-header,
+#stageScreen.stage-ux-v2.stage-focus-mode .moments-stepper,
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-song-info,
+#stageScreen.stage-ux-v2.stage-focus-mode .rehearsal-audio-player,
+#stageScreen.stage-ux-v2.stage-focus-mode .youtube-miniplayer-box,
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-toolbar,
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-footer {
+  display: none !important;
+}
+
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-content {
+  padding: 8px 8px 64px 8px !important;
+}
+
+#stageScreen.stage-ux-v2.stage-focus-mode .stage-cifra-box {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 42px 12px 56px 12px;
+  border-radius: var(--radius-sm);
+}
+
+/* BOTÃO FLUTUANTE COMPACTO DE ROLAGEM (sem faixa ocupando a largura da tela) */
+#stageScreen.stage-ux-v2 .autoscroll-widget {
+  left: auto;
+  right: 12px;
+  bottom: 72px;
+  width: fit-content;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-gold);
+  background: rgba(15, 23, 42, 0.86);
+  padding: 4px 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  gap: 6px;
+}
+
+#stageScreen.stage-ux-v2 .autoscroll-widget:not(.is-scrolling) .autoscroll-speed-group {
+  display: none;
+}
+
+#stageScreen.stage-ux-v2 .autoscroll-widget .autoscroll-toggle-btn {
+  padding: 6px 12px;
+  font-size: 0.78rem;
+}
+
+#stageScreen.stage-ux-v2.stage-focus-mode .autoscroll-widget {
+  bottom: 14px;
+  right: 12px;
+}
+
+/* MODO PAISAGEM COMPACTO AUTOMÁTICO (Celular deitado) */
+@media (orientation: landscape) and (max-height: 540px) {
+  #stageScreen.stage-ux-v2 .autoscroll-widget {
+    bottom: 50px;
+    right: 12px;
+  }
+
+  #stageScreen.stage-ux-v2.stage-focus-mode .autoscroll-widget {
+    bottom: 12px;
+  }
+  #stageScreen.stage-ux-v2 .stage-header {
+    padding: 4px 12px;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-header-title h2 {
+    font-size: 0.82rem;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-subtitle {
+    display: none;
+  }
+
+  #stageScreen.stage-ux-v2 .moments-stepper {
+    display: none;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-content {
+    padding: 8px 12px 58px 12px;
+    gap: 8px;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-song-info {
+    padding-bottom: 4px;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-song-title {
+    font-size: 1.05rem;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-toolbar {
+    padding: 6px 8px;
+    gap: 6px;
+  }
+
+  #stageScreen.stage-ux-v2 .rehearsal-audio-player {
+    padding: 8px 10px;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-footer {
+    height: 44px;
+    padding: 0 12px;
+  }
+
+  #stageScreen.stage-ux-v2 .stage-footer button {
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+}
