@@ -1061,7 +1061,8 @@ body {
 
 .stage-content {
   flex: 1;
-  padding: 14px 16px 132px 16px;
+  min-height: 0;
+  padding: 14px 16px 76px 16px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
@@ -1541,22 +1542,20 @@ body {
   border-radius: 4px;
 }
 
-/* FOOTER FLUTUANTE DA MISSA */
+/* FOOTER FIXO NO FLUXO FLEX DA MISSA (NÃO SOME AO SAIR DO FOCO) */
 .stage-footer {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 64px;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(12px);
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  min-height: 64px;
+  background: #ffffff;
   border-top: 1px solid var(--border-light);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 14px;
+  padding: 8px 14px calc(8px + env(safe-area-inset-bottom, 0px)) 14px;
   gap: 10px;
-  z-index: 45;
+  z-index: 50;
 }
 
 .btn-stage-nav {
@@ -4278,7 +4277,7 @@ body {
   }
 
   .stage-content {
-    padding: 20px 28px 140px 28px;
+    padding: 20px 28px 84px 28px;
   }
 
   .stage-song-info,
@@ -4449,6 +4448,57 @@ body {
   color: #ffffff;
 }
 
+.focus-nav-floating {
+  position: fixed;
+  top: 10px;
+  left: 12px;
+  z-index: 120;
+  background: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  border: 1.5px solid var(--color-gold);
+  padding: 3px 6px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.btn-focus-nav {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-focus-nav:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.btn-focus-nav:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.focus-nav-counter {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #fef08a;
+  min-width: 34px;
+  text-align: center;
+}
+
 .btn-exit-focus-floating {
   position: fixed;
   top: 10px;
@@ -4492,7 +4542,7 @@ body {
 #stageScreen.stage-ux-v2 .autoscroll-widget {
   left: auto;
   right: 12px;
-  bottom: 72px;
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px));
   width: fit-content;
   border-radius: 999px;
   border: 1.5px solid var(--color-gold);
@@ -4512,19 +4562,19 @@ body {
 }
 
 #stageScreen.stage-ux-v2.stage-focus-mode .autoscroll-widget {
-  bottom: 14px;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
   right: 12px;
 }
 
 /* MODO PAISAGEM COMPACTO AUTOMÁTICO (Celular deitado) */
 @media (orientation: landscape) and (max-height: 540px) {
   #stageScreen.stage-ux-v2 .autoscroll-widget {
-    bottom: 50px;
+    bottom: calc(52px + env(safe-area-inset-bottom, 0px));
     right: 12px;
   }
 
   #stageScreen.stage-ux-v2.stage-focus-mode .autoscroll-widget {
-    bottom: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   }
   #stageScreen.stage-ux-v2 .stage-header {
     padding: 4px 12px;
@@ -4565,8 +4615,9 @@ body {
   }
 
   #stageScreen.stage-ux-v2 .stage-footer {
-    height: 44px;
-    padding: 0 12px;
+    min-height: 44px;
+    height: auto;
+    padding: 4px 12px calc(4px + env(safe-area-inset-bottom, 0px)) 12px;
   }
 
   #stageScreen.stage-ux-v2 .stage-footer button {

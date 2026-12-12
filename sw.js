@@ -1,4 +1,4 @@
-const CACHE_NAME = "liturgia-piedade-v2026-12-12";
+const CACHE_NAME = "liturgia-piedade-v2026-12-12-b";
 const CORE_SHELL_URLS = [
   "./",
   "./index.html",

@@ -2624,7 +2624,8 @@ function setupStageEvents() {
 }
 
 // Abrir o Modo Cifras & Execução no índice indicado
-function openStageMode(songIndex, originScreen = null) {
+function openStageMode(songIndex, originScreen = null, options = {}) {
+  const preserveFocus = Boolean(options && options.preserveFocus && appState.stageFocusMode);
   stopAutoScroll();
   if (typeof closeStageSongEditor === "function") {
     closeStageSongEditor();
@@ -2676,6 +2677,10 @@ function openStageMode(songIndex, originScreen = null) {
 
   renderMomentsStepper();
   renderCurrentStageSong();
+
+  if (preserveFocus && typeof setStageFocusMode === "function") {
+    setStageFocusMode(true);
+  }
 
   // Rola o conteúdo suavemente para o topo
   if (dom.stageContentScroll) {
@@ -2796,6 +2801,17 @@ function setStageFocusMode(enabled) {
   if (exitBtn) {
     exitBtn.classList.toggle("hidden", !active);
   }
+  const focusNav = document.getElementById("focusNavFloating");
+  if (focusNav) {
+    focusNav.classList.toggle("hidden", !active);
+  }
+  if (!active && dom.stageScreen) {
+    // Força repintura/reflow imediata da barra inferior ao sair do Modo Foco em navegadores mobile
+    const footer = dom.stageScreen.querySelector(".stage-footer");
+    if (footer) {
+      void footer.offsetHeight;
+    }
+  }
   const song = appState.activeMissa && appState.activeMissa[appState.currentStageIndex];
   if (isV2 && song && !appState.stageManualFontOverride) {
     requestAnimationFrame(() => applyStageAutoFitFont(song));
@@ -2826,6 +2842,8 @@ function applyStageAutoFitFont(song) {
 function setupStageUxV2Events() {
   const btnFocus = document.getElementById("btnStageFocusMode");
   const btnExitFocus = document.getElementById("btnExitFocusFloating");
+  const btnFocusPrev = document.getElementById("btnFocusPrev");
+  const btnFocusNext = document.getElementById("btnFocusNext");
   if (btnFocus && btnFocus.dataset.bound !== "1") {
     btnFocus.dataset.bound = "1";
     btnFocus.addEventListener("click", () => setStageFocusMode(!appState.stageFocusMode));
@@ -2833,6 +2851,22 @@ function setupStageUxV2Events() {
   if (btnExitFocus && btnExitFocus.dataset.bound !== "1") {
     btnExitFocus.dataset.bound = "1";
     btnExitFocus.addEventListener("click", () => setStageFocusMode(false));
+  }
+  if (btnFocusPrev && btnFocusPrev.dataset.bound !== "1") {
+    btnFocusPrev.dataset.bound = "1";
+    btnFocusPrev.addEventListener("click", () => {
+      if (appState.currentStageIndex > 0) {
+        openStageMode(appState.currentStageIndex - 1, appState.stageOriginScreen, { preserveFocus: true });
+      }
+    });
+  }
+  if (btnFocusNext && btnFocusNext.dataset.bound !== "1") {
+    btnFocusNext.dataset.bound = "1";
+    btnFocusNext.addEventListener("click", () => {
+      if (appState.activeMissa && appState.currentStageIndex < appState.activeMissa.length - 1) {
+        openStageMode(appState.currentStageIndex + 1, appState.stageOriginScreen, { preserveFocus: true });
+      }
+    });
   }
   if (!window._stageUxV2ResizeBound) {
     window._stageUxV2ResizeBound = true;
@@ -3018,7 +3052,7 @@ function renderCurrentStageSong() {
     updateAudioDisplay();
   }
 
-  // Atualizar Botões de Navegação Inferior
+  // Atualizar Botões de Navegação Inferior e do Modo Foco
   dom.btnStagePrev.disabled = (appState.currentStageIndex === 0);
   dom.btnStagePrev.style.opacity = (appState.currentStageIndex === 0) ? "0.5" : "1";
 
@@ -3027,6 +3061,19 @@ function renderCurrentStageSong() {
     dom.nextButtonLabel.innerText = `Próximo: ${nextSong.moment}`;
   } else {
     dom.nextButtonLabel.innerText = "Concluir Missa";
+  }
+
+  const focusCounter = document.getElementById("focusNavCounter");
+  const btnFocusPrev = document.getElementById("btnFocusPrev");
+  const btnFocusNext = document.getElementById("btnFocusNext");
+  if (focusCounter) {
+    focusCounter.innerText = `${appState.currentStageIndex + 1}/${appState.activeMissa.length}`;
+  }
+  if (btnFocusPrev) {
+    btnFocusPrev.disabled = (appState.currentStageIndex === 0);
+  }
+  if (btnFocusNext) {
+    btnFocusNext.disabled = (appState.currentStageIndex >= appState.activeMissa.length - 1);
   }
 }
 
