@@ -503,9 +503,9 @@ const appState = {
   currentUser: null,
   authMode: "login", // "login" ou "register"
   activeFolheto: "caderno-piedade",
-  activeDateKey: "2026-12-06", // Data ativa padrão (2º Domingo do Advento)
-  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-06"])
-    ? JSON.parse(JSON.stringify(missasReais["2026-12-06"].songs))
+  activeDateKey: "2026-12-13", // Data ativa padrão (3º Domingo do Advento — Domingo Gaudete)
+  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-13"])
+    ? JSON.parse(JSON.stringify(missasReais["2026-12-13"].songs))
     : JSON.parse(JSON.stringify(missaDomingo23)),
   currentStageIndex: 0,
   stageTranspositions: {},
@@ -802,7 +802,7 @@ function formatShortUserName(fullName) {
 
 function getNextUpcomingMassKey(catalog = getActiveCatalog()) {
   const keys = Object.keys(catalog || {}).sort();
-  if (keys.length === 0) return "2026-12-06";
+  if (keys.length === 0) return "2026-12-13";
   const now = new Date();
   const y = now.getFullYear();
   const m = String(now.getMonth() + 1).padStart(2, "0");
@@ -1503,13 +1503,17 @@ function renderMassesHub(monthFilter = "todos", searchQuery = "") {
     if (isMariano) {
       pillBadgeHtml = titleLower.includes("imaculada")
         ? '<span class="mariano-pill">👑 Imaculada</span>'
-        : '<span class="mariano-pill">👑 Solenidade Mariana</span>';
+        : (titleLower.includes("mãe de deus")
+          ? '<span class="mariano-pill">👑 Mãe de Deus</span>'
+          : '<span class="mariano-pill">👑 Solenidade Mariana</span>');
     } else if (isGold) {
       pillBadgeHtml = titleLower.includes("natal")
         ? '<span class="gold-pill">⭐ Natal</span>'
-        : (titleLower.includes("cristo rei")
-          ? '<span class="gold-pill">👑 Cristo Rei</span>'
-          : '<span class="gold-pill">✨ Solenidade</span>');
+        : (titleLower.includes("sagrada família")
+          ? '<span class="gold-pill">✨ Sagrada Família</span>'
+          : (titleLower.includes("cristo rei")
+            ? '<span class="gold-pill">👑 Cristo Rei</span>'
+            : '<span class="gold-pill">✨ Solenidade</span>'));
     }
     else if (isRose) pillBadgeHtml = '<span class="rose-pill">🌸 Gaudete</span>';
     else if (isPurple) pillBadgeHtml = '<span class="purple-pill">🕯️ Advento</span>';
@@ -1575,20 +1579,20 @@ function setupMassesEvents() {
   // 3 Caminhos do Painel Superior da Missa Selecionada
   if (dom.btnHeroOpenRepertoire) {
     dom.btnHeroOpenRepertoire.addEventListener("click", () => {
-      openHomeScreenForMass(appState.activeDateKey || "2026-12-06");
+      openHomeScreenForMass(appState.activeDateKey || "2026-12-13");
     });
   }
 
   if (dom.btnHeroOpenAudio) {
     dom.btnHeroOpenAudio.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-06");
+      selectMassDate(appState.activeDateKey || "2026-12-13");
       openAudioScreen(0, false);
     });
   }
 
   if (dom.btnHeroOpenStage) {
     dom.btnHeroOpenStage.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-06");
+      selectMassDate(appState.activeDateKey || "2026-12-13");
       openStageMode(0, "masses");
     });
   }
@@ -1638,14 +1642,14 @@ function setupMassesEvents() {
     dom.navMassesTab.addEventListener("click", () => openMassesScreen());
   }
   if (dom.navHomeTabFromMasses) {
-    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-06"));
+    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-13"));
   }
   if (dom.navAudioTabFromMasses) {
     dom.navAudioTabFromMasses.addEventListener("click", () => openAudioScreen(null, false));
   }
   if (dom.navStageTabFromMasses) {
     dom.navStageTabFromMasses.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-06");
+      selectMassDate(appState.activeDateKey || "2026-12-13");
       openStageMode(0, "masses");
     });
   }
@@ -3927,7 +3931,7 @@ let stageEditorState = {
 let stagePointerDrag = null;
 
 function getCustomCifrasStorageKey(dateKey = appState.activeDateKey) {
-  return `liturgia_custom_cifras_${dateKey || "2026-12-06"}`;
+  return `liturgia_custom_cifras_${dateKey || "2026-12-13"}`;
 }
 
 function getCustomCifrasMap(dateKey = appState.activeDateKey) {
