@@ -503,9 +503,9 @@ const appState = {
   currentUser: null,
   authMode: "login", // "login" ou "register"
   activeFolheto: "caderno-piedade",
-  activeDateKey: "2026-12-13", // Data ativa padrão (3º Domingo do Advento — Domingo Gaudete)
-  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-13"])
-    ? JSON.parse(JSON.stringify(missasReais["2026-12-13"].songs))
+  activeDateKey: "2026-12-20", // Data ativa padrão (4º Domingo do Advento — Ano B)
+  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-20"])
+    ? JSON.parse(JSON.stringify(missasReais["2026-12-20"].songs))
     : JSON.parse(JSON.stringify(missaDomingo23)),
   currentStageIndex: 0,
   stageTranspositions: {},
@@ -802,7 +802,7 @@ function formatShortUserName(fullName) {
 
 function getNextUpcomingMassKey(catalog = getActiveCatalog()) {
   const keys = Object.keys(catalog || {}).sort();
-  if (keys.length === 0) return "2026-12-13";
+  if (keys.length === 0) return "2026-12-20";
   const now = new Date();
   const y = now.getFullYear();
   const m = String(now.getMonth() + 1).padStart(2, "0");
@@ -1516,7 +1516,9 @@ function renderMassesHub(monthFilter = "todos", searchQuery = "") {
             : '<span class="gold-pill">✨ Solenidade</span>'));
     }
     else if (isRose) pillBadgeHtml = '<span class="rose-pill">🌸 Gaudete</span>';
-    else if (isPurple) pillBadgeHtml = '<span class="purple-pill">🕯️ Advento</span>';
+    else if (isPurple) pillBadgeHtml = titleLower.includes("tríduo")
+      ? '<span class="purple-pill">🕯️ Tríduo</span>'
+      : '<span class="purple-pill">🕯️ Advento</span>';
 
     const upcomingBadgeHtml = dateKey === nextUpcomingKey
       ? '<span class="next-upcoming-pill">📍 Próxima</span>'
@@ -1536,7 +1538,7 @@ function renderMassesHub(monthFilter = "todos", searchQuery = "") {
           </div>
           <h4 class="mass-hub-title">${mass.title}</h4>
           <p class="mass-hub-salmo">${mass.salmo}</p>
-          <span class="mass-hub-meta">🎵 ${mass.songs ? mass.songs.length : 10} cantos revisados com áudio MP3 e cifras</span>
+          <span class="mass-hub-meta">🎵 ${mass.songs ? mass.songs.length : 10} cantos revisados com áudio e cifras</span>
         </div>
         <div class="mass-hub-action-col">
           <span class="mass-radio-indicator">
@@ -1579,20 +1581,20 @@ function setupMassesEvents() {
   // 3 Caminhos do Painel Superior da Missa Selecionada
   if (dom.btnHeroOpenRepertoire) {
     dom.btnHeroOpenRepertoire.addEventListener("click", () => {
-      openHomeScreenForMass(appState.activeDateKey || "2026-12-13");
+      openHomeScreenForMass(appState.activeDateKey || "2026-12-20");
     });
   }
 
   if (dom.btnHeroOpenAudio) {
     dom.btnHeroOpenAudio.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-13");
+      selectMassDate(appState.activeDateKey || "2026-12-20");
       openAudioScreen(0, false);
     });
   }
 
   if (dom.btnHeroOpenStage) {
     dom.btnHeroOpenStage.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-13");
+      selectMassDate(appState.activeDateKey || "2026-12-20");
       openStageMode(0, "masses");
     });
   }
@@ -1642,14 +1644,14 @@ function setupMassesEvents() {
     dom.navMassesTab.addEventListener("click", () => openMassesScreen());
   }
   if (dom.navHomeTabFromMasses) {
-    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-13"));
+    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-20"));
   }
   if (dom.navAudioTabFromMasses) {
     dom.navAudioTabFromMasses.addEventListener("click", () => openAudioScreen(null, false));
   }
   if (dom.navStageTabFromMasses) {
     dom.navStageTabFromMasses.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-13");
+      selectMassDate(appState.activeDateKey || "2026-12-20");
       openStageMode(0, "masses");
     });
   }
@@ -3978,7 +3980,7 @@ let stageEditorState = {
 let stagePointerDrag = null;
 
 function getCustomCifrasStorageKey(dateKey = appState.activeDateKey) {
-  return `liturgia_custom_cifras_${dateKey || "2026-12-13"}`;
+  return `liturgia_custom_cifras_${dateKey || "2026-12-20"}`;
 }
 
 function getCustomCifrasMap(dateKey = appState.activeDateKey) {

@@ -1,156 +1,11 @@
 // =========================================================================
 // REPERTÓRIOS REAIS HOMOLOGADOS — PARÓQUIA NOSSA SENHORA DA PIEDADE
 // Boletim Oficial: Igreja em Oração — Dezembro de 2026
-// Período Ativo: 3º Domingo do Advento (13/12) até Natal do Senhor (25/12)
+// Período Ativo: 4º Domingo do Advento (20/12) até Natal do Senhor (25/12) — incluindo 3ª Noite do Tríduo da Sagrada Família (23/12)
 // Sincronizado diretamente dos documentos HTML revisados (Padrão 2026.3)
 // =========================================================================
 
 const missasReais = {
-  "2026-12-13": {
-    "dateKey": "2026-12-13",
-    "dateFormatted": "Domingo, 13 de Dezembro de 2026",
-    "shortDate": "13/12",
-    "title": "3º Domingo do Advento (Domingo Gaudete) — Ano B",
-    "ano": "Ano B",
-    "cor": "Rosa Litúrgico (Domingo Gaudete)",
-    "corBadgeClass": "rose-dot",
-    "bannerTheme": "rose",
-    "folhetoNome": "Igreja em Oração",
-    "salmo": "Lc 1,46-54 (Magnificat) — A minh'alma se alegra no meu Deus.",
-    "status": "Ativa",
-    "songs": [
-      {
-        "id": "dez-advento3-step1",
-        "step": 1,
-        "moment": "Refrão Orante Inicial",
-        "title": "Por ele esperem!",
-        "author": "Taizé",
-        "rhythm": "Tranquilo, suave (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-por-ele-esperem-taize.mp3",
-        "cifra": "[Intro]\nEm  C  Am  B7  Em  D7  G  Am  B7  Em\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!"
-      },
-      {
-        "id": "dez-advento3-step2",
-        "step": 2,
-        "moment": "Canto de Abertura",
-        "title": "Alegrai-vos, irmãos!",
-        "author": "Letra: cf. Missal Romano (Fl 4,4-5 e Sl 18) | Música: Série 'Povo de Deus'",
-        "rhythm": "Festivo / Moderado (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Am",
-        "duration": 180,
-        "audioFile": "audios/lit-alegrai-vos-irmaos-letra-cf-missal-romano-.mp3",
-        "cifra": "[Intro]\nAm  Em  Am  F  E  D#dim  E/B  E  Am\n\n[Refrão]\n   Am       Em     Am\nR. Alegrai-vos, irmãos.\n   F       E           D#dim E/B E  Am\n   Sim, alegrai-vos no Deus  da     paz! (bis)\n\n[Estrofe 1]\n   Am                           G\n1. Os céus proclamam a glória do Senhor,\n   F                             E\n   e o firmamento a obra de suas mãos;\n   Am                             G\n   dia ao dia transmite esta mensagem,\n   F                           E\n   a noite à noite publica esta notícia.\n\n[Refrão]\n   Am       Em     Am\nR. Alegrai-vos, irmãos.\n   F       E           D#dim E/B E  Am\n   Sim, alegrai-vos no Deus  da     paz! (bis)\n\n[Estrofe 2]\n   Am                             G\n2. Não são discursos nem frases ou palavras,\n   F                               E\n   nem são vozes que possam ser ouvidas;\n   Am                                  G\n   seu som ressoa e se espalha em toda a terra,\n   F                                  E\n   chega aos confins do universo a sua voz.\n\n[Refrão Final]\n   Am       Em     Am\nR. Alegrai-vos, irmãos.\n   F       E           D#dim E/B E  Am\n   Sim, alegrai-vos no Deus  da     paz! (bis)"
-      },
-      {
-        "id": "dez-advento3-step3",
-        "step": 3,
-        "moment": "Acendimento da 3ª Vela do Advento (Antes do Ato Penitencial)",
-        "title": "Uma vela se acende (3º Domingo)",
-        "author": "Pe. Sérgio Jeremias de Souza",
-        "rhythm": "Balada / Canção (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-uma-vela-se-acende-1-domingo-pe-sergio-jer.mp3",
-        "cifra": "[Intro]\nG  Am  D  D7  G\n\n[Estrofe — 3ª Vela]\nG\nNa terceira vela temos\n                     Am\nA esperança a crepitar\n                   D\nNossa fé se reanima\nD7                 G\nÉ Jesus quem vai chegar\n\n[Refrão]\n      C\nNo Advento a tua vinda\n                   G\nNós queremos preparar\n                          D\nVem, Senhor, que é teu Natal\n        D7           G\nVem nascer em nosso lar"
-      },
-      {
-        "id": "dez-advento3-step4",
-        "step": 4,
-        "moment": "Salmo Responsorial (Lc 1, 46-54 - Magnificat)",
-        "title": "A minh'alma se alegra no meu Deus",
-        "author": "Letra: Lecionário Dominical | Música: Fr. Joel Postma, OFM",
-        "rhythm": "Balada / Recitativo (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "F",
-        "duration": 180,
-        "audioFile": "audios/lit-a-minh-alma-se-alegra-no-meu-deus-letra-le.mp3",
-        "cifra": "[Intro]\nF  Dm7  Am  F  Dm  F\n\n[Refrão]\n        F            Dm7         Am\nR. A minh’alma se alegra no meu Deus.\n        F            Dm          F\n   A minh’alma se alegra no meu Deus.\n\n[Estrofe 1]\n   Dm                         Em    Am\n1. A minha alma engrandece ao Senhor, *\n   F                               G           F\n   e se alegrou o meu espírito em Deus, meu Salvador,\n   Dm                            Em     Am\n   pois, ele viu a pequenez de sua serva, *\n   F                                   G          F\n   desde agora as gerações hão de chamar-me de bendita.\n\n[Refrão]\n        F            Dm7         Am\nR. A minh’alma se alegra no meu Deus.\n        F            Dm          F\n   A minh’alma se alegra no meu Deus.\n\n[Estrofe 2]\n   Dm                         Em      Am\n2. O Poderoso fez por mim maravilhas, *\n   F                G    F\n   e Santo é o seu nome!\n   Dm                       Em      Am\n   Seu amor, de geração em geração, *\n   F                    G       F\n   chega a todos que o respeitam.\n\n[Refrão]\n        F            Dm7         Am\nR. A minh’alma se alegra no meu Deus.\n        F            Dm          F\n   A minh’alma se alegra no meu Deus.\n\n[Estrofe 3]\n   Dm                      Em      Am\n3. De bens saciou os famintos, *\n   F                       G     F\n   e despediu, sem nada os ricos.\n   Dm                     Em      Am\n   Acolheu Israel, seu servidor, *\n   F               G    F\n   fiel ao seu amor.\n\n[Refrão Final]\n        F            Dm7         Am\nR. A minh’alma se alegra no meu Deus.\n        F            Dm          F\n   A minh’alma se alegra no meu Deus."
-      },
-      {
-        "id": "dez-advento3-step5",
-        "step": 5,
-        "moment": "Aclamação ao Evangelho",
-        "title": "Aleluia. O Espírito do Senhor consagrou-me!",
-        "author": "Letra e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Gm",
-        "duration": 180,
-        "audioFile": "audios/lit-aleluia-o-espirito-do-senhor-consagrou-me-.mp3",
-        "cifra": "[Intro]\nGm  Dm  Gm  F  Gm  Cm  Bb  Cm  Gm\n\n[Refrão]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!\n\n[Versículos]\n       Cm     Bb    Cm\nS: O Espírito consagrou-me!\n       Cm     Bb    Cm\nT: O Espírito consagrou-me!\nCm      Gm     Dm   Gm\nS: E mandou-me anunciar!\nCm      Gm     Dm   Gm\nT: E mandou-me anunciar!\n   Cm  Gm   Dm     Gm\nS: Boa Nova para os pobres!\n   Cm  Gm   Dm     Gm\nT: Boa Nova para os pobres!\n\n[Refrão Final]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!"
-      },
-      {
-        "id": "dez-advento3-step6",
-        "step": 6,
-        "moment": "Apresentação das Oferendas",
-        "title": "Muito suspira por ti!",
-        "author": "Letra e Música: Pe. Geraldo Leite",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-muito-suspira-por-ti-letra-e-musica-pe-ger.mp3",
-        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em      Bm       Em      Bm     Em   Bm    Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7     Bm        C       D     C    Bm     Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm        Em      Bm        Em   Bm      Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm        C       D         C    Bm       Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm        Em       Bm           Em   Bm      Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm        C        D            C    Bm       Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em      B/D#            Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
-      },
-      {
-        "id": "dez-advento3-step7",
-        "step": 7,
-        "moment": "Santo",
-        "title": "Santo (Senhor Deus do Universo)",
-        "author": "Música: Frei Adolfo Temme",
-        "rhythm": "Solene / Litúrgico (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Bm",
-        "duration": 180,
-        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
-        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
-      },
-      {
-        "id": "dez-advento3-step8",
-        "step": 8,
-        "moment": "Canto de Comunhão",
-        "title": "Dizei, gritai aos corações desanimados",
-        "author": "Versão e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Cm",
-        "duration": 180,
-        "audioFile": "audios/lit-dizei-gritai-aos-coracoes-desanimados-vers.mp3",
-        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 1]\n   Cm       Gm   Cm\n1. Louva, Jerusalém,\n   Cm        Gm       Cm\n   LOUVA O SENHOR TEU DEUS:\n                Gm   Cm\n   Tuas portas reforçou,\n   Eb        F   Gm\n   E OS TEUS ABENÇOOU,\n   Cm     F      Cm\n   Te cumulou de paz\n   Fm          Gm    Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 2]\n   Cm     Gm      Cm\n2. Sua Palavra, envia,\n   Cm      Gm      Cm\n   CORRE VELOZ SUA VOZ.\n            Gm      Cm\n   Da névoa desce o véu,\n   Eb       F         Gm\n   UNINDO A TERRA E O CÉU;\n   Cm        F      Cm\n   As nuvens se desmancham,\n   Fm      Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 3]\n   Cm      Gm  Cm\n3. Ao Povo revelou\n   Cm      Gm   Cm\n   PALAVRAS DE AMOR.\n          Gm      Cm\n   A sua Lei nos deu\n   Eb       F     Gm\n   E O MANDAMENTO SEU;\n   Cm           F   Cm\n   Com ninguém fez assim,\n   Fm   Gm    Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 4]\n   Cm        Gm   Cm\n4. A Virgem, mãe será,\n   Cm      Gm    Cm\n   UM FILHO À LUZ DARÁ,\n           Gm   Cm\n   Seu nome, Emanuel;\n   Eb         F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm       F     Cm\n   O mal desprezará,\n   Fm      Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm    Ab  Bb\n   Divino prêmio, consigo traz, vem libertar!”\n\n[Estrofe 5]\n   Cm         Gm   Cm\n5. Ao Pai do céu louvemos\n   Cm       Gm       Cm\n   E AO QUE VEM, CANTEMOS;\n         Gm     Cm\n   E ao Divino, então,\n   Eb       F       Gm\n   A NOSSA LOUVAÇÃO!\n   Cm            F     Cm\n   Os Três, que são um Deus,\n   Fm         Gm    Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n             Cm   Fm    Cm    Fm    Cm\nR. Dizei, gritai aos corações desanimados:\n                Fm   Cm     Ab      G           Cm\n   “Não tenham medo! Criem coragem, que Deus já vem!\n                  Fm      Cm    Fm     Cm\n   Deus de vocês, ele vem vindo para julgar.\n             Cm    Bb      Eb  Gm       Cm\n   Divino prêmio, consigo traz, vem libertar!”"
-      },
-      {
-        "id": "dez-advento3-step9",
-        "step": 9,
-        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
-        "title": "Vem, Espírito Santo, vem!",
-        "author": "Refrão Orante - D.R.",
-        "rhythm": "Calmo, orante (3/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "E",
-        "duration": 180,
-        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
-        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
-      },
-      {
-        "id": "dez-advento3-step10",
-        "step": 10,
-        "moment": "Saudação à Virgem Maria (Canto Final)",
-        "title": "Maria do sonho de Deus",
-        "author": "Letra e Música: Maria do Carmo S. Ramos",
-        "rhythm": "Toada (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-maria-do-sonho-de-deus-letra-e-musica-mari.mp3",
-        "cifra": "[Intro]\nG  Em7  Am7  D  G  D7\n\n[Estrofe 1]\n     G      Em7      Am7\n1. Maria do sonho de Deus,\n      D                      G   D7\n   do sonho mais lindo que é seu.\n      G        Em7        Am7\n   Do sonho do povo em clamor:\n        D       D7       G\n   “Que venha Jesus Salvador!”\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 2]\n        G         Em7      Am7\n2. A graça do Pai em Maria,\n         D                 G  D7\n   um anjo de Deus anuncia.\n       G          Em7    Am7\n   Ao mundo revela Jesus,\n       D         D7         G\n   o Espírito Santo a conduz.\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 3]\n       G         Em7       Am7\n3. A terra que Deus preparou\n        D                   G   D7\n   acolhe este amor que chegou.\n     G           Em7        Am7\n   Sinal que nos vem indicar\n      D          D7          G\n   a casa onde Deus quer morar.\n\n[Refrão Final]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!"
-      }
-    ]
-  },
   "2026-12-20": {
     "dateKey": "2026-12-20",
     "dateFormatted": "Domingo, 20 de Dezembro de 2026",
@@ -162,7 +17,7 @@ const missasReais = {
     "bannerTheme": "purple",
     "folhetoNome": "Igreja em Oração",
     "salmo": "Sl 88(89) — Ó Senhor, eu cantarei eternamente o vosso amor!",
-    "status": "Planejada",
+    "status": "Ativa",
     "songs": [
       {
         "id": "dez-advento4-step1",
@@ -293,6 +148,190 @@ const missasReais = {
         "duration": 180,
         "audioFile": "audios/lit-maria-do-sonho-de-deus-letra-e-musica-mari.mp3",
         "cifra": "[Intro]\nG  Em7  Am7  D  G  D7\n\n[Estrofe 1]\n     G      Em7      Am7\n1. Maria do sonho de Deus,\n      D                      G   D7\n   do sonho mais lindo que é seu.\n      G        Em7        Am7\n   Do sonho do povo em clamor:\n        D       D7       G\n   “Que venha Jesus Salvador!”\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 2]\n        G         Em7      Am7\n2. A graça do Pai em Maria,\n         D                 G  D7\n   um anjo de Deus anuncia.\n       G          Em7    Am7\n   Ao mundo revela Jesus,\n       D         D7         G\n   o Espírito Santo a conduz.\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 3]\n       G         Em7       Am7\n3. A terra que Deus preparou\n        D                   G   D7\n   acolhe este amor que chegou.\n     G           Em7        Am7\n   Sinal que nos vem indicar\n      D          D7          G\n   a casa onde Deus quer morar.\n\n[Refrão Final]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!"
+      }
+    ]
+  },
+  "2026-12-23": {
+    "dateKey": "2026-12-23",
+    "dateFormatted": "Quarta-feira, 23 de Dezembro de 2026",
+    "shortDate": "23/12",
+    "title": "3ª Noite do Tríduo da Sagrada Família — Compaixão",
+    "ano": "Tríduo • Advento",
+    "cor": "Roxo Litúrgico (Advento • Tríduo)",
+    "corBadgeClass": "purple-dot",
+    "bannerTheme": "purple",
+    "folhetoNome": "Tríduo da Sagrada Família",
+    "salmo": "Sl 24(25) — Levantai vossa cabeça e olhai, pois, a vossa redenção se aproxima!",
+    "status": "Planejada",
+    "songs": [
+      {
+        "id": "dez-triduo3-step1",
+        "step": 1,
+        "moment": "Acendimento da 3ª Vela (Compaixão) / Acolhida Orante (Opcional ou Solo no Teclado)",
+        "title": "Acendendo Luzes (O Senhor Vai Acendendo Luzes)",
+        "author": "Verônica Firmino / Fátima Souza",
+        "rhythm": "Orante Suave (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/triduo-01-acendendo-luzes.m4a",
+        "cifra": "[Intro]\nC  F  C  G\n\n[Refrão Orante - 1ª Vez]\n  C              F     C\nO Senhor vai acendendo luzes\nAm                F     Am\nQuando vamos precisando delas.\nG   C            F     C\nO Senhor vai acendendo luzes\nAm     G          F     C\nQuando vamos precisando delas.\n\n[Refrão Orante - 2ª Vez (Variação Suave)]\n  C              F     C\nO Senhor vai acendendo luzes\nAm         G      F     G7\nQuando vamos precisando delas.\n  C              F     C\nO Senhor vai acendendo luzes\nAm     G          F  G  C\nQuando vamos precisando delas."
+      },
+      {
+        "id": "dez-triduo3-step2",
+        "step": 2,
+        "moment": "Canto de Entrada (Abertura — 3ª Noite: Compaixão)",
+        "title": "Sagrada Família de Nazaré",
+        "author": "Verônica Firmino / Coro Edipaul",
+        "rhythm": "Balada Alegre / Moderada (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "G",
+        "duration": 180,
+        "audioFile": "audios/triduo-02-sagrada-familia-de-nazare.m4a",
+        "cifra": "[Intro]\nG  D/F#  Em7  Am  G  Fmaj7  Eb7M  D4  D\n\n[Estrofe 1]\nG          Bm       C        D      G\n1. Foi na simplicidade que nasceu Jesus,\nBm       C      D        G      G/F\nFoi a fé de Maria que o trouxe à luz.\n  C/E         G/B     C            D         G\nJosé, homem piedoso, também foi um homem de fé:\n   C              G/B     D4  D        G        C/E  G/B\nDo sim de José e Maria nasceu a Sagrada Família.\n\n[Refrão 1]\n   C             G/B      Am        D7       G\nEu quero ver na minha família o perdão, a união e a fé!\n   C             G/B      D7(4/9)          G\nEu quero ter na minha família o amor de Jesus, Maria e José!\n\n[Estrofe 2]\nG            Bm        C       D       G\n2. A gruta é tão pobre e fria, mas Jesus dos pais tem o calor,\nBm        C              D        G     G/F\nQue o acolhem com carinho e o protegem com amor.\n  C/E           G/B     C          D         G\nA Santa Família ensina: o que mais importa é o amor,\n    C             G/B       D4  D          G         C/E  G/B\nQue supera as dificuldades, fortalece a fé e a unidade.\n\n[Refrão 2]\n   C             G/B      Am        D7       G\nEu quero ver na minha família o perdão, a união e a fé!\n   C             G/B      D7(4/9)          G\nEu quero ter na minha família o amor de Jesus, Maria e José!\n\n[Estrofe 3]\nG            Bm         C       D       G\n3. Mas a Sagrada Família também precisou fugir:\nBm        C             D       G     G/F\nFoi para o Egito, precisou se esconder ali.\n  C/E          G/B     C         D    G\nDepois, avisado em sonho, o pai amoroso, José,\n  C              G/B      D4   D       G      C/E  G/B\nTomou a sua família e foi morar em Nazaré.\n\n[Refrão 3]\n   C             G/B     Am    D7   G\nEu quero ver na minha família a família de Nazaré!\n   C             G/B      D7(4/9)          G\nEu quero ter na minha família o amor de Jesus, Maria e José!\n\n[Estrofe 4]\nG            Bm        C          D    G\n4. Em Nazaré crescia em graça e sabedoria,\nBm       C             D         G    G/F\nPois era família unida na dor e na alegria.\n  C/E          G/B    C             D      G\nNo meio do seu povo trabalhava pelo pão,\n   C               G/B      D4     D        G         C/E  G/B\nEm prece a Deus louvava e estendia a mão aos irmãos.\n\n[Refrão Final]\n   C             G/B     Am    D7   G\nEu quero ver na minha família a família de Nazaré!\n   C             G/B      D7(4/9)          G\nEu quero ter na minha família o amor de Jesus, Maria e José!"
+      },
+      {
+        "id": "dez-triduo3-step3",
+        "step": 3,
+        "moment": "Ato Penitencial Breve (Obs: Sem Hino de Glória — Tempo do Advento)",
+        "title": "Senhor, Que Viestes Salvar (Kyrie — JMJ Brasil)",
+        "author": "JMJ Rio 2013 / Tradicional Litúrgico",
+        "rhythm": "Balada Litúrgica (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/triduo-03-senhor-que-viestes-salvar.m4a",
+        "cifra": "[Intro]\nBm7  G7M  Bm7  G7M\n\n[Solo 1]\nBm7          A    G7M\nSENHOR QUE VIESTES SALVAR\n       Bm7         A/C# F#4 F#\nOS CORAÇÕES ARREPENDIDOS.\n\n[Todos - Refrão 1]\n    D  D4 D A/C#\nKYRIE ELE-E-ISON,\nF#7/A# F#7 Bm7\nELE----E---ISON,\n E4 E A\nELE-E-ISON! (BIS)\n\n[Solo 2]\n  Bm7          A       G7M\nÓ CRISTO QUE VIESTES CHAMAR\n       Bm7       A/C# F#4 F#\nOS PECADORES HUMILHADOS.\n\n[Todos - Refrão 2]\n     D  D4  D A/C#\nCHRISTE ELE-E-ISON,\nF#7/A# F#7 Bm7\nELE----E---ISON,\n E/G# E A\nELE---E-ISON! (BIS)\n\n[Passagem]\nG#m7  C#7  F#m7\nA/B   D7M  E7(#5)\n\n[Solo 3]\n  F#m7            E6       D7M\nSENHOR QUE INTERCEDEIS POR NÓS\n              F#m7           C# E/F# F#\nJUNTO A DEUS PAI QUE NOS PERDO-O--- A.\n\n[Todos - Refrão 3]\nB  B/D#  E  B/D# C#m7\nKYRIE   ELE-E----ISON,\nA#m D#7 G#m7\nELE-E--ISON,\nC#4 C# F#\nELE-E-ISON! (BIS)"
+      },
+      {
+        "id": "dez-triduo3-step4",
+        "step": 4,
+        "moment": "Refrão Orante — Antes da Proclamação da Palavra (Vela do Ambão)",
+        "title": "É Uma Luz, Tua Palavra",
+        "author": "Ir. Míria T. Kolling",
+        "rhythm": "Meditativo Orante (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/triduo-04-e-uma-luz-tua-palavra.m4a",
+        "cifra": "[Intro]\nE  Am  E  F#m  B7\n\n[Refrão Orante - Tom Original em E]\nE        F#m  F#m7\nÉ uma luz, Tua Palavra!\nB    B7      E\nÉ uma luz pra mim, Senhor!\nG#m  E7      A   Am\nBrilha esta Luz, Tua Palavra!\nE      B7     E   C7\nBrilha esta Luz em mim, Senhor!\n\n[Refrão Orante - Repetição Opcional em F]\nF        Gm   Gm7\nÉ uma luz, Tua Palavra!\nC    C7      F\nÉ uma luz pra mim, Senhor!\nAm   F7      Bb  Bbm\nBrilha esta Luz, Tua Palavra!\nF      C7     F\nBrilha esta Luz em mim, Senhor!"
+      },
+      {
+        "id": "dez-triduo3-step5",
+        "step": 5,
+        "moment": "Salmo Responsorial • 23/12 (Quarta-feira da 4ª Semana do Advento)",
+        "title": "Salmo Responsorial — 23/12: Sl 24 (25)",
+        "author": "Lecionário CNBB • Ref.: Edgar Borges (Salmos Responsoriais)",
+        "rhythm": "Salmodia Litúrgica",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "G",
+        "duration": 180,
+        "audioFile": "audios/triduo-05-salmo-24-levantai-vossa-cabeca.m4a",
+        "cifra": "[Refrão]\n   G     C           D    B   Em\nR. Levantai vossa cabeça e olhai,\n           Am           D         G4   G\n   pois, a vossa redenção se aproxima!\n\n[Estrofe 1]\n   Em                              D\n1. Mostrai-me, ó Senhor, vossos caminhos,\n   Am                            Em\n   e fazei-me conhecer a vossa estrada!\n   Em                               D\n   Vossa verdade me oriente e me conduza,\n   Am                           Em\n   porque sois o Deus da minha salvação!\n\n[Refrão]\n   G     C           D    B   Em\nR. Levantai vossa cabeça e olhai,\n           Am           D         G4   G\n   pois, a vossa redenção se aproxima!\n\n[Estrofe 2]\n   Em                            D\n2. O Senhor é piedade e retidão,\n   Am                               Em\n   e reconduz ao bom caminho os pecadores.\n   Em                               D\n   Ele dirige os humildes na justiça,\n   Am                             Em\n   e aos pobres ele ensina o seu caminho.\n\n[Refrão]\n   G     C           D    B   Em\nR. Levantai vossa cabeça e olhai,\n           Am           D         G4   G\n   pois, a vossa redenção se aproxima!\n\n[Estrofe 3]\n   Em                                   D\n3. Verdade e amor são os caminhos do Senhor,\n   Am                                      Em\n   para quem guarda sua Aliança e seus preceitos.\n   Em                                   D\n   O Senhor se torna íntimo aos que o temem,\n   Am                            Em\n   e lhes dá a conhecer sua Aliança.\n\n[Refrão Final]\n   G     C           D    B   Em\nR. Levantai vossa cabeça e olhai,\n           Am           D         G4   G\n   pois, a vossa redenção se aproxima!"
+      },
+      {
+        "id": "dez-triduo3-step6",
+        "step": 6,
+        "moment": "Aclamação ao Evangelho • 23/12 (Lc 1,57-66)",
+        "title": "Aclamação ao Evangelho — 23/12: Aleluia (Antífona Ó Emanuel)",
+        "author": "Hinário Litúrgico CNBB (Advento)",
+        "rhythm": "Aclamação Solene (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "G",
+        "duration": 180,
+        "audioFile": "audios/triduo-06-aclamacao-o-emanuel.m4a",
+        "cifra": "[Intro]\nG  D/F#  Em  C  D7  G\n\n[Refrão]\nG    D/F#  Em  C  D7  G\nAleluia, aleluia, aleluia! (Bis)\n\n[Versículo — 23/12 (Antífona Ó Emanuel)]\nEm                             Bm\nÓ Emanuel, sois nosso Rei e orientador:\nC              Am          D7\nvinde salvar-nos, ó Senhor e nosso Deus!\n\n[Refrão Final]\nG    D/F#  Em  C  D7  G\nAleluia, aleluia, aleluia! (Bis)"
+      },
+      {
+        "id": "dez-triduo3-step7",
+        "step": 7,
+        "moment": "Resposta às Preces (Obrigatória — Preces pela Compaixão)",
+        "title": "Ó Senhor, Ó Senhor, Nessa Noite Escutai a Nossa Prece",
+        "author": "Hinário Litúrgico CNBB",
+        "rhythm": "Súplica Orante (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/triduo-07-o-senhor-escutai-nossa-prece.m4a",
+        "cifra": "[Resposta às Preces — Tom em C]\nC        Am       Em     F        G        C\nÓ Senhor, ó Senhor, nessa noite escutai a nossa prece!\n\n[Resposta às Preces — Opção em F]\nF        Dm       Am     Bb       C        F\nÓ Senhor, ó Senhor, nessa noite escutai a nossa prece!"
+      },
+      {
+        "id": "dez-triduo3-step8",
+        "step": 8,
+        "moment": "Apresentação das Oferendas (3ª Noite: Tema Compaixão)",
+        "title": "Pela Compaixão Tocados (Rm 12,1-2)",
+        "author": "Fr. José Moacyr Cadenassi / Fr. Wanderson Luiz Freitas",
+        "rhythm": "Solene / Dedilhado Litúrgico (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "Gm",
+        "duration": 180,
+        "audioFile": "audios/triduo-08-pela-compaixao-tocados.m4a",
+        "cifra": "[Intro]\nGm  Cm  D7  Gm\n\n[Estrofe 1]\n   Gm    G7   Cm4  Cm\n1. Pela compaixão tocados,\n   F7         Bb4      Bb\ncompaixão do Deus vivente,\n   Eb    G6   G7   Cm\nsim, a Ele apresentemos\n   Gm   Cm7   D7     Gm\nnossa vida em sacrifício.\n\n[Refrão]\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!\n\n[Estrofe 2]\n   Gm    G7   Cm4  Cm\n2. Eis o culto agradável,\n   F7         Bb4      Bb\nconsonante com a vida:\n   Eb    G6   G7   Cm\nvida que se faz vontade\n   Gm   Cm7   D7     Gm\ndo Eterno Pai de todos.\n\n[Refrão]\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!\n\n[Estrofe 3]\n   Gm    G7   Cm4  Cm\n3. Frente ao mundo não quedemos\n   F7         Bb4      Bb\nem vivermos conformados,\n   Eb    G6   G7   Cm\nmas sejamos transformados\n   Gm   Cm7   D7     Gm\nno pensar e entendimento.\n\n[Refrão Final]\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!\n   Cm   Gm   Cm     D7   G   G7\nA Ti, ó Deus, toda graça e louvor;\n   Cm   Gm   Cm     D7    Gm\nhoje manifestas o Teu amor!"
+      },
+      {
+        "id": "dez-triduo3-step9",
+        "step": 9,
+        "moment": "Santo / Aclamação Eucarística",
+        "title": "Santo É o Senhor (Hosana nas Alturas)",
+        "author": "Louvores ao Santíssimo / Litúrgico",
+        "rhythm": "Balada / Guarânia Animada (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "Am",
+        "duration": 180,
+        "audioFile": "audios/triduo-09-santo-e-o-senhor.m4a",
+        "cifra": "[Intro]\nAm  Dm  G  C\nF   Dm  E7 Am\n\n[Primeira Parte]\n Am     Dm     G            C\nSanto, Santo, Santo é o Senhor\n Am       Dm         E7      Am\nDeus do Universo, do Céu e da Terra\n Am     Dm     G            C\nSanto, Santo, Santo é o Senhor\n Am        Dm         E7      Am\nDeus do Universo, do Céu e da Terra\n\n[Refrão]\n A7   Dm   G     C  Am    Dm\nHoosaaná, Hoosaaná, Hoosaaná\n E7   Am\nNas alturas\n A7   Dm   G     C  Am    Dm\nHoosaaná, Hoosaaná, Hoosaaná\n E7   Am\nNas alturas\n\n[Segunda Parte]\n   Am         Dm      G          C\nBendito o que vem em nome do Senhor\n   Am        Dm     E7    Am\nHosana nas alturas, nas alturas\n   Am         Dm      G          C\nBendito o que vem em nome do Senhor\n   Am        Dm     E7    Am\nHosana nas alturas, nas alturas\n\n[Refrão Final]\n A7   Dm   G     C  Am   Dm\nHoosaaná, Hoosaaná, Hoosaaná\n E7   Am\nNas alturas\n A7   Dm   G     C  Am   Dm\nHoosaaná, Hoosaaná, Hoosaaná\n E7   Am\nNas alturas"
+      },
+      {
+        "id": "dez-triduo3-step10",
+        "step": 10,
+        "moment": "Fração do Pão — Cordeiro de Deus",
+        "title": "Cordeiro de Deus (Missa Jovem)",
+        "author": "Pe. José Cândido da Silva / Santa Missa Jovem (CNBB)",
+        "rhythm": "Lento e Contrito (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "Dm",
+        "duration": 180,
+        "audioFile": "audios/triduo-10-cordeiro-de-deus.m4a",
+        "cifra": "[Intro]\nDm  Gm  A7  Dm\n\n[Primeira Invocação]\nDm\nCordeiro de Deus que tirais\n             Gm   A7\nO pecado do mundo\nDm         Gm     C\nTende piedade, tende\n    F     Bb      Gm\nPiedade, tende piedade\n  Bb    A7  Dm\nPiedade de nós\n\n[Segunda Invocação]\nDm\nCordeiro de Deus que tirais\n             Gm  A7\nO pecado do mundo\nDm         Gm     C\nTende piedade, tende\n    F     Bb      Gm\nPiedade, tende piedade\n  Bb    A7  Dm\nPiedade de nós\n\n[Terceira Invocação]\nDm\nCordeiro de Deus que tirais\n             Gm   A7\nO pecado do mundo\nDm        Gm   C\nDai-nos a paz, Dai-nos a\n F    Bb              Gm\nPaz,  Dai-nos a paz Senhor\n  Bb  A7  Dm\nA vossa  paz"
+      },
+      {
+        "id": "dez-triduo3-step11",
+        "step": 11,
+        "moment": "Comunhão (3ª Noite: Eucaristia, Família e Compaixão)",
+        "title": "Na Mesa Sagrada",
+        "author": "Frei Luiz Turra",
+        "rhythm": "Balada Litúrgica (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "F",
+        "duration": 180,
+        "audioFile": "audios/triduo-11-na-mesa-sagrada.m4a",
+        "cifra": "[Intro]\nF  Bb  G7  C7\nF7  Bb  C7  F\n\n[Estrofe 1]\nF           Bb          G7       C7\n1. Na mesa sagrada se faz unidade,\n     F7      Bb          C7        F\nno pão que alimenta, que é pão do Senhor.\n    D7       Gm        C7           F\nFormamos família na fraternidade:\n       Dm    Gm       C7    F\nnão há diferença de raça e de cor.\n\n[Refrão]\n   D7     Gm       C7         F   Dm\nImporta viver, Senhor, unidos no amor,\n            Gm       C7        F\nna participação, vivendo em comunhão! (2x)\n\n[Estrofe 2]\nF            Bb           G7       C7\n2. Enquanto na terra o pão for partido,\n   F7       Bb          C7     F\no homem nutrido se transformará,\n    D7      Gm           C7        F\nvivendo a esperança num mundo melhor:\n      Dm      Gm      C7     F\ncom Cristo lutando, o amor vencerá.\n\n[Refrão]\n   D7     Gm       C7         F   Dm\nImporta viver, Senhor, unidos no amor,\n            Gm       C7        F\nna participação, vivendo em comunhão! (2x)\n\n[Estrofe 3]\nF            Bb           G7       C7\n3. Chegar junto à mesa é comprometer-se,\n    F7     Bb          C7      F\né a Deus converter-se com sinceridade.\n  D7       Gm        C7        F\nO grito dos fracos devemos ouvir\n     Dm     Gm     C7      F\ne em nome de Cristo amar e servir!\n\n[Refrão]\n   D7     Gm       C7         F   Dm\nImporta viver, Senhor, unidos no amor,\n            Gm       C7        F\nna participação, vivendo em comunhão! (2x)\n\n[Estrofe 4]\nF            Bb           G7       C7\n4. Se participamos da Eucaristia,\n   F7       Bb           C7     F\né grande a alegria que Deus oferece,\n   D7      Gm          C7       F\nporém não podemos deixar esquecida\n   Dm       Gm       C7      F\na dor desta vida que o pobre padece.\n\n[Refrão]\n   D7     Gm       C7         F   Dm\nImporta viver, Senhor, unidos no amor,\n            Gm       C7        F\nna participação, vivendo em comunhão! (2x)\n\n[Estrofe 5]\nF           Bb           G7       C7\n5. Assim, comungando da única Vida,\n   F7       Bb         C7      F\na morte vencida será nossa sorte.\n    D7     Gm         C7       F\nSe unidos buscarmos a libertação,\n    Dm       Gm     C7      F\nteremos com Cristo a ressurreição.\n\n[Refrão Final]\n   D7     Gm       C7         F   Dm\nImporta viver, Senhor, unidos no amor,\n            Gm       C7        F\nna participação, vivendo em comunhão! (2x)"
+      },
+      {
+        "id": "dez-triduo3-step12",
+        "step": 12,
+        "moment": "Dinâmica do Painel das Famílias (EXCLUSIVO 23/12 — Js 24,15)",
+        "title": "Ilumina, Ilumina",
+        "author": "Padre Zezinho, scj",
+        "rhythm": "Balada Orante (4/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/triduo-12-ilumina-ilumina.m4a",
+        "cifra": "[Intro]\nA  Bm  E  A\n\n[Primeira Parte]\nA\nMinha prece de pai é que meus filhos sejam felizes\nBm\nMinha prece de mãe é que meus filhos vivam em paz\nE        E/G#     Bm\nQue eles achem os seus caminhos!\nE      E7/D      E          A\nAmem e sejam amados! Vivam iluminados!\n\nA\nNossa prece de filhos é prece de quem agradece\nBm\nNossa prece é de filhos que sentem orgulho dos pais\nE        E/G#     Bm\nQue eles trilhem os teus caminhos!\nE      E7/D      E                 A\nLouvem e sejam louvados! Sejam recompensados!\n\n[Refrão]\n      E        A         Bm\nIlumina, ilumina... Nossos pais, nossos filhos e filhas!\n      E        A         Bm          E        A\nIlumina, ilumina... Cada passo das nossas famílias!\n\n[Segunda Parte]\nA\nMinha prece, ó Senhor, é também pelos meus familiares\nBm\nMinha prece, ó Senhor, é por quem tem um pouco de nós\nE        E/G#     Bm\nQue eles achem os seus caminhos!\nE      E7/D      E          A\nAmem e sejam amados! Vivam iluminados!\n\nA\nNossa prece, ó Senhor, é também pelos nossos vizinhos,\nBm\nPor quem vive e trabalha e caminha conosco, Senhor\nE        E/G#     Bm\nQue eles achem os seus caminhos!\nE      E7/D      E          A\nAmem e sejam amados! Vivam iluminados!\n\n[Refrão Final]\n      E        A         Bm\nIlumina, ilumina... Nossos pais, nossos filhos e filhas!\n      E        A         Bm          E        A\nIlumina, ilumina... Cada passo das nossas famílias!"
+      },
+      {
+        "id": "dez-triduo3-step13",
+        "step": 13,
+        "moment": "Canto Final — Envio e Bênção",
+        "title": "Oração pela Família",
+        "author": "Padre Zezinho, scj",
+        "rhythm": "Valsa / Toada Litúrgica (3/4)",
+        "folhetoLabel": "3ª Noite • Tríduo",
+        "tone": "D",
+        "duration": 180,
+        "audioFile": "audios/triduo-13-oracao-pela-familia.m4a",
+        "cifra": "[Primeira Parte]\nD\nQue nenhuma família comece\n                  A7\nEm qualquer de repente\n\nQue nenhuma família termine\n               D\nPor falta de amor\n\nQue o casal seja um para o outro\n               A7\nDe corpo e de mente\n\nE que nada no mundo separe\n               D\nUm casal sonhador\n\nQue nenhuma família\n                       A7\nSe abrigue debaixo da ponte\n\nQue ninguém interfira no lar\n               D\nE na vida dos dois\n\nQue ninguém os obrigue\n                        A7\nA viver sem nenhum horizonte\n\nQue eles vivam do ontem\n                             D\nNo hoje, em função de um depois\n\n[Pré-Refrão]\nQue a família comece\n      D/F#              Em  Em7M  Em7\nE termine sabendo onde vai\n         A7                A/C#\nE que o homem carregue nos ombros\n               D  D7M  D2  D\nA graça de um pai\n                                D/F#\nQue a mulher seja um céu de ternura\n               Em  Em7M  Em7\nAconchego e calor\n          D\nE que os filhos conheçam\n   A7                  D  D7M  D2  D\nA força que brota do amor\n\n[Refrão]\n                                A7\nAbençoa, Senhor, as famílias! amém!\n     G       A7              D\nAbençoa, Senhor, a minha também\n                                A7\nAbençoa, Senhor, as famílias! amém!\n     G       A7              D\nAbençoa, Senhor, a minha também\n\nD7M  D2  D\nD2   D4  D\n\n[Segunda Parte]\n       D\nQue marido e mulher tenham força\n               A7\nDe amar sem medida\n\nQue ninguém vá dormir sem pedir\n                   D\nOu sem dar seu perdão\n\nQue as crianças aprendam no colo\n              A7\nO sentido da vida\n\nQue a família celebre a partilha\n                D\nDo abraço e do pão\n\nQue marido e mulher não se traiam\n                    A7\nNem traiam seus filhos\n\nQue o ciúme não mate\n                            D\nA certeza do amor entre os dois\n\nQue no seu firmamento\n                          A7\nA estrela que tem maior brilho\n\nSeja a firme esperança de um céu\n                D\nAqui mesmo e depois\n\n[Pré-Refrão]\nQue a família comece\n      D/F#              Em  Em7M  Em7\nE termine sabendo onde vai\n         A7                A/C#\nE que o homem carregue nos ombros\n               D  D7M  D2  D\nA graça de um pai\n                                D/F#\nQue a mulher seja um céu de ternura\n               Em  Em7M  Em7\nAconchego e calor\n          D\nE que os filhos conheçam\n   A7                  D  D7M  D9  D\nA força que brota do amor\n\n[Refrão]\n                                A7\nAbençoa, Senhor, as famílias! amém!\n     G       A7              D\nAbençoa, Senhor, a minha também\n                                A7\nAbençoa, Senhor, as famílias! amém!\n     G       A7              D\nAbençoa, Senhor, a minha também\n\nG  A7  A7/E  D\n\n             A7\nAbençoa, Senhor, a minha também\n\n[Final]\nD  D4  D  D2  D"
       }
     ]
   },
