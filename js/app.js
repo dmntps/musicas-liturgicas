@@ -3864,8 +3864,8 @@ function transposeChordString(chordString, semitones, preferScale = null) {
 }
 
 // Reconhecimento de acordes musicais (incluindo acordes alterados como Am7(b5), D7/F#, Bm/D, Edim, Gm6, Dsus4)
-const CHORD_TOKEN_REGEX = /^[A-G][b#]?(?:(?:m|maj|min|dim|aug|sus[24]?|add\d+|º|°|\+|\d+)+)?(?:\([b#]?\d+(?:[,/][b#]?\d+)*\))?(?:\/[A-G][b#]?)?$/;
-const CHORD_GLOBAL_REGEX = /(?<![A-Za-z0-9#b])([A-G][b#]?(?:(?:m|maj|min|dim|aug|sus[24]?|add\d+|º|°|\+|\d+)+)?(?:\([b#]?\d+(?:[,/][b#]?\d+)*\))?(?:\/[A-G][b#]?)?)(?![A-Za-z0-9#b])/g;
+const CHORD_TOKEN_REGEX = /^[A-G][b#]?(?:(?:M|m|maj|min|dim|aug|sus[24]?|add\d+|º|°|\+|\d+)+)?(?:\([b#]?\d+(?:[,/][b#]?\d+)*\))?(?:\/[A-G][b#]?)?$/;
+const CHORD_GLOBAL_REGEX = /(?<![A-Za-z0-9#b])([A-G][b#]?(?:(?:M|m|maj|min|dim|aug|sus[24]?|add\d+|º|°|\+|\d+)+)?(?:\([b#]?\d+(?:[,/][b#]?\d+)*\))?(?:\/[A-G][b#]?)?)(?![A-Za-z0-9#b])/g;
 
 function isChordToken(token) {
   if (!token) return false;
