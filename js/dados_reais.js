@@ -1,7 +1,7 @@
 // =========================================================================
 // REPERTÓRIOS REAIS HOMOLOGADOS — PARÓQUIA NOSSA SENHORA DA PIEDADE
 // Boletim Oficial: Igreja em Oração — Dezembro de 2026
-// Período Ativo: 4º Domingo do Advento (20/12) até Natal do Senhor (25/12) — incluindo 3ª Noite do Tríduo da Sagrada Família (23/12)
+// Período Ativo: 4º Domingo do Advento (20/12) até Festa da Sagrada Família (27/12) — incluindo 3ª Noite do Tríduo (23/12)
 // Sincronizado diretamente dos documentos HTML revisados (Padrão 2026.3)
 // =========================================================================
 
@@ -631,6 +631,151 @@ const missasReais = {
         "duration": 180,
         "audioFile": "audios/lit-o-mae-do-redentor-pe-jose-weber.mp3",
         "cifra": "[Intro]\nC  F  C  Am  Dm  Am  G  C\n\n[Canto Mariano]\n   C           F           C   Am\nÓ Mãe do Redentor, do céu, ó porta,\n    Dm            Am            G\nao povo que caiu, socorre e exorta,\n           F                   C\npois busca levantar-se, Virgem pura,\n   Dm                       G\nnascendo o Criador da criatura:\n      F  G     Am            Dm\ntem piedade de nós e ouve, suave,\n   F        Dm              C\no anjo te saudando com seu Ave!"
+      }
+    ]
+  },
+  "2026-12-27": {
+    "dateKey": "2026-12-27",
+    "dateFormatted": "Domingo, 27 de Dezembro de 2026",
+    "shortDate": "27/12",
+    "title": "Festa da Sagrada Família de Jesus, Maria e José — Ano B",
+    "ano": "Ano B",
+    "cor": "Branco & Ouro (Festa da Sagrada Família)",
+    "corBadgeClass": "gold-dot",
+    "bannerTheme": "gold",
+    "folhetoNome": "Igreja em Oração",
+    "salmo": "Sl 127(128) — Felizes os que temem o Senhor e trilham seus caminhos!",
+    "status": "Ativa",
+    "songs": [
+      {
+        "id": "dez-sagradafamilia-step1",
+        "step": 1,
+        "moment": "Refrão Orante Inicial",
+        "title": "Jesus, de todos Salvador",
+        "author": "Letra e Música: Taizé",
+        "rhythm": "Calmo, orante (3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-jesus-de-todos-salvador-taize.mp3",
+        "cifra": "[Intro]\nC  Dm  G  C  Dm  G\n\n[Refrão Orante]\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G\nnós te cantamos bendizendo o teu amor!\n\nC               Dm   G\nJesus, de todos Salvador,\n    C                  Dm    G\ntua luz revela o esplendor do Pai,\nC         Dm    G    C       Dm   G  (C)\nnós te cantamos bendizendo o teu amor!"
+      },
+      {
+        "id": "dez-sagradafamilia-step2",
+        "step": 2,
+        "moment": "Canto de Abertura",
+        "title": "Nasceu-nos hoje um Menino!",
+        "author": "Letra e Música: Reginaldo Veloso",
+        "rhythm": "Marcha-rancho (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-nasceu-nos-hoje-um-menino-natal-dia.mp3",
+        "cifra": "[Intro]\nBm  Em  F#  Bm\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   /: Aleluia, Aleluia,\n         F#       Bm\n      Aleluia, Aleluia! :/ (bis)\n\n[Estrofe 1]\n                  F#    Bm\n1. Cantai, cantai ao Senhor,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#    Bm\n   Por maravilha tão grande,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   Por tal vitória e poder,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Por um amor tão fiel,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   /: Aleluia, Aleluia,\n         F#       Bm\n      Aleluia, Aleluia! :/ (bis)\n\n[Estrofe 2]\n                F#    Bm\n2. A salvação resplendeu,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n            F#    Bm\n   Justiça, apareceu,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Toda a terra contemplou,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em             Bm\n   Com alegria aplaudi,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   /: Aleluia, Aleluia,\n         F#       Bm\n      Aleluia, Aleluia! :/ (bis)\n\n[Estrofe 3]\n               F#   Bm\n3. Clarins, violões tocai,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#    Bm\n   Ao Rei Senhor aclamai,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em               Bm\n   Cante o mar, o universo,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em              Bm\n   Na presença do Senhor,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   /: Aleluia, Aleluia,\n         F#       Bm\n      Aleluia, Aleluia! :/ (bis)\n\n[Estrofe 4]\n              F#    Bm\n4. Ao justo juiz que vem,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n              F#  Bm\n   Por todo sempre amém,\n   Em       F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   Glória ao Pai por seu filho,\n   G        C#7        F#\n   UM CANTO NOVO, UM LOUVOR!\n   Em                Bm\n   A quem no Espírito vem,\n   G        F#         Bm\n   UM CANTO NOVO, UM LOUVOR!\n\n[Refrão Final]\n              Bm        Em\nR. Nasceu-nos hoje um menino\n        F#            Bm\n   e um Filho nos foi dado,\n                      Em\n   grande é este pequenino,\n          F#          Bm\n   Rei da Paz será chamado,\n         Em       Bm\n   /: Aleluia, Aleluia,\n         F#       Bm\n      Aleluia, Aleluia! :/ (bis)"
+      },
+      {
+        "id": "dez-sagradafamilia-step3",
+        "step": 3,
+        "moment": "Hino de Louvor",
+        "title": "Glória a Deus nas Alturas",
+        "author": "Grupo Palestrina de Curitiba (Comp.: Casimiro Vidal Nogueira)",
+        "rhythm": "Solene / Litúrgico (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-gloria-a-deus-nas-alturas-grupo-palestrina.mp3",
+        "cifra": "[Intro]\nE  B7  F#m  E  E7  A  E  B7  E\n\nE                  B7\nGlória a Deus nas alturas\n F#m               E\nGlória a Deus nas alturas\n E7                  A\nGlória a Deus nas alturas\n                    E         B7    E\nE paz na terra aos homens por Ele amados\n\n                      B7\nSenhor Deus, Rei dos céus\n                 F#m\nDeus Pai todo poderoso\n B7         E\nNós vos louvamos\nNós vos bendizemos\nNós vos adoramos\n    E7         A\nNós vos glorificamos\n               E\nNós vos damos graças\n   B7            E\nPor vossa imensa glória\n\n                              B7\nSenhor Jesus Cristo, Filho Unigênito, Senhor Deus\n  F#m        B7                 E\nCordeiro de Deus, Filho de Deus Pai\n                    B7       E\nVós que tirais o pecado do mundo\n         F#      B7\nTende piedade de nós\n E                  B7     E\nVós que tirais o pecado do mundo\n           B7       E\nAcolhei a nossa súplica\n           A      E         B7\nVós que estais à direita do Pai\n          E\nTende piedade de nós\n\n               B7                 E\nSó vós sois o Santo, só vós o Senhor\n          B7              E\nSó vós o Altíssimo, Jesus Cristo\n     B7         E\nCom o Espírito Santo\n        A          B7        E\nNa glória de Deus Pai. A---mém!"
+      },
+      {
+        "id": "dez-sagradafamilia-step4",
+        "step": 4,
+        "moment": "Salmo Responsorial (Sl 127[128])",
+        "title": "Felizes os que temem o Senhor",
+        "author": "Letra: Lecionário Dominical | Refrão: Ir. Maria Fortunata | Estrofes: Pe. José Weber",
+        "rhythm": "Refrão: Ternário (3/4) | Estrofes: Recitativo",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "F",
+        "duration": 180,
+        "audioFile": "audios/lit-felizes-os-que-temem-o-senhor-sagrada-familia.mp3",
+        "cifra": "[Intro]\nF  Bb  C  F  C  F\n\n[Refrão]\n      F             Bb          C\nR. Felizes os que temem o Senhor\n      F         C    F\n   e trilham seus caminhos!\n\n[Estrofe 1]\n   F                        C     F\n1. Feliz és tu, se temes o Senhor *\n   Dm                     Gm\n   e trilhas seus caminhos!\n   Gm                                D7   Gm\n   Do trabalho de tuas mãos hás de viver, *\n   Gm            C     F\n   serás feliz, tudo irá bem!\n\n[Refrão]\n      F             Bb          C\nR. Felizes os que temem o Senhor\n      F         C    F\n   e trilham seus caminhos!\n\n[Estrofe 2]\n   F                               C    F\n2. A tua esposa é uma videira bem fecunda *\n   Dm                     Gm\n   no coração da tua casa;\n   Gm                                   D7   Gm\n   os teus filhos são rebentos de oliveira *\n   Gm            C     F\n   ao redor de tua mesa.\n\n[Refrão]\n      F             Bb          C\nR. Felizes os que temem o Senhor\n      F         C    F\n   e trilham seus caminhos!\n\n[Estrofe 3]\n   F                                C    F\n3. Será assim abençoado todo homem *\n   Dm                Gm\n   que teme o Senhor.\n   Gm                           D7   Gm\n   O Senhor te abençoe de Sião, *\n   Gm            C      F\n   cada dia de tua vida.\n\n[Refrão Final]\n      F             Bb          C\nR. Felizes os que temem o Senhor\n      F         C    F\n   e trilham seus caminhos!"
+      },
+      {
+        "id": "dez-sagradafamilia-step5",
+        "step": 5,
+        "moment": "Aclamação ao Evangelho - Tempo do Natal",
+        "title": "Aleluia, aleluia! Que a paz de Cristo reine!",
+        "author": "Música: D.R. | Anotação e versículo: Frei Telles Ramon, O. de M.",
+        "rhythm": "Solene (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-aleluia-que-a-paz-de-cristo-reine-sagrada-familia.mp3",
+        "cifra": "[Intro]\nA  D  E/B  A  D  E/B  A  F#m  Bm  A\n\n[Refrão]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)\n\n[Versículo]\n   A                        F#m          Bm\nV. Que a paz de Cristo reine em vossos corações\n   Bm             D/A          E/G#\n   e ricamente habite em vós sua palavra!\n\n[Refrão Final]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)"
+      },
+      {
+        "id": "dez-sagradafamilia-step6",
+        "step": 6,
+        "moment": "Apresentação das Oferendas - Natal do Senhor",
+        "title": "À noite, enquanto a cidade sonhava",
+        "author": "Letra e Música: José Acácio Santana",
+        "rhythm": "Balada / Moderado (6/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-a-noite-enquanto-a-cidade-sonhava-oferendas.mp3",
+        "cifra": "[Intro]\nA  E  A  F#m7  D  Bm  E  E7  A\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm         E  A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 1]\n      A             Bm    Bm/A\n1. A noite ficou tão clara,\n        E/G#   E         A\n   tão clara como de dia.\n      A       A7      D\n   Na gruta Jesus menino,\n      E       E7        A\n   humilde e pobre nascia.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm         E  A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 2]\n      A                 Bm   Bm/A\n2. No campo, junto aos rebanhos,\n      E/G#     E           A\n   alguns pastores dormiam,\n           A     A7       D\n   mas acordaram com os anjos,\n       E          E7      A\n   que glória a Deus repetiam.\n\n[Refrão]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm         E  A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!\n\n[Estrofe 3]\n     A               Bm  Bm/A\n3. E foi assim que nasceu\n     E/G#   E         A\n   o Rei de toda a esperança\n          A     A7     D\n   nos braços da mãe Maria,\n      E       E7       A\n   em forma de uma criança.\n\n[Refrão Final]\n     A                   F#m7  D\nR. À noite, enquanto a cidade sonhava,\n      Bm                 E    E7  A\n   no céu a luz de uma estrela brilha--va\n                    D     Bm         E  A  E7  A\n   e os anjos anunciavam: Hoje é Natal de Je--sus!"
+      },
+      {
+        "id": "dez-sagradafamilia-step7",
+        "step": 7,
+        "moment": "Aclamação Eucarística",
+        "title": "Santo (Senhor Deus do Universo)",
+        "author": "Música: Frei Adolfo Temme",
+        "rhythm": "Solene / Litúrgico (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
+        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
+      },
+      {
+        "id": "dez-sagradafamilia-step8",
+        "step": 8,
+        "moment": "Canto de Comunhão (Cântico de Simeão - Lc 2, 29-32)",
+        "title": "Agora, Senhor, podes deixar!",
+        "author": "Versão e Música: Reginaldo Veloso",
+        "rhythm": "Pastoral / Solene (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-agora-senhor-podes-deixar-sagrada-familia.mp3",
+        "cifra": "[Intro]\nA  Em7  A  A7  D  A  E  A\n\n[Estrofe 1]\n           A       Em7        A\nSolo: Agora, Senhor, podes deixar\n          A7    D         A\n      partir em paz teu servidor,\n             D       A7        D\n      porque os meus olhos já contemplam,\n         E               A\n      da salvação o resplendor!\n\n                       E\nTodos: Segundo a tua palavra\n                    A\n       vi a tua salvação;\n       manda em paz teu servidor,\n             E            A\n       no fulgor do teu clarão!\n\n[Estrofe 2]\n              A      Em7    A\nSolo: Pra todos os povos preparaste,\n            A7    D         A\n      a salvação que resplendeu,\n           D          A7       D\n      a luz que ilumina as nações todas,\n           E                 A\n      a glória deste povo teu!\n\n                      E\nTodos: O Espírito de Deus\n                 A\n       conduzia Simeão\n       em seus braços recebeu\n                 E     A\n       de Deus a consolação!\n\n[Estrofe 3]\n              A      Em7     A\nSolo: Pra muitos será este Menino,\n            A7     D       A\n      razão de queda e elevação,\n           D           A7      D\n      sinal, entre o povo, discutido,\n           E                 A\n      sinal, pois, de contradição!\n\n                       E\nTodos: Pai e mãe maravilhados,\n                   A\n       Simeão abençoou;\n       a Maria, inspirado\n               E      A\n       pelo céu profetizou.\n\n[Estrofe 4]\n               A     Em7    A\nSolo: “De dor uma espada afiada\n            A7     D        A\n      transpassará teu coração;\n           D           A7     D\n      de muitas pessoas os segredos\n           E                A\n      assim se manifestarão!”\n\n                      E\nTodos: Glória ao Pai, glória ao Menino,\n                    A\n       Deus que veio e Deus que vem;\n       glória seja ao Divino,\n                      E        A\n       que nos guarde sempre. Amém!"
+      },
+      {
+        "id": "dez-sagradafamilia-step9",
+        "step": 9,
+        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
+        "title": "Vem, Espírito Santo, vem!",
+        "author": "Refrão Orante - D.R.",
+        "rhythm": "Calmo, orante (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
+        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
+      },
+      {
+        "id": "dez-sagradafamilia-step10",
+        "step": 10,
+        "moment": "Saudação à Mãe do Senhor (Canto Final)",
+        "title": "Ó Mãe do Redentor!",
+        "author": "Letra: Liturgia das Horas | Música: Pe. José Weber",
+        "rhythm": "Solene (4/4 e 3/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "C",
+        "duration": 180,
+        "audioFile": "audios/lit-o-mae-do-redentor-pe-jose-weber.mp3",
+        "cifra": "[Intro]\nC  F  C  Am  Dm  Am  G  C\n\n[Canto Mariano]\n   C           F           C   Am\nÓ Mãe do Redentor, do céu, ó porta,\n    Dm            Am            G\nao povo que caiu, socorre e exorta,\n           F                   C\npois busca levantar-se, Virgem pura,\n   Dm                       G\nnascendo o Criador da criatura:\n      F  G     Am            Dm\ntem piedade de nós e ouve, suave,\n   F        Dm            C\no anjo te saudando com seu Ave!"
       }
     ]
   }
