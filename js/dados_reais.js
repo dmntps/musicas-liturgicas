@@ -1,156 +1,11 @@
 // =========================================================================
 // REPERTÓRIOS REAIS HOMOLOGADOS — PARÓQUIA NOSSA SENHORA DA PIEDADE
 // Boletim Oficial: Igreja em Oração — Dezembro de 2026
-// Período Ativo: 4º Domingo do Advento (20/12) até Festa da Sagrada Família (27/12) — incluindo 3ª Noite do Tríduo (23/12)
+// Período Ativo: 3ª Noite do Tríduo (23/12) até Solenidade de Santa Maria, Mãe de Deus (31/12)
 // Sincronizado diretamente dos documentos HTML revisados (Padrão 2026.3)
 // =========================================================================
 
 const missasReais = {
-  "2026-12-20": {
-    "dateKey": "2026-12-20",
-    "dateFormatted": "Domingo, 20 de Dezembro de 2026",
-    "shortDate": "20/12",
-    "title": "4º Domingo do Advento — Ano B",
-    "ano": "Ano B",
-    "cor": "Roxo Litúrgico (Advento)",
-    "corBadgeClass": "purple-dot",
-    "bannerTheme": "purple",
-    "folhetoNome": "Igreja em Oração",
-    "salmo": "Sl 88(89) — Ó Senhor, eu cantarei eternamente o vosso amor!",
-    "status": "Ativa",
-    "songs": [
-      {
-        "id": "dez-advento4-step1",
-        "step": 1,
-        "moment": "Refrão Orante Inicial",
-        "title": "Por ele esperem!",
-        "author": "Taizé",
-        "rhythm": "Tranquilo, suave (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-por-ele-esperem-taize.mp3",
-        "cifra": "[Intro]\nEm  C  Am  B7  Em  D7  G  Am  B7  Em\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!\n\nEm          C\nPor ele esperem,\n    Am  B7\nseu dia vem!\nEm  D7   G\nTenham coragem:\n   Am B7 Em\nJesus já vem!"
-      },
-      {
-        "id": "dez-advento4-step2",
-        "step": 2,
-        "moment": "Canto de Abertura",
-        "title": "Vem a nós, ó Senhor!",
-        "author": "Letra: cf. Missal Romano (Is 45,8 e Sl 18) | Música: Série 'Povo de Deus'",
-        "rhythm": "Balada / Moderado (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Am",
-        "duration": 180,
-        "audioFile": "audios/lit-vem-a-nos-o-senhor-letra-cf-missal-romano-.mp3",
-        "cifra": "[Intro]\nAm  Em  Am  F  E  D#dim  E/B  E  Am\n\n[Refrão]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 1]\n   Am                           G\n1. Os céus proclamam a glória do Senhor,\n   F                             E\n   e o firmamento a obra de suas mãos;\n   Am                             G\n   dia ao dia transmite esta mensagem,\n   F                           E\n   a noite à noite publica esta notícia.\n\n[Refrão]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)\n\n[Estrofe 2]\n   Am                             G\n2. Não são discursos nem frases ou palavras,\n   F                               E\n   nem são vozes que possam ser ouvidas;\n   Am                                  G\n   seu som ressoa e se espalha em toda a terra,\n   F                                  E\n   chega aos confins do universo a sua voz.\n\n[Refrão Final]\n   Am    Em       Am\nR. Vem a nós, ó Senhor,\n   F        E       D#dim E/B E      Am\n   como o orvalho dos al------tos    céus! (bis)"
-      },
-      {
-        "id": "dez-advento4-step3",
-        "step": 3,
-        "moment": "Acendimento da 4ª Vela do Advento (Antes do Ato Penitencial)",
-        "title": "Uma vela se acende (4º Domingo)",
-        "author": "Pe. Sérgio Jeremias de Souza",
-        "rhythm": "Balada / Canção (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-uma-vela-se-acende-1-domingo-pe-sergio-jer.mp3",
-        "cifra": "[Intro]\nG  Am  D  D7  G\n\n[Estrofe — 4ª Vela]\nG\nEis a luz da quarta vela\n                     Am\nUm clarão se faz brilhar\n                   D\nBate forte o coração\nD7                 G\nÉ Jesus quem vai chegar\n\n[Refrão]\n      C\nNo Advento a tua vinda\n                   G\nNós queremos preparar\n                          D\nVem, Senhor, que é teu Natal\n        D7           G\nVem nascer em nosso lar"
-      },
-      {
-        "id": "dez-advento4-step4",
-        "step": 4,
-        "moment": "Salmo Responsorial (Sl 88[89])",
-        "title": "Ó Senhor, eu cantarei eternamente o vosso amor",
-        "author": "Letra: Lecionário Dominical (Igreja em Oração) | Música: Ir. Míria T. Kolling",
-        "rhythm": "Balada (III) / Litúrgico",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "D",
-        "duration": 180,
-        "audioFile": "audios/lit-o-senhor-eu-cantarei-eternamente-o-vosso-a.mp3",
-        "cifra": "[Intro]\nD  F#m  G  A7  D\n\n[Refrão]\n         D             F#m          G\nR. Ó Senhor, eu cantarei eternamente,\n          G           A7             D\n   cantarei eternamente o vosso amor!\n\n[Estrofe 1]\n   D                                   B7     Em\n1. Senhor, eu cantarei eternamente o vosso amor, *\n   A7                                   D\n   de geração em geração eu cantarei vossa verdade!\n   Bm                                    E\n   Porque dissestes: “O amor é garantido para sempre!” *\n   Em                             A7          D\n   E a vossa lealdade é tão firme como os céus.\n\n[Refrão]\n         D             F#m          G\nR. Ó Senhor, eu cantarei eternamente,\n          G           A7             D\n   cantarei eternamente o vosso amor!\n\n[Estrofe 2]\n   D                                       B7       Em\n2. “Eu firmei uma Aliança com meu servo, meu eleito, *\n   A7                                D\n   e eu fiz um juramento a Davi, meu servidor.\n   Bm                                  E\n   Para sempre, no teu trono, firmarei tua linhagem, *\n   Em                               A7         D\n   de geração em geração garantirei o teu reinado!”\n\n[Refrão]\n         D             F#m          G\nR. Ó Senhor, eu cantarei eternamente,\n          G           A7             D\n   cantarei eternamente o vosso amor!\n\n[Estrofe 3]\n   D\n3. Ele, então, me invocará: +\n   D                                B7      Em\n   “Ó Senhor, vós sois meu Pai, sois meu Deus, *\n   A7                               D\n   sois meu Rochedo onde encontro a salvação!”\n   Bm                               E\n   Guardarei eternamente para ele a minha graça *\n   Em                                   A7        D\n   e com ele firmarei minha Aliança indissolúvel”.\n\n[Refrão Final]\n         D             F#m          G\nR. Ó Senhor, eu cantarei eternamente,\n          G           A7             D\n   cantarei eternamente o vosso amor!"
-      },
-      {
-        "id": "dez-advento4-step5",
-        "step": 5,
-        "moment": "Aclamação ao Evangelho",
-        "title": "Aleluia. Eis a serva do Senhor!",
-        "author": "Letra e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Gm",
-        "duration": 180,
-        "audioFile": "audios/lit-aleluia-eis-a-serva-do-senhor-letra-e-musi.mp3",
-        "cifra": "[Intro]\nGm  Dm  Gm  F  Gm  Cm  Bb  Cm  Gm\n\n[Refrão]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!\n\n[Versículos]\n   Cm           Bb    Cm\nS: Eis a serva do Senhor!\n   Cm           Bb    Cm\nT: Eis a serva do Senhor!\n   Cm       Gm        Dm    Gm\nS: Que em mim venha cumprir-se!\n   Cm       Gm        Dm    Gm\nT: Que em mim venha cumprir-se!\n   Cm        Gm      Dm   Gm\nS: Tudo quanto me disseste!\n   Cm        Gm      Dm   Gm\nT: Tudo quanto me disseste!\n\n[Refrão Final]\nGm     Dm        Gm\nS: Aleluia, aleluia!\nGm     F         Gm\nT: Aleluia, aleluia!"
-      },
-      {
-        "id": "dez-advento4-step6",
-        "step": 6,
-        "moment": "Apresentação das Oferendas",
-        "title": "Muito suspira por ti!",
-        "author": "Letra e Música: Pe. Geraldo Leite",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Em",
-        "duration": 180,
-        "audioFile": "audios/lit-muito-suspira-por-ti-letra-e-musica-pe-ger.mp3",
-        "cifra": "[Intro]\nEm  Bm  Em  Bm  Em  Bm  Em\n\n[Estrofe 1]\n   Em      Bm       Em      Bm     Em   Bm    Em\n1. Muito suspira por ti, teu povo fiel, tua Israel,\n   Am7     Bm        C       D     C    Bm     Em\n   Muito suspira por ti, teu povo fiel, tua Israel,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 2]\n   Em         Bm        Em      Bm        Em   Bm      Em\n2. Tua lembrança embalsama, dos que te amam, os tristes dias,\n   Am7        Bm        C       D         C    Bm       Em\n   Tua lembrança embalsama, dos que te amam, os tristes dias,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Estrofe 3]\n   Em         Bm        Em       Bm           Em   Bm      Em\n3. A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n   Am7        Bm        C        D            C    Bm       Em\n   A nação que te adorava, tornaram-na escrava, encheram-na de dor,\n\n[Refrão]\n    F#m7(b5) B7    C    G/B\nR. Ó San-----to Messias!\n     Am B7   Em\n   Ó Santo Messias!\n\n[Final]\n     F#m7(b5)     Em      B/D#            Em\n4. Apressa-te em vir libertá-la, em vir salvá-la,\n      C      Bm      Em       Bm      E\n   bendito Senhor, bendito Senhor!"
-      },
-      {
-        "id": "dez-advento4-step7",
-        "step": 7,
-        "moment": "Santo",
-        "title": "Santo (Senhor Deus do Universo)",
-        "author": "Música: Frei Adolfo Temme",
-        "rhythm": "Solene / Litúrgico (2/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Bm",
-        "duration": 180,
-        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
-        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
-      },
-      {
-        "id": "dez-advento4-step8",
-        "step": 8,
-        "moment": "Canto de Comunhão",
-        "title": "Ave, Maria, cheia de graça, diz Gabriel",
-        "author": "Letra (refrão): Frei Telles Ramon, O. de M. | Versão (salmo) e Música: Reginaldo Veloso",
-        "rhythm": "Balada (6/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "Cm",
-        "duration": 180,
-        "audioFile": "audios/lit-ave-maria-cheia-de-graca-diz-gabriel-letra.mp3",
-        "cifra": "[Intro]\nCm  Fm  Cm  Ab  G  Cm  Bb  Eb  Gm  Cm\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm     Ab Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 1]\n   Cm       Gm   Cm\n1. Louva, Jerusalém,\n   Cm        Gm       Cm\n   LOUVA O SENHOR TEU DEUS:\n                Gm   Cm\n   Tuas portas reforçou,\n   Eb        F   Gm\n   E OS TEUS ABENÇOOU,\n   Cm     F      Cm\n   Te cumulou de paz\n   Fm          Gm    Cm\n   E O PÃO DO CÉU TE TRAZ.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm     Ab Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 2]\n   Cm     Gm      Cm\n2. Sua Palavra, envia,\n   Cm      Gm      Cm\n   CORRE VELOZ SUA VOZ.\n            Gm      Cm\n   Da névoa desce o véu,\n   Eb       F         Gm\n   UNINDO A TERRA E O CÉU;\n   Cm        F      Cm\n   As nuvens se desmancham,\n   Fm      Gm       Cm\n   O VENTO SOPRA E AVANÇA.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm     Ab Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 3]\n   Cm      Gm  Cm\n3. Ao Povo revelou\n   Cm      Gm   Cm\n   PALAVRAS DE AMOR.\n          Gm      Cm\n   A sua Lei nos deu\n   Eb       F     Gm\n   E O MANDAMENTO SEU;\n   Cm           F   Cm\n   Com ninguém fez assim,\n   Fm   Gm    Cm\n   AMOU ATÉ O FIM.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm     Ab Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 4]\n   Cm        Gm   Cm\n4. A Virgem, mãe será,\n   Cm      Gm    Cm\n   UM FILHO À LUZ DARÁ,\n           Gm   Cm\n   Seu nome, Emanuel;\n   Eb         F      Gm\n   “CONOSCO DEUS” DO CÉU;\n   Cm       F     Cm\n   O mal desprezará,\n   Fm      Gm     Cm\n   O BEM ESCOLHERÁ.\n\n[Refrão]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm     Ab Bb\n   “O Deus que salva” será seu nome: Emanuel.\n\n[Estrofe 5]\n   Cm         Gm   Cm\n5. Ao Pai do céu louvemos\n   Cm       Gm       Cm\n   E AO QUE VEM, CANTEMOS;\n         Gm     Cm\n   E ao Divino, então,\n   Eb       F       Gm\n   A NOSSA LOUVAÇÃO!\n   Cm            F     Cm\n   Os Três, que são um Deus,\n   Fm         Gm    Cm\n   EXALTE O POVO SEU!\n\n[Refrão Final]\n           Cm    Fm     Cm      Fm      Cm\nR. “Ave Maria, cheia de graça”, diz Gabriel.\n                Fm   Cm      Ab      G        Cm\n   “Não tenhas medo, pois encontraste graça do céu!”\n                Fm     Cm      Fm     Cm\n   Conceberás e darás à luz o Filho de Deus.\n               Cm     Bb      Eb    Gm   Cm\n   “O Deus que salva” será seu nome: Emanuel."
-      },
-      {
-        "id": "dez-advento4-step9",
-        "step": 9,
-        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
-        "title": "Vem, Espírito Santo, vem!",
-        "author": "Refrão Orante - D.R.",
-        "rhythm": "Calmo, orante (3/8)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "E",
-        "duration": 180,
-        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
-        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
-      },
-      {
-        "id": "dez-advento4-step10",
-        "step": 10,
-        "moment": "Saudação à Virgem Maria (Canto Final)",
-        "title": "Maria do sonho de Deus",
-        "author": "Letra e Música: Maria do Carmo S. Ramos",
-        "rhythm": "Toada (4/4)",
-        "folhetoLabel": "Igreja em Oração",
-        "tone": "G",
-        "duration": 180,
-        "audioFile": "audios/lit-maria-do-sonho-de-deus-letra-e-musica-mari.mp3",
-        "cifra": "[Intro]\nG  Em7  Am7  D  G  D7\n\n[Estrofe 1]\n     G      Em7      Am7\n1. Maria do sonho de Deus,\n      D                      G   D7\n   do sonho mais lindo que é seu.\n      G        Em7        Am7\n   Do sonho do povo em clamor:\n        D       D7       G\n   “Que venha Jesus Salvador!”\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 2]\n        G         Em7      Am7\n2. A graça do Pai em Maria,\n         D                 G  D7\n   um anjo de Deus anuncia.\n       G          Em7    Am7\n   Ao mundo revela Jesus,\n       D         D7         G\n   o Espírito Santo a conduz.\n\n[Refrão]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!\n\n[Estrofe 3]\n       G         Em7       Am7\n3. A terra que Deus preparou\n        D                   G   D7\n   acolhe este amor que chegou.\n     G           Em7        Am7\n   Sinal que nos vem indicar\n      D          D7          G\n   a casa onde Deus quer morar.\n\n[Refrão Final]\n   C                   Am\nR. Sonho lindo, encantador,\n   D7                G\n   esperança, amor e fé.\n   Em    Am          D\n   Sonha Deus libertador\n   Am    D7         G\n   com Jesus de Nazaré!"
-      }
-    ]
-  },
   "2026-12-23": {
     "dateKey": "2026-12-23",
     "dateFormatted": "Quarta-feira, 23 de Dezembro de 2026",
@@ -162,7 +17,7 @@ const missasReais = {
     "bannerTheme": "purple",
     "folhetoNome": "Tríduo da Sagrada Família",
     "salmo": "Sl 24(25) — Levantai vossa cabeça e olhai, pois, a vossa redenção se aproxima!",
-    "status": "Planejada",
+    "status": "Ativa",
     "songs": [
       {
         "id": "dez-triduo3-step1",
@@ -776,6 +631,164 @@ const missasReais = {
         "duration": 180,
         "audioFile": "audios/lit-o-mae-do-redentor-pe-jose-weber.mp3",
         "cifra": "[Intro]\nC  F  C  Am  Dm  Am  G  C\n\n[Canto Mariano]\n   C           F           C   Am\nÓ Mãe do Redentor, do céu, ó porta,\n    Dm            Am            G\nao povo que caiu, socorre e exorta,\n           F                   C\npois busca levantar-se, Virgem pura,\n   Dm                       G\nnascendo o Criador da criatura:\n      F  G     Am            Dm\ntem piedade de nós e ouve, suave,\n   F        Dm            C\no anjo te saudando com seu Ave!"
+      }
+    ]
+  },
+  "2026-12-31": {
+    "dateKey": "2026-12-31",
+    "dateFormatted": "Quinta-feira, 31 de Dezembro de 2026",
+    "shortDate": "31/12",
+    "title": "Solenidade de Santa Maria, Mãe de Deus — Ano Novo",
+    "ano": "Ano B • Solenidade",
+    "cor": "Branco & Ouro (Solenidade de Santa Maria, Mãe de Deus)",
+    "corBadgeClass": "gold-dot",
+    "bannerTheme": "gold",
+    "folhetoNome": "Igreja em Oração",
+    "salmo": "Sl 66(67) — Que Deus nos dê a sua graça e sua bênção!",
+    "status": "Ativa",
+    "songs": [
+      {
+        "id": "dez-maededeus-step1",
+        "step": 1,
+        "moment": "Refrão Orante Inicial",
+        "title": "Santa Maria, mãe do Senhor!",
+        "author": "Taizé",
+        "rhythm": "Tranquilo, suave (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "F",
+        "duration": 180,
+        "audioFile": "audios/lit-santa-maria-mae-do-senhor-taize.mp3",
+        "cifra": "[Intro]\nF  Dm9  Gm7  C  F\n\n[Refrão Orante]\n   F      Dm9   Gm7     C\nSanta Maria, mãe do Senhor,\n  F       Dm     Gm7   C\nrogai por nós pecadores,\n  F       Dm9      Gm7       C\nagora e na hora da nossa morte.\n   F    Dm  Gm7 C  F  (Gm7) (C)\nSanta Mari----------a.\n\n   F      Dm9   Gm7     C\nSanta Maria, mãe do Senhor,\n  F       Dm     Gm7   C\nrogai por nós pecadores,\n  F       Dm9      Gm7       C\nagora e na hora da nossa morte.\n   F    Dm  Gm7 C  F\nSanta Mari----------a."
+      },
+      {
+        "id": "dez-maededeus-step2",
+        "step": 2,
+        "moment": "Canto de Abertura",
+        "title": "Tu és a glória de Jerusalém!",
+        "author": "Letra: Pe. Fernando Meiro | Música: Pe. Manuel Luís",
+        "rhythm": "Solene (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-tu-es-a-gloria-de-jerusalem-mae-de-deus.mp3",
+        "cifra": "[Intro]\nB7  E  B7  E  A  E  B7  E\n\n[Estrofe 1]\n   B7      E         B7     E     E A  E   B7 E\n1. Tu és a glória de Jerusalém!   Ave, Mari---a!\n             C#m        F#7     B7   A   E   B7 E\n   És a alegria do Povo de Deus!     Ave, Mari---a!\n\n[Estrofe 2]\n   B7      E        B7       E     E A  E   B7 E\n2. Tu és a honra da humanidade!    Ave, Mari---a!\n             C#m        F#7      B7  A   E   B7 E\n   És a ditosa por Deus escolhida!   Ave, Mari---a!\n\n[Estrofe 3]\n   B7         E           B7     E   E A  E   B7 E\n3. Das tuas mãos nos vieram prodígios! Ave, Mari---a!\n              C#m        F#7     B7  A   E   B7 E\n   És o refúgio do Povo de Deus!     Ave, Mari---a!\n\n[Estrofe 4]\n   B7        E         B7     E    E A  E   B7 E\n4. O que fizeste agradou ao Senhor!  Ave, Mari---a!\n                C#m        F#7    B7 A   E   B7 E\n   Bendita sejas por Deus poderoso!  Ave, Mari---a!\n\n[Estrofe 5]\n   B7         E         B7     E   E A  E   B7 E\n5. Povos da terra, louvai a Maria!   Ave, Mari---a!\n                C#m       F#7     B7 A   E   B7 E\n   Eternamente aclamai o Seu nome!   Ave, Mari---a!"
+      },
+      {
+        "id": "dez-maededeus-step3",
+        "step": 3,
+        "moment": "Ato Penitencial",
+        "title": "Senhor, que viestes não para condenar",
+        "author": "Missal Romano / Fr. Joel Postma / Frei Telles Ramon",
+        "rhythm": "3/4 e 9/8",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "F#m",
+        "duration": 180,
+        "audioFile": "audios/fixas/Ato_Penitencial_Senhor_que_Viestes_Nao_para_Condenar.mp3",
+        "cifra": "[Intro]\nF#m  Bm  C#m  F#m\n\n[Solo]\n F#m\nSenhor, que viestes não para condenar,\n                  Bm       C#m    F#m\nmas para perdoar, tende piedade de nós.\n\n[Todos]\n F#m         Bm   C#m       F#m\nSenhor, tende piedade de nós.\n\n[Solo]\n A\nCristo, que vos alegrais\n                          F#m      Bm       C#m\npelo pecador arrependido, tende piedade de nós.\n\n[Todos]\n A           F#m  Bm        C#m\nCristo, tende piedade de nós.\n\n[Solo]\n F#m\nSenhor, que muito perdoais a quem muito ama,\n Bm       C#m    F#m\ntende piedade de nós.\n\n[Todos]\n F#m         Bm7  C#m       F#m\nSenhor, tende piedade de nós."
+      },
+      {
+        "id": "dez-maededeus-step4",
+        "step": 4,
+        "moment": "Hino de Louvor",
+        "title": "Glória a Deus nas Alturas",
+        "author": "Grupo Palestrina de Curitiba (Comp.: Casimiro Vidal Nogueira)",
+        "rhythm": "Solene / Litúrgico (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-gloria-a-deus-nas-alturas-grupo-palestrina.mp3",
+        "cifra": "[Intro]\nE  B7  F#m  E  E7  A  E  B7  E\n\nE                  B7\nGlória a Deus nas alturas\n F#m               E\nGlória a Deus nas alturas\n E7                  A\nGlória a Deus nas alturas\n                    E         B7    E\nE paz na terra aos homens por Ele amados\n\n                      B7\nSenhor Deus, Rei dos céus\n                 F#m\nDeus Pai todo poderoso\n B7         E\nNós vos louvamos\nNós vos bendizemos\nNós vos adoramos\n    E7         A\nNós vos glorificamos\n               E\nNós vos damos graças\n   B7            E\nPor vossa imensa glória\n\n                              B7\nSenhor Jesus Cristo, Filho Unigênito, Senhor Deus\n  F#m        B7                 E\nCordeiro de Deus, Filho de Deus Pai\n                    B7       E\nVós que tirais o pecado do mundo\n         F#      B7\nTende piedade de nós\n E                  B7     E\nVós que tirais o pecado do mundo\n           B7       E\nAcolhei a nossa súplica\n           A      E         B7\nVós que estais à direita do Pai\n          E\nTende piedade de nós\n\n               B7                 E\nSó vós sois o Santo, só vós o Senhor\n          B7              E\nSó vós o Altíssimo, Jesus Cristo\n     B7         E\nCom o Espírito Santo\n        A          B7        E\nNa glória de Deus Pai. A---mém!"
+      },
+      {
+        "id": "dez-maededeus-step5",
+        "step": 5,
+        "moment": "Salmo Responsorial (Sl 66[67])",
+        "title": "Que Deus nos dê a sua graça!",
+        "author": "Letra: Lecionário Dominical | Música: Ir. Míria T. Kolling",
+        "rhythm": "Solene (4/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Am",
+        "duration": 180,
+        "audioFile": "audios/lit-que-deus-nos-de-a-sua-graca-salmo-66.mp3",
+        "cifra": "[Intro]\nAm  E7  Am\n\n[Refrão]\n                Am                       E7\nR. Que Deus nos dê a sua graça e sua bênção.\n                                         Am\n   Que Deus nos dê a sua graça e sua bênção.\n\n[Estrofe 1]\n   G                                  C       E7                       Am\n1. Que Deus nos dê a sua graça e sua bênção, / e sua face resplandeça sobre nós!\n   Dm                                Am     B7                            E7\n   Que na terra se conheça o seu caminho / e a sua salvação por entre os povos.\n\n[Refrão]\n                Am                       E7\nR. Que Deus nos dê a sua graça e sua bênção.\n                                         Am\n   Que Deus nos dê a sua graça e sua bênção.\n\n[Estrofe 2]\n   G                          C       E7                        Am\n2. Exulte de alegria a terra inteira, / pois julgais o universo com justiça;\n   Dm                           Am     B7                            E7\n   Os povos governais com retidão, / e guiais, em toda a terra, as nações.\n\n[Refrão]\n                Am                       E7\nR. Que Deus nos dê a sua graça e sua bênção.\n                                         Am\n   Que Deus nos dê a sua graça e sua bênção.\n\n[Estrofe 3]\n   G                                C       E7                           Am\n3. Que as nações vos glorifiquem, ó Senhor, / que todas as nações vos glorifiquem!\n   Dm                              Am       B7                               E7\n   Que o Senhor e nosso Deus nos abençoe, / e o respeitem os confins de toda a terra!\n\n[Refrão Final]\n                Am                       E7\nR. Que Deus nos dê a sua graça e sua bênção.\n                                         Am\n   Que Deus nos dê a sua graça e sua bênção."
+      },
+      {
+        "id": "dez-maededeus-step6",
+        "step": 6,
+        "moment": "Aclamação ao Evangelho - Tempo do Natal",
+        "title": "Aleluia, aleluia! De muitos modos Deus outrora nos falou!",
+        "author": "Música: D.R. | Anotação e versículo: Frei Telles Ramon, O. de M.",
+        "rhythm": "Solene (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "A",
+        "duration": 180,
+        "audioFile": "audios/lit-aleluia-de-muitos-modos-mae-de-deus.mp3",
+        "cifra": "[Intro]\nA  D  E/B  A  D  E/B  A  F#m  Bm  A\n\n[Refrão]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)\n\n[Versículo]\n   A                           F#m             Bm\nV. De muitos modos Deus outrora nos falou pelos profetas;\n   Bm                  D/A               E/G#\n   nestes tempos derradeiros, nos falou pelo seu Filho.\n\n[Refrão Final]\n   A    D   E/B  A    D   E/B  A    F#m  Bm   A\nR. Ale--lu--ia,  ale--lu--ia,  ale--lu--------ia! (bis)"
+      },
+      {
+        "id": "dez-maededeus-step7",
+        "step": 7,
+        "moment": "Apresentação das Oferendas",
+        "title": "Sobe a Jerusalém!",
+        "author": "Letra: Dom Carlos Alberto Navarro | Música: Waldecir Farias",
+        "rhythm": "Solene / Moderado (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "D",
+        "duration": 180,
+        "audioFile": "audios/lit-sobe-a-jerusalem-oferendas.mp3",
+        "cifra": "[Intro]\nD  Bm  G  A7  D\n\n[Estrofe 1]\n   D             Bm           G     A7    D\n1. Sobe a Jerusalém, Virgem oferente sem igual.\n   F#7             Bm            E7               A\n   Vai, apresenta ao Pai, teu Menino: luz que chegou no Natal.\n   D             Bm           G           A7   D\n   E, junto à sua cruz, quando Deus morrer fica de pé.\n   F#7             Bm             Em         A7        D\n   Sim, ele te salvou, mas o ofereceste por nós com toda fé.\n\n[Estrofe 2]\n   D             Bm          G     A7   D\n2. Nós vamos renovar este sacrifício de Jesus:\n   F#7           Bm            E7              A\n   morte e ressurreição, vida que brotou de sua oferta na cruz.\n   D              Bm            G         A7    D\n   Mãe, vem nos ensinar a fazer da vida uma oblação.\n   F#7            Bm               Em      A7           D\n   Culto agradável a Deus é fazer a oferta do próprio coração."
+      },
+      {
+        "id": "dez-maededeus-step8",
+        "step": 8,
+        "moment": "Aclamação Eucarística",
+        "title": "Santo (Senhor Deus do Universo)",
+        "author": "Música: Frei Adolfo Temme",
+        "rhythm": "Solene / Litúrgico (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Bm",
+        "duration": 180,
+        "audioFile": "audios/lit-santo-senhor-deus-do-universo-musica-frei-.mp3",
+        "cifra": "[Intro]\nBm  A  G  D/F#  Em  F#7\n\nBm     A      G\nSanto, Santo, Santo,\nD/F#   Em         F#7\nSenhor Deus do universo!\n\n  Bm      C        A/C#           D\nO céu e a terra proclamam a vossa glória!\nA/C# Bm   A     D\nHo---sana nas alturas!\n\nA/C# Bm         Em\nBen--dito o que vem\n   A         D\nem nome do Senhor!\n\nA/C# Bm   A       D\nHo---sana nas alturas,\nA/C# Bm   F#7     Bm\nho---sana nas alturas!"
+      },
+      {
+        "id": "dez-maededeus-step9",
+        "step": 9,
+        "moment": "Canto de Comunhão (Magnificat - Lc 1, 46-55)",
+        "title": "O Senhor fez em mim maravilhas!",
+        "author": "Música: Pe. J. Gelineau",
+        "rhythm": "Refrão: 2/4 e 3/4 | Estrofes: Salmodia Gelineau",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "Gm",
+        "duration": 180,
+        "audioFile": "audios/lit-o-senhor-fez-em-mim-maravilhas-magnificat.mp3",
+        "cifra": "[Intro]\nGm  Cm6  Cm7  Bb9  Eb  F  Bb  Gm  F6  Gm\n\n[Refrão]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!\n\n[Estrofe 1]\n     Gm7             Cm         Gm Eb\n1. A minh’alma engrandece o Senhor\n     Cm7           Gm           F6         Gm\n   e exulta meu espírito em Deus, meu Salvador;\n          Gm7            Cm         Gm  Eb\n   porque olhou para a humildade de sua serva,\n       Cm7          Gm                F6          Gm\n   doravante as gerações hão de chamar-me de bendita.\n\n[Refrão]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!\n\n[Estrofe 2]\n     Gm                Cm7        Gm\n2. O Poderoso fez em mim maravilhas,\n     F6             Gm\n   e santo é o seu nome!\n       Gm                   Cm7       Gm\n   Seu amor para sempre se estende\n     F6                  Gm\n   sobre aqueles que o temem.\n\n[Refrão]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!\n\n[Estrofe 3]\n   Gm                     Cm7     Gm\n3. Manifesta o poder de seu braço,\n      F6           Gm\n   dispersa os soberbos;\n      Gm                Cm7          Gm\n   derruba os poderosos de seus tronos\n     F6             Gm\n   e eleva os humildes.\n\n[Refrão]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!\n\n[Estrofe 4]\n   Gm                 Cm7       Gm\n4. Sacia de bens os famintos,\n      F6                 Gm\n   despede os ricos sem nada.\n    Gm               Cm7     Gm\n   Acolhe Israel, seu servidor,\n    F6            Gm\n   fiel ao seu amor.\n\n[Refrão]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!\n\n[Estrofe 5]\n   Gm7                Cm        Gm   Eb\n5. Como havia prometido a nossos pais,\n      Cm7          Gm                 F6       Gm\n   em favor de Abraão e de seus filhos para sempre.\n   Gm7           Cm           Gm      Eb\n   Glória ao Pai, ao Filho e ao Santo Espírito,\n         Cm7           Gm             F6         Gm\n   desde agora e para sempre, pelos séculos. Amém!\n\n[Refrão Final]\n        Gm          Cm6  Cm7   Bb9 Eb F\nR. O Senhor fez em mim maravilhas,\n   Bb       Gm F6  Gm\n   Santo é seu nome!"
+      },
+      {
+        "id": "dez-maededeus-step10",
+        "step": 10,
+        "moment": "Pós-Comunhão / Invocação ao Espírito Santo",
+        "title": "Vem, Espírito Santo, vem!",
+        "author": "Refrão Orante - D.R.",
+        "rhythm": "Calmo, orante (3/8)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "E",
+        "duration": 180,
+        "audioFile": "audios/lit-vem-espirito-santo-vem-refrao-orante-d-r.mp3",
+        "cifra": "[Intro]\nE  C#m  E  B  F#m  B7  E\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!\n\nE       C#m     E      B\nVem, Espírito Santo, vem!\nF#m    B7    E\nVem iluminar!"
+      },
+      {
+        "id": "dez-maededeus-step11",
+        "step": 11,
+        "moment": "Saudação à Mãe do Senhor (Canto Final)",
+        "title": "À vossa proteção, Santa Mãe de Deus!",
+        "author": "Letra e Música: Ir. Madalena de Maria",
+        "rhythm": "Solene / Suave (2/4)",
+        "folhetoLabel": "Igreja em Oração",
+        "tone": "F",
+        "duration": 180,
+        "audioFile": "audios/lit-a-vossa-protecao-santa-mae-de-deus.mp3",
+        "cifra": "[Intro]\nF  Gm  Dm  Bb  F\n\n[Refrão]\n      F         Gm       Dm     Bb    F\nR. À vossa proteção recorremos, Mãe de Deus!\n\n[Estrofe 1]\n   Dm       Gm    C            F\n1. Santa Maria, socorrei os pobres,\n    Bb       Gm      G7          C\n   ajudai os fracos, consolai os tristes,\n     F     Gm        C7          F\n   rogai pela Igreja, protegei o clero,\n    Bb         Am       Bb          F\n   ajudai-nos todos, sede nossa salvação!\n\n[Refrão]\n      F         Gm       Dm     Bb    F\nR. À vossa proteção recorremos, Mãe de Deus!\n\n[Estrofe 2]\n   Dm       Gm      C            F\n2. Santa Maria, sois a Mãe dos povos,\n    Bb       Gm         G7            C\n   sois a Mãe de Cristo, que nos fez irmãos.\n     F     Gm        C7          F\n   Rogai pela Igreja, pela humanidade,\n     Bb         Am           Bb             F\n   e fazei que enfim tenhamos paz e salvação!\n\n[Refrão Final]\n      F         Gm       Dm     Bb    F\nR. À vossa proteção recorremos, Mãe de Deus!"
       }
     ]
   }

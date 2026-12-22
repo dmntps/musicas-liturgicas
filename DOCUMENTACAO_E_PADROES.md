@@ -7,17 +7,17 @@ Este documento consolida o raio-x completo do protótipo desenvolvido, as decis�
 ## 1. 🔍 O Que Já Foi Construído e Validado
 
 ### 1.1. Camada de Dados e Acervo Litúrgico
-- **Catálogo Ativo (20/12 a 27/12 de 2026 — Do 4º Domingo do Advento à Festa da Sagrada Família)**:
-  - **20/12/2026**: 4º Domingo do Advento — Ano B (*Roxo Litúrgico*, 10 cantos revisados + Acendimento da 4ª Vela).
+- **Catálogo Ativo (23/12 a 31/12 de 2026 — Da 3ª Noite do Tríduo à Solenidade de Santa Maria, Mãe de Deus)**:
   - **23/12/2026**: 3ª Noite do Tríduo da Sagrada Família — Compaixão (*Roxo Litúrgico*, 13 cantos revisados com áudios M4A).
   - **24/12/2026**: Solenidade do Natal do Senhor — Missa da Noite (*Branco & Ouro*, 11 cantos revisados incluindo *Anúncio do Natal / Kalenda 2026*).
   - **25/12/2026**: Solenidade do Natal do Senhor — Missa do Dia (*Branco & Ouro*, 10 cantos revisados).
   - **27/12/2026**: Festa da Sagrada Família de Jesus, Maria e José — Ano B (*Branco & Ouro*, 10 cantos revisados).
-  - *Nota de Histórico*: Repertórios de celebrações anteriores a 20/12/2026 (Setembro, Outubro, Novembro e início de Dezembro: 2º Domingo do Advento `06/12`, Imaculada Conceição `08/12` e 3º Domingo do Advento / Gaudete `13/12`) são preservados em backups na pasta `historico/`.
+  - **31/12/2026**: Solenidade de Santa Maria, Mãe de Deus — Ano Novo (*Branco & Ouro*, 11 cantos revisados incluindo *Ato Penitencial*).
+  - *Nota de Histórico*: Repertórios de celebrações anteriores a 23/12/2026 (Setembro, Outubro, Novembro e Advento: `06/12`, `08/12`, `13/12` e 4º Domingo do Advento `20/12`) são preservados em backups na pasta `historico/`.
 - **Ecossistema Litúrgico**:
   - **Igreja em Oração (Folheto Oficial da Comunidade)**: repertório pastoral sincronizado fielmente com os documentos HTML revisados da paróquia (Padrão `2026.3`), incluindo arranjos, ritmos e áudios MP3 de ensaio.
 - **Acervo de Áudio**:
-  - **40 arquivos de áudio principais** (27 MP3 e 13 M4A do Tríduo em `audios/`, incluindo alternativa *Glória* de Eliana Ribeiro) + 12 áudios das partes fixas em `audios/fixas/`, extraídos diretamente dos documentos HTML revisados.
+  - **39 arquivos de áudio principais** (26 MP3 e 13 M4A do Tríduo em `audios/`, incluindo alternativa *Glória* de Eliana Ribeiro) + 12 áudios das partes fixas em `audios/fixas/`, extraídos diretamente dos documentos HTML revisados.
 - **Suporte a Mídia Oficial**:
   - Player de vídeo YouTube embutido (modo privativo `youtube-nocookie`) com recurso retrátil/expansível.
   - Links diretos de reprodução legal no Spotify e YouTube.
@@ -146,7 +146,7 @@ musicas-liturgicas-proto/
 ├── backend/
 │   └── google_apps_script_auth.gs # Servidor Apps Script v2.0 (hash SHA-256, status e reset por e-mail)
 │
-├── audios/                        # 40 arquivos de áudio do período ativo (27 MP3 + 13 M4A) + 12 em audios/fixas/
+├── audios/                        # 39 arquivos de áudio do período ativo (26 MP3 + 13 M4A) + 12 em audios/fixas/
 │
 ├── icons/                         # Ícones PWA (192x192 e 512x512 maskable)
 │
@@ -155,7 +155,7 @@ musicas-liturgicas-proto/
 │
 ├── js/
 │   ├── app.js                     # Auth v2.0, Media Session (tela apagada), Wake Lock, transposição, editor de cifras, PDF
-│   ├── dados_reais.js             # Catálogo homologado da Paróquia (4º Domingo do Advento 20/12 até Sagrada Família 27/12, incl. 3ª Noite do Tríduo 23/12)
+│   ├── dados_reais.js             # Catálogo homologado da Paróquia (3ª Noite do Tríduo 23/12 até Santa Maria, Mãe de Deus 31/12)
 │   └── dados_o_domingo.js         # Catálogo do Folheto "O Domingo" (Paulus)
 │
 ├── manifest.json                  # Manifesto PWA instalável no celular (standalone)

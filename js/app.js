@@ -503,9 +503,9 @@ const appState = {
   currentUser: null,
   authMode: "login", // "login" ou "register"
   activeFolheto: "caderno-piedade",
-  activeDateKey: "2026-12-20", // Data ativa padrão (4º Domingo do Advento — Ano B)
-  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-20"])
-    ? JSON.parse(JSON.stringify(missasReais["2026-12-20"].songs))
+  activeDateKey: "2026-12-23", // Data ativa padrão (3ª Noite do Tríduo da Sagrada Família — Compaixão)
+  activeMissa: (typeof missasReais !== "undefined" && missasReais["2026-12-23"])
+    ? JSON.parse(JSON.stringify(missasReais["2026-12-23"].songs))
     : JSON.parse(JSON.stringify(missaDomingo23)),
   currentStageIndex: 0,
   stageTranspositions: {},
@@ -802,7 +802,7 @@ function formatShortUserName(fullName) {
 
 function getNextUpcomingMassKey(catalog = getActiveCatalog()) {
   const keys = Object.keys(catalog || {}).sort();
-  if (keys.length === 0) return "2026-12-20";
+  if (keys.length === 0) return "2026-12-23";
   const now = new Date();
   const y = now.getFullYear();
   const m = String(now.getMonth() + 1).padStart(2, "0");
@@ -1509,11 +1509,13 @@ function renderMassesHub(monthFilter = "todos", searchQuery = "") {
     } else if (isGold) {
       pillBadgeHtml = titleLower.includes("natal")
         ? '<span class="gold-pill">⭐ Natal</span>'
-        : (titleLower.includes("sagrada família")
-          ? '<span class="gold-pill">✨ Sagrada Família</span>'
-          : (titleLower.includes("cristo rei")
-            ? '<span class="gold-pill">👑 Cristo Rei</span>'
-            : '<span class="gold-pill">✨ Solenidade</span>'));
+        : (titleLower.includes("mãe de deus")
+          ? '<span class="gold-pill">👑 Mãe de Deus</span>'
+          : (titleLower.includes("sagrada família")
+            ? '<span class="gold-pill">✨ Sagrada Família</span>'
+            : (titleLower.includes("cristo rei")
+              ? '<span class="gold-pill">👑 Cristo Rei</span>'
+              : '<span class="gold-pill">✨ Solenidade</span>')));
     }
     else if (isRose) pillBadgeHtml = '<span class="rose-pill">🌸 Gaudete</span>';
     else if (isPurple) pillBadgeHtml = titleLower.includes("tríduo")
@@ -1581,20 +1583,20 @@ function setupMassesEvents() {
   // 3 Caminhos do Painel Superior da Missa Selecionada
   if (dom.btnHeroOpenRepertoire) {
     dom.btnHeroOpenRepertoire.addEventListener("click", () => {
-      openHomeScreenForMass(appState.activeDateKey || "2026-12-20");
+      openHomeScreenForMass(appState.activeDateKey || "2026-12-23");
     });
   }
 
   if (dom.btnHeroOpenAudio) {
     dom.btnHeroOpenAudio.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-20");
+      selectMassDate(appState.activeDateKey || "2026-12-23");
       openAudioScreen(0, false);
     });
   }
 
   if (dom.btnHeroOpenStage) {
     dom.btnHeroOpenStage.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-20");
+      selectMassDate(appState.activeDateKey || "2026-12-23");
       openStageMode(0, "masses");
     });
   }
@@ -1644,14 +1646,14 @@ function setupMassesEvents() {
     dom.navMassesTab.addEventListener("click", () => openMassesScreen());
   }
   if (dom.navHomeTabFromMasses) {
-    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-20"));
+    dom.navHomeTabFromMasses.addEventListener("click", () => openHomeScreenForMass(appState.activeDateKey || "2026-12-23"));
   }
   if (dom.navAudioTabFromMasses) {
     dom.navAudioTabFromMasses.addEventListener("click", () => openAudioScreen(null, false));
   }
   if (dom.navStageTabFromMasses) {
     dom.navStageTabFromMasses.addEventListener("click", () => {
-      selectMassDate(appState.activeDateKey || "2026-12-20");
+      selectMassDate(appState.activeDateKey || "2026-12-23");
       openStageMode(0, "masses");
     });
   }
@@ -2006,7 +2008,7 @@ function loginSuccess(user) {
   showOneTimeNatalNoticeIfNeeded();
 }
 
-const NATAL_NOTICE_STORAGE_KEY = "liturgia_aviso_natal_2026_visto";
+const NATAL_NOTICE_STORAGE_KEY = "liturgia_aviso_fim_ano_2026_visto";
 function showOneTimeNatalNoticeIfNeeded() {
   try {
     if (localStorage.getItem(NATAL_NOTICE_STORAGE_KEY) === "1") return;
@@ -2031,8 +2033,8 @@ function showOneTimeNatalNoticeIfNeeded() {
     if (btnView) {
       btnView.addEventListener("click", () => {
         markSeenAndClose();
-        selectMassDate("2026-12-24");
-        openHomeScreenForMass("2026-12-24");
+        selectMassDate("2026-12-27");
+        openHomeScreenForMass("2026-12-27");
       });
     }
     modal.addEventListener("click", (e) => {
@@ -3980,7 +3982,7 @@ let stageEditorState = {
 let stagePointerDrag = null;
 
 function getCustomCifrasStorageKey(dateKey = appState.activeDateKey) {
-  return `liturgia_custom_cifras_${dateKey || "2026-12-20"}`;
+  return `liturgia_custom_cifras_${dateKey || "2026-12-23"}`;
 }
 
 function getCustomCifrasMap(dateKey = appState.activeDateKey) {
